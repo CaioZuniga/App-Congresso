@@ -1,12 +1,44 @@
 {
-  "6x1": { "curto": "Fim da 6x1", "ordem": 1 },
+  "6x1": {
+    "curto": "Fim da 6x1",
+    "ordem": 1
+  },
   "blindagem": {
     "curto": "Blindagem",
     "ordem": 2,
-    "notas": { "Senado": "Não houve votação no plenário do Senado: a PEC foi rejeitada na CCJ do Senado em setembro de 2025 e arquivada." }
+    "notas": {
+      "Senado": "Não houve votação no plenário do Senado: a PEC foi rejeitada na CCJ do Senado em setembro de 2025 e arquivada."
+    }
   },
-  "dosimetria": { "curto": "Dosimetria", "ordem": 3 },
-  "fiscal-pec": { "curto": "Fiscal: PEC", "ordem": 4, "grupo": "Pacote fiscal (dez/2024)" },
-  "fiscal-plp": { "curto": "Fiscal: PLP 210", "ordem": 5, "grupo": "Pacote fiscal (dez/2024)" },
-  "fiscal-pl": { "curto": "Fiscal: PL 4614", "ordem": 6, "grupo": "Pacote fiscal (dez/2024)" }
+  "dosimetria": {
+    "curto": "Dosimetria",
+    "ordem": 3
+  },
+  "fiscal-pec": {
+    "curto": "Fiscal: PEC",
+    "ordem": 4,
+    "grupo": "Pacote fiscal (dez/2024)"
+  },
+  "fiscal-plp": {
+    "curto": "Fiscal: PLP 210",
+    "ordem": 5,
+    "grupo": "Pacote fiscal (dez/2024)"
+  },
+  "fiscal-pl": {
+    "curto": "Fiscal: PL 4614",
+    "ordem": 6,
+    "grupo": "Pacote fiscal (dez/2024)"
+  },
+  "reforma-tributaria": {
+    "curto": "Reforma tributária",
+    "ordem": 7
+  },
+  "arcabouco": {
+    "curto": "Arcabouço fiscal",
+    "ordem": 8
+  },
+  "marco-temporal": {
+    "curto": "Marco temporal",
+    "ordem": 9
+  }
 }

@@ -67,9 +67,17 @@ fim da escala 6x1. Não precisa ser ao vivo.
 | fiscal-plp | Senado | 6910 | PLP 210/2024 | texto-base, 19/12/2024 | 72 x 1 |
 | fiscal-pl | Câmara | 2473375-59 | PL 4614/2024 | texto-base, 19/12/2024 | 264 x 209 |
 | fiscal-pl | Senado | 6917 | PL 4614/2024 | 19/12/2024 | 42 x 31 |
+| reforma-tributaria | Câmara | 2196833-373 | PEC 45/2019 | 2º turno, 06/07/2023 (sessão) | 375 x 113 |
+| reforma-tributaria | Senado | 6777 | PEC 45/2019 | 2º turno, 08/11/2023 | 53 x 24 |
+| arcabouco | Câmara | 2357053-47 | PLP 93/2023 | texto-base, 23/05/2023 | 372 x 108 |
+| arcabouco | Senado | 6714 | PLP 93/2023 | 21/06/2023 | 57 x 17 |
+| marco-temporal | Câmara | 345311-270 | PL 490/2007 | texto-base, 30/05/2023 | 283 x 155 |
+| marco-temporal | Senado | 6756 | PL 2903/2023 | 27/09/2023 | 43 x 21 |
 
 O pacote fiscal (dez/2024) foi dividido nas três peças porque os placares são bem diferentes.
-A nota sobre a Blindagem no Senado está fixa no código (`PL_NOTAS` em web/index.html).
+Na reforma tributária entrou a 1ª passagem pela Câmara (jul/2023); a Câmara votou de novo o texto
+do Senado em dez/2023 (365 x 118 no 2º turno), votação que não está no painel.
+Notas por pauta (ex.: Blindagem no Senado) ficam em `config/pautas_extra.json`.
 
 ## Modelo de dados
 
@@ -99,25 +107,29 @@ A nota sobre a Blindagem no Senado está fixa no código (`PL_NOTAS` em web/inde
 
 ## Sobre o código da página
 
-`web/index.html` é o mesmo código do painel do claude.ai, que usa a API `dash`
-(`dash.calc`, `dash.draw`, `dash.data`, `dash.colors`). `web/dash-shim.js` reimplementa só o
-necessário para rodar fora do claude.ai. Calcs existentes: `por_partido`, `bancadas`,
-`bloco_votos`, `historico`. Estado da UI em `window.PL` (pauta, casa do plenário, seleção, filtros).
-Atributos `data-source/data-field/data-where` são marcas de verificação do runtime do claude.ai;
-são inofensivos fora dele.
-
-Se o projeto crescer, é razoável migrar para um framework (ex.: Vite + Svelte/React) e gerar os
-dados em JSON já agregados.
+Desde a v3, `web/` é um app próprio sem dependências: `app.js` (SPA com rotas em hash),
+`app.css`, `sw.js` (offline) e `dados/dados.json` (gerado por `scripts/04_gerar_site.py`).
+A API `dash` e o `dash-shim.js` saíram; a versão original do painel continua em
+`artifact-claude-ai/index.html`. As seções acima sobre "sem fotos" e "cinza mistura faltou e
+fora do mandato" descrevem a v2 e foram superadas pela v3.
 
 ## Próximos passos
 
 Feitos na v3: ausente x fora do mandato, orientações, fidelidade, mapa por estado, fotos,
 hemiciclo, resumos, notícias/vídeos, PWA.
 
+Feitos em 28/11/2026 (v3.1): reforma tributária, arcabouço fiscal e marco temporal (com resumos);
+checagem automática do placar em `01_baixar_votos.py` (Câmara pela descrição "Sim: X; Não: Y";
+Senado por qtdVotosSim/qtdVotosNao das orientações) — se divergir, nada é gravado e o fluxo falha.
+
+Estado da publicação (28/11/2026): repositório CaioZuniga/App-Congresso **privado**, GitHub Pages
+**desligado** e fluxo "Publicar site" **pausado**, a pedido do usuário, durante os testes. Para
+republicar: repositório público, Pages com Source = GitHub Actions, reativar o fluxo.
+
 Pendentes:
-- Mais pautas (reforma tributária, arcabouço fiscal, marco temporal etc.) — cada uma com resumo.
-- Checagem automática: comparar o placar baixado com o "Sim: X; Não: Y" da descrição da
-  votação na Câmara (`/votacoes/{id}`, campo `descricao`) e falhar o fluxo se divergir.
+- Mais pautas (ex.: regulamentação da reforma tributária PLP 68/2024, PEC da segurança pública).
+- Marco temporal: recursos no STF contra a decisão de dez/2025 estavam suspensos por pedido de
+  vista (ago/2026); revisar a "situação" do resumo.
 - Revisar `config/resumos.json` depois de 15/12/2026 (julgamento no STF das ADIs da Lei da
   Dosimetria) e do Veto 48/2024 (PLP 210), que podem mudar a "situação".
 - Orientação do Senado no PL 4614 (19/12/2024) não está na API de orientações; o painel mostra

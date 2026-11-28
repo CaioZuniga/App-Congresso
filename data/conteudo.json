@@ -596,5 +596,343 @@
    "Câmara": "Altera a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 8.742, de 7 de dezembro de 1993, a Lei nº 10.633, de 27 de dezembro de 2002, e a Lei nº 14.601, de 19 de junho de 2023, estabelece disposições para políticas públicas, e dá outras providências.",
    "Senado": "Altera as Leis nºs 8.171, de 17 de janeiro de 1991, 8.742, de 7 de dezembro de 1993, 14.601, de 19 de junho de 2023, e 14.995, de 10 de outubro de 2024, para dispor sobre políticas públicas; e dá outras providências."
   }
+ },
+ "reforma-tributaria": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PEC 45/2019)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1728369",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2196833",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158930",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (06/07/2023)",
+    "url": "https://www.youtube.com/watch?v=3NNGikQNCbI",
+    "fonte": "TV Câmara",
+    "data": "2023-07-06",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "CCJ faz quarta audiência sobre reforma tributária",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/06/09/ccj-faz-quarta-audiencia-sobre-reforma-tributaria",
+    "data": "2025-06-09",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Reforma tributária: CCJ debate tributos estaduais e municipais",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/05/26/reforma-tributaria-ccj-debate-tributos-estaduais-e-municipais",
+    "data": "2025-05-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Reforma tributária: na CCJ, especialistas sugerem padronização de processos",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/05/20/reforma-tributaria-especialistas-sugerem-padronizacao-de-processos",
+    "data": "2025-05-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Vanderlan apresenta balanço dos trabalhos da CAE em 2024",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/17/vanderlan-apresenta-balanco-dos-trabalhos-da-cae-em-2024",
+    "data": "2024-12-17",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Reforma tributária: CCJ debaterá setor imobiliário, Zona Franca e Simples",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/11/18/reforma-tributaria-ccj-debatera-setor-imobiliario-zona-franca-e-simples-nacional",
+    "data": "2024-11-18",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "CCJ aprova plano de trabalho para regulamentação da reforma tributária",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/10/23/ccj-aprova-plano-de-trabalho-para-regulamentacao-da-reforma-tributaria",
+    "data": "2024-10-23",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "CAE volta a debater reforma tributária na quarta-feira",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/08/16/cae-volta-a-debater-reforma-tributaria-na-quarta-feira",
+    "data": "2024-08-16",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "CAE debaterá sistema tributário nacional nesta terça",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/08/12/cae-debatera-sistema-tributario-nacional-nesta-terca",
+    "data": "2024-08-12",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Líderes do governo: pauta em 2024 segue sendo reconstrução com olho no futuro",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/27/lideres-do-governo-pauta-em-2024-segue-sendo-reconstrucao-com-olho-no-futuro",
+    "data": "2023-12-27",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Após fim da pandemia, Senado fecha 2023 com recordes de produtividade",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/26/apos-fim-da-pandemia-senado-fecha-2023-com-recordes-de-produtividade",
+    "data": "2023-12-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Calendário de votação da reforma tributária será definido hoje, diz relator",
+    "url": "https://www.camara.leg.br/noticias/1018680-CALENDARIO-DE-VOTACAO-DA-REFORMA-TRIBUTARIA-SERA-DEFINIDO-HOJE,-DIZ-RELATOR",
+    "fonte": "Agência Câmara",
+    "data": "2023-11-22"
+   },
+   {
+    "titulo": "Lançada frente parlamentar mista em defesa da reforma tributária",
+    "url": "https://www.camara.leg.br/noticias/1008102-LANCADA-FRENTE-PARLAMENTAR-MISTA-EM-DEFESA-DA-REFORMA-TRIBUTARIA",
+    "fonte": "Agência Câmara",
+    "data": "2023-10-18"
+   },
+   {
+    "titulo": "Danilo Forte apresenta relatório com critérios para emendas à LDO de 2024",
+    "url": "https://www.camara.leg.br/noticias/999273-DANILO-FORTE-APRESENTA-RELATORIO-COM-CRITERIOS-PARA-EMENDAS-A-LDO-DE-2024",
+    "fonte": "Agência Câmara",
+    "data": "2023-09-19"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Altera o Sistema Tributário Nacional e dá outras providências.\r\n\r\nNOVA EMENTA: Altera o Sistema Tributário Nacional.",
+   "Senado": "Altera o Sistema Tributário Nacional."
+  }
+ },
+ "arcabouco": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PLP 93/2023)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2260147",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2357053",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157826",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sem definição sobre marco fiscal, análise da LDO é adiada",
+    "url": "https://www12.senado.leg.br/noticias/videos/2023/08/sem-definicao-sobre-marco-fiscal-analise-da-ldo-e-adiada",
+    "data": "2023-08",
+    "fonte": "TV Senado",
+    "tipo": "reportagem"
+   },
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (23/05/2023)",
+    "url": "https://www.youtube.com/watch?v=qUmQcHkrvis",
+    "fonte": "TV Câmara",
+    "data": "2023-05-23",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Líderes do governo: pauta em 2024 segue sendo reconstrução com olho no futuro",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/27/lideres-do-governo-pauta-em-2024-segue-sendo-reconstrucao-com-olho-no-futuro",
+    "data": "2023-12-27",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Após fim da pandemia, Senado fecha 2023 com recordes de produtividade",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/26/apos-fim-da-pandemia-senado-fecha-2023-com-recordes-de-produtividade",
+    "data": "2023-12-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Primeira tarefa do governo em 2024 será regulamentar a reforma tributária, diz líder",
+    "url": "https://www.camara.leg.br/noticias/1028863-PRIMEIRA-TAREFA-DO-GOVERNO-EM-2024-SERA-REGULAMENTAR-A-REFORMA-TRIBUTARIA,-DIZ-LIDER",
+    "fonte": "Agência Câmara",
+    "data": "2023-12-22"
+   },
+   {
+    "titulo": "Ano legislativo foi positivo para o governo, diz Jaques Wagner",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/18/ano-legislativo-foi-positivo-para-o-governo-diz-jaques-wagner",
+    "data": "2023-12-18",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Proposta de Pacheco para dívida de Minas pode ser analisada até março",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/07/proposta-de-pacheco-para-divida-de-minas-pode-ser-analisada-ate-marco",
+    "data": "2023-12-07",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Lei do arcabouço fiscal é sancionada; novo regime substitui o teto de gastos públicos",
+    "url": "https://www.camara.leg.br/noticias/993734-LEI-DO-ARCABOUCO-FISCAL-E-SANCIONADA;-NOVO-REGIME-SUBSTITUI-O-TETO-DE-GASTOS-PUBLICOS",
+    "fonte": "Agência Câmara",
+    "data": "2023-08-31"
+   },
+   {
+    "titulo": "Medida provisória determina taxação dos fundos fechados",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/08/29/medida-provisoria-determina-taxacao-dos-fundos-fechados",
+    "data": "2023-08-29",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Izalci critica CPMI e comemora arcabouço sem fundo constitucional do DF",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/08/23/izalci-critica-cpmi-e-comemora-arcabouco-sem-fundo-constitucional-do-df",
+    "data": "2023-08-23",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Paulo Paim comemora aprovação do novo arcabouço fiscal",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/08/23/paulo-paim-comemora-aprovacao-do-novo-arcabouco-fiscal",
+    "data": "2023-08-23",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Câmara conclui votação do arcabouço fiscal e preserva Fundeb e FCDF",
+    "url": "https://www.camara.leg.br/noticias/989991-CAMARA-CONCLUI-VOTACAO-DO-ARCABOUCO-FISCAL-E-PRESERVA-FUNDEB-E-FCDF",
+    "fonte": "Agência Câmara",
+    "data": "2023-08-22"
+   },
+   {
+    "titulo": "Relator apresenta na terça relatório da LDO à Comissão Mista de Orçamento",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/08/07/relator-apresenta-na-terca-relatorio-da-ldo-a-comissao-mista-de-orcamento",
+    "data": "2023-08-07",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Líderes divergem sobre capacidade do governo de zerar déficit fiscal em 2024",
+    "url": "https://www12.senado.leg.br/noticias/audios/2023/08/lideres-divergem-sobre-capacidade-do-governo-de-zerar-deficit-fiscal-em-2024",
+    "data": "2023-08",
+    "fonte": "Agência Senado"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico, nos termos do disposto no art. 6º da Emenda à Constituição nº 126, de 21 de dezembro de 2022.\r\n\r\nNOVA EMENTA: Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico, com fundamento no art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, e no inciso VIII do caput e no parágrafo único do art. 163 da Constituição Federal; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).",
+   "Senado": "Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico, com fundamento no art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, e no inciso VIII do caput e no parágrafo único do art. 163 da Constituição Federal; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e a Lei nº 10.633, de 27 de dezembro de 2002."
+  }
+ },
+ "marco-temporal": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PL 490/2007)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=444088",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/345311",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157888",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Congresso derruba veto de Lula ao marco temporal das terras indígenas",
+    "url": "https://www12.senado.leg.br/noticias/videos/2023/12/congresso-derruba-veto-de-lula-ao-marco-temporal-das-terras-indigenas",
+    "data": "2023-12",
+    "fonte": "TV Senado",
+    "tipo": "reportagem"
+   },
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (30/05/2023)",
+    "url": "https://www.youtube.com/watch?v=WsGpzN4rTgw",
+    "fonte": "TV Câmara",
+    "data": "2023-05-30",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Aprovada em dois turnos, PEC do marco temporal vai à Câmara",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/09/aprovada-em-dois-turnos-pec-do-marco-temporal-vai-a-camara",
+    "data": "2025-12-09",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Demarcações indígenas: CRA cobra explicações do governo",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/11/19/demarcacoes-indigenas-cra-cobra-explicacoes-do-governo",
+    "data": "2025-11-19",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Senadores cobram votação de propostas sobre marco temporal de terras indígenas",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/02/21/senadores-cobram-votacao-de-propostas-sobre-marco-temporal-de-terras-indigenas",
+    "data": "2025-02-21",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Zequinha defende PEC do marco temporal e propõe voto de aplauso à Universal",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/11/zequinha-defende-pec-do-marco-temporal-e-propoe-voto-de-aplauso-a-universal",
+    "data": "2024-07-11",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Debate volta a questionar marco temporal e insegurança na demarcação",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/03/13/debate-volta-a-questionar-marco-temporal-e-inseguranca-na-demarcacao",
+    "data": "2024-03-13",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "CRA ouve Funai sobre demarcações de terras e marco temporal",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/03/08/cra-ouve-funai-sobre-demarcacoes-de-terras-e-marco-temporal",
+    "data": "2024-03-08",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Em 2023, marco temporal colocou à prova harmonia entre os Poderes",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/01/02/em-2023-marco-temporal-colocou-a-prova-harmonia-entre-os-poderes",
+    "data": "2024-01-02",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso derruba veto ao marco temporal das terras indígenas",
+    "url": "https://www.camara.leg.br/noticias/1026508-CONGRESSO-DERRUBA-VETO-AO-MARCO-TEMPORAL-DAS-TERRAS-INDIGENAS",
+    "fonte": "Agência Câmara",
+    "data": "2023-12-14"
+   },
+   {
+    "titulo": "Congresso derruba veto ao marco temporal para terras indígenas",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/14/congresso-derruba-veto-ao-marco-temporal-para-terras-indigenas",
+    "data": "2023-12-14",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Chico Rodrigues defende a derrubada de veto ao marco temporal",
+    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/13/chico-rodrigues-defende-a-derrubada-de-veto-ao-marco-temporal",
+    "data": "2023-12-13",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Nova lei sobre terras indígenas é sancionada com veto ao marco temporal",
+    "url": "https://www.camara.leg.br/noticias/1009716-NOVA-LEI-SOBRE-TERRAS-INDIGENAS-E-SANCIONADA-COM-VETO-AO-MARCO-TEMPORAL",
+    "fonte": "Agência Câmara",
+    "data": "2023-10-23"
+   },
+   {
+    "titulo": "Decisão do STF que derrubou marco temporal das terras indígenas gera repercussão na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1000636-DECISAO-DO-STF-QUE-DERRUBOU-MARCO-TEMPORAL-DAS-TERRAS-INDIGENAS-GERA-REPERCUSSAO-NA-CAMARA",
+    "fonte": "Agência Câmara",
+    "data": "2023-09-21"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Altera a Lei n° 6.001, de 19 de dezembro de 1973, que dispõe sobre o Estatuto do Índio. \r\n\r\nNOVA EMENTA: Regulamenta o art. 231 da Constituição Federal, para dispor sobre o reconhecimento, a demarcação, o uso e a gestão de terras indígenas; e altera as Leis nºs 11.460, de 21 de março de 2007, 4.132, de 10 de setembro de 1962, e 6.001, de 19 de dezembro de 1973.",
+   "Senado": "Regulamenta o art. 231 da Constituição Federal, para dispor sobre o reconhecimento, a demarcação, o uso e a gestão de terras indígenas; e altera as Leis nºs 11.460, de 21 de março de 2007, 4.132, de 10 de setembro de 1962, e 6.001, de 19 de dezembro de 1973."
+  }
  }
 }

@@ -122,3 +122,82 @@ fiscal-pl,Câmara,Bl MdbPsdRepPode,bloco,Sim,MDB|PODE|PSD|REPUBLICANOS
 fiscal-pl,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
 fiscal-pl,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
 fiscal-pl,Câmara,Oposição,oposicao,Não,
+reforma-tributaria,Câmara,Maioria,maioria,Sim,
+reforma-tributaria,Câmara,Minoria,minoria,Não,
+reforma-tributaria,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+reforma-tributaria,Câmara,Bl MdbPsdRepPodePsc,bloco,Sim,MDB|PODE|PSC|PSD|REPUBLICANOS
+reforma-tributaria,Câmara,NOVO,partido,Liberado,NOVO
+reforma-tributaria,Câmara,Fdr PSOL-REDE,bloco,Sim,PSOL|REDE
+reforma-tributaria,Câmara,Oposição,oposicao,Não,
+reforma-tributaria,Câmara,Governo,governo,Sim,
+reforma-tributaria,Câmara,PL,partido,Não,PL
+reforma-tributaria,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+reforma-tributaria,Senado,PDT,partido,Sim,PDT
+reforma-tributaria,Senado,PT,partido,Sim,PT
+reforma-tributaria,Senado,PSD,partido,Sim,PSD
+reforma-tributaria,Senado,Republica,bloco,Não,
+reforma-tributaria,Senado,PP,partido,Liberado,PP
+reforma-tributaria,Senado,UNIÃO,partido,Sim,UNIÃO
+reforma-tributaria,Senado,PL,partido,Não,PL
+reforma-tributaria,Senado,NOVO,partido,Não,NOVO
+reforma-tributaria,Senado,MDB,partido,Sim,MDB
+reforma-tributaria,Senado,Podemos,partido,Liberado,PODE
+reforma-tributaria,Senado,Oposição,oposicao,Não,
+reforma-tributaria,Senado,PSB,partido,Sim,PSB
+reforma-tributaria,Senado,PSDB,partido,Liberado,PSDB
+reforma-tributaria,Senado,Governo,governo,Sim,
+reforma-tributaria,Senado,Banc Fem,bloco,Sim,
+arcabouco,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+arcabouco,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+arcabouco,Câmara,Maioria,maioria,Sim,
+arcabouco,Câmara,Minoria,minoria,Não,
+arcabouco,Câmara,NOVO,partido,Não,NOVO
+arcabouco,Câmara,Bl MdbPsdRepPodePsc,bloco,Sim,MDB|PODE|PSC|PSD|REPUBLICANOS
+arcabouco,Câmara,PL,partido,Liberado,PL
+arcabouco,Câmara,Oposição,oposicao,Não,
+arcabouco,Câmara,Governo,governo,Sim,
+arcabouco,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+arcabouco,Senado,Republica,bloco,Liberado,
+arcabouco,Senado,Minoria,minoria,Não,
+arcabouco,Senado,PSB,partido,Sim,PSB
+arcabouco,Senado,PP,partido,Não,PP
+arcabouco,Senado,PSD,partido,Sim,PSD
+arcabouco,Senado,Governo,governo,Sim,
+arcabouco,Senado,Podemos,partido,Sim,PODE
+arcabouco,Senado,PT,partido,Sim,PT
+arcabouco,Senado,Banc Fem,bloco,Sim,
+arcabouco,Senado,MDB,partido,Sim,MDB
+arcabouco,Senado,Oposição,oposicao,Não,
+arcabouco,Senado,PL,partido,Não,PL
+arcabouco,Senado,UNIÃO,partido,Sim,UNIÃO
+arcabouco,Senado,NOVO,partido,Não,NOVO
+arcabouco,Senado,PDT,partido,Sim,PDT
+arcabouco,Senado,PSDB,partido,Sim,PSDB
+arcabouco,Senado,Maioria,maioria,Sim,
+marco-temporal,Câmara,Bl MdbPsdRepPodePsc,bloco,Liberado,MDB|PODE|PSC|PSD|REPUBLICANOS
+marco-temporal,Câmara,PL,partido,Sim,PL
+marco-temporal,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+marco-temporal,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+marco-temporal,Câmara,Oposição,oposicao,Sim,
+marco-temporal,Câmara,Fdr PT-PCdoB-PV,bloco,Não,PCdoB|PT|PV
+marco-temporal,Câmara,Minoria,minoria,Sim,
+marco-temporal,Câmara,Governo,governo,Não,
+marco-temporal,Câmara,Maioria,maioria,Liberado,
+marco-temporal,Câmara,NOVO,partido,Sim,NOVO
+marco-temporal,Senado,Governo,governo,Não,
+marco-temporal,Senado,Minoria,minoria,Sim,
+marco-temporal,Senado,UNIÃO,partido,Sim,UNIÃO
+marco-temporal,Senado,PT,partido,Não,PT
+marco-temporal,Senado,MDB,partido,Não,MDB
+marco-temporal,Senado,Republica,bloco,Sim,
+marco-temporal,Senado,Oposição,oposicao,Sim,
+marco-temporal,Senado,PP,partido,Sim,PP
+marco-temporal,Senado,PSD,partido,Liberado,PSD
+marco-temporal,Senado,NOVO,partido,Sim,NOVO
+marco-temporal,Senado,PDT,partido,Liberado,PDT
+marco-temporal,Senado,PL,partido,Sim,PL
+marco-temporal,Senado,PSDB,partido,Sim,PSDB
+marco-temporal,Senado,Podemos,partido,Sim,PODE
+marco-temporal,Senado,Banc Fem,bloco,Liberado,
+marco-temporal,Senado,PSB,partido,Liberado,PSB
+marco-temporal,Senado,Maioria,maioria,Liberado,

@@ -20,4 +20,8 @@ mandato, fontes de notícias) e lista os próximos passos.
   RSS do Google Notícias (termos proíbem uso não pessoal).
 - Neutralidade: o painel mostra dados oficiais, sem juízo sobre partidos ou parlamentares;
   resumos apresentam os dois lados, atribuídos.
-- Publicação: GitHub Pages via `.github/workflows/publicar.yml` (pasta `web/`).
+- Publicação: GitHub Pages via `.github/workflows/publicar.yml` (pasta `web/`). Em 28/11/2026 o
+  usuário pediu o site privado durante os testes: repositório privado, Pages desligado e
+  "Publicar site" pausado. Não republique sem o usuário pedir.
+- `01_baixar_votos.py` confere o placar com o oficial e sai com erro se divergir; não contorne
+  isso — corrija a votação escolhida em `config/pautas.json`.

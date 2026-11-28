@@ -74,7 +74,12 @@ No GitHub, o fluxo **Atualizar dados** roda isso toda segunda-feira e publica o 
 2. Em *Settings → Pages*, escolher **Source: GitHub Actions**.
 3. O fluxo `.github/workflows/publicar.yml` publica a pasta `web/` a cada push na `main`.
 4. O fluxo `.github/workflows/atualizar-dados.yml` atualiza os dados toda semana (ou à mão,
-   em *Actions → Atualizar dados → Run workflow*).
+   em *Actions → Atualizar dados → Run workflow*). Antes de gravar, ele confere cada placar com
+   o oficial; se algum divergir, falha sem publicar nada.
+
+No plano gratuito do GitHub o site do Pages é sempre público. Para testar em privado, desligue o
+Pages, deixe o repositório privado e pause o fluxo "Publicar site" (estado atual em 28/11/2026),
+testando localmente com `python -m http.server 8000 --bind 0.0.0.0 --directory web`.
 
 ## Estrutura
 

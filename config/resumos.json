@@ -257,5 +257,132 @@
         "url": "https://www2.camara.leg.br/legin/fed/lei/2024/lei-15077-27-dezembro-2024-796833-norma-pl.html"
       }
     ]
+  },
+  "reforma-tributaria": {
+    "titulo_simples": "Reforma tributária: troca de cinco tributos sobre consumo por três novos",
+    "o_que_e": "É a mudança na Constituição que reorganiza os impostos cobrados sobre o consumo de bens e serviços. A proposta (PEC 45/2019) foi aprovada pela Câmara e pelo Senado e promulgada como Emenda Constitucional 132 em 20/12/2023. As regras detalhadas vieram depois, na Lei Complementar 214, de 16/01/2025.",
+    "o_que_muda": [
+      "PIS, Cofins, IPI, ICMS e ISS dão lugar à CBS (federal), ao IBS (de estados, Distrito Federal e municípios) e ao Imposto Seletivo, que incide sobre produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente.",
+      "Produtos de uma cesta básica nacional de alimentos, definida em lei complementar, ficam isentos de CBS e IBS.",
+      "Alguns setores, como educação, saúde, medicamentos e transporte público coletivo, pagam alíquota reduzida em 60%; serviços de profissões regulamentadas têm redução de 30%.",
+      "Há previsão de devolução de parte dos tributos pagos (cashback) a pessoas de baixa renda.",
+      "A transição é gradual: 2026 é ano de teste (CBS de 0,9% e IBS de 0,1%), a CBS e o Imposto Seletivo começam em 2027, e ICMS e ISS deixam de existir a partir de 2033."
+    ],
+    "argumentos_a_favor": [
+      "O relator na Câmara afirmou que o sistema atual estava esgotado e que a reforma reduz o peso dos tributos ao ampliar a base de cobrança e acabar com a cobrança em cascata.",
+      "O relator no Senado sustentou que a reforma não aumenta a carga tributária e traz simplificação, segurança jurídica e transparência.",
+      "Parlamentares favoráveis destacaram a isenção da cesta básica, a redução de tributos sobre remédios e o mecanismo de devolução de impostos para famílias de baixa renda."
+    ],
+    "argumentos_contra": [
+      "Senadores contrários apontaram que a alíquota estimada para o novo imposto sobre consumo, citada na época como até 27,5%, estaria entre as mais altas do mundo e poderia aumentar a carga tributária.",
+      "Críticos argumentaram que as muitas exceções e regimes diferenciados reduzem a simplificação prometida e afetam o equilíbrio entre União, estados e municípios.",
+      "Também foi argumentado que o longo período de convivência entre tributos antigos e novos tende a dificultar a vida das empresas."
+    ],
+    "situacao": "Em vigor: a Emenda Constitucional 132 foi promulgada em 20/12/2023 e regulamentada pela Lei Complementar 214/2025. A cobrança está em transição, com 2026 como ano de teste e implantação completa prevista para 2033.",
+    "fontes": [
+      {
+        "titulo": "Câmara dos Deputados - Ficha de tramitação da PEC 45/2019",
+        "url": "https://www.camara.leg.br/propostas-legislativas/2196833"
+      },
+      {
+        "titulo": "Agência Câmara - Câmara conclui votação da reforma tributária; texto será promulgado na quarta-feira (15/12/2023)",
+        "url": "https://www.camara.leg.br/noticias/1027138-camara-conclui-votacao-da-reforma-tributaria-texto-sera-promulgado-na-quarta-feira"
+      },
+      {
+        "titulo": "Agência Senado - Reforma tributária: oposição resiste, mas texto obtém apoio necessário (08/11/2023)",
+        "url": "https://www12.senado.leg.br/noticias/materias/2023/11/08/reforma-tributaria-posicao-resiste-mas-texto-obtem-apoio-necessario"
+      },
+      {
+        "titulo": "Agência Senado - Novos tributos começam a ser testados em 2026 e transição vai até 2033 (16/12/2024)",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/12/16/novos-tributos-comecam-a-ser-testados-em-2026-e-transicao-vai-ate-2033"
+      },
+      {
+        "titulo": "Planalto - Lei Complementar nº 214, de 16 de janeiro de 2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+      }
+    ]
+  },
+  "arcabouco": {
+    "titulo_simples": "Arcabouço fiscal: novas regras para limitar o crescimento dos gastos federais",
+    "o_que_e": "É a lei que define quanto os gastos do governo federal podem crescer a cada ano e quais metas de resultado das contas públicas devem ser buscadas. Ela substituiu o antigo teto de gastos. O projeto (PLP 93/2023) virou a Lei Complementar 200, sancionada em 30/08/2023.",
+    "o_que_muda": [
+      "O limite de gastos é corrigido pela inflação (IPCA) mais 70% do crescimento real da receita se a meta do ano anterior for cumprida, ou 50% se não for.",
+      "O crescimento real dos gastos fica entre 0,6% e 2,5% ao ano.",
+      "A meta de resultado das contas tem margem de tolerância de 0,25 ponto percentual do PIB para mais ou para menos; se o resultado ficar abaixo da margem, valem restrições como limites a novas despesas.",
+      "Os investimentos públicos previstos no orçamento não podem ser menores que 0,6% do PIB estimado.",
+      "Algumas despesas ficam fora do limite, como transferências constitucionais a estados e municípios, a complementação da União ao Fundeb e créditos extraordinários."
+    ],
+    "argumentos_a_favor": [
+      "Defensores no Senado afirmaram que o teto de gastos anterior perdeu credibilidade por não ser realista e que a nova regra mantém a responsabilidade fiscal.",
+      "Apoiadores argumentaram que o novo regime permite retomar o investimento público, que estaria travado pelo teto.",
+      "O relator no Senado disse que a lei era a melhor solução possível naquele momento e superior às regras anteriores."
+    ],
+    "argumentos_contra": [
+      "Críticos no Senado afirmaram que a regra não seria efetiva sem reformas que melhorassem a qualidade do gasto e apontaram risco de aumento da dívida pública.",
+      "Também foi argumentado que o modelo depende de aumento constante da arrecadação para funcionar e daria margem excessiva para ampliar gastos."
+    ],
+    "situacao": "Em vigor como Lei Complementar 200/2023, que já recebeu alterações por leis posteriores; a mais recente, a Lei Complementar 239, de 24/11/2026, prevê, entre outros pontos, limite de 2% ao ano para o crescimento real da despesa a partir de 2027 nos anos em que houver contingenciamento.",
+    "fontes": [
+      {
+        "titulo": "Câmara dos Deputados - Ficha de tramitação do PLP 93/2023",
+        "url": "https://www.camara.leg.br/propostas-legislativas/2357053"
+      },
+      {
+        "titulo": "Agência Senado - Senado aprova o novo marco fiscal e devolve o texto à Câmara (21/06/2023)",
+        "url": "https://www12.senado.leg.br/noticias/materias/2023/06/21/senado-aprova-o-novo-marco-fiscal-e-devolve-a-camara"
+      },
+      {
+        "titulo": "Planalto - Lei Complementar nº 200, de 30 de agosto de 2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+      },
+      {
+        "titulo": "Planalto - Lei Complementar nº 239, de 24 de novembro de 2026",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+      }
+    ]
+  },
+  "marco-temporal": {
+    "titulo_simples": "Marco temporal: regra sobre quais terras podem ser demarcadas como indígenas",
+    "o_que_e": "É a tese de que só poderiam ser reconhecidas como terras indígenas as áreas ocupadas por esses povos em 5 de outubro de 1988, data da Constituição. O Congresso aprovou essa regra em lei (Lei 14.701/2023); o presidente vetou partes, o Congresso derrubou a maior parte dos vetos, e o Supremo Tribunal Federal (STF) depois declarou inconstitucional o trecho do marco temporal.",
+    "o_que_muda": [
+      "A lei exige comprovar que a área, em 5/10/1988, era habitada de forma permanente, usada para atividades produtivas e necessária à preservação ambiental e à reprodução física e cultural da comunidade.",
+      "A lei proíbe ampliar terras indígenas já demarcadas e manda aplicar as novas regras aos processos de demarcação ainda não concluídos.",
+      "Ocupantes não indígenas de boa-fé têm direito a indenização por benfeitorias e podem permanecer na área até o pagamento.",
+      "A lei permite atividades econômicas nas terras indígenas, inclusive com contratação de não indígenas, desde que aprovadas pela comunidade.",
+      "Em dezembro de 2025, o STF declarou inconstitucional o trecho que institui o marco temporal e determinou que a União conclua as demarcações pendentes em até dez anos."
+    ],
+    "argumentos_a_favor": [
+      "O relator no Senado afirmou que o projeto devolve segurança jurídica ao campo e que cabe ao Congresso decidir o tema.",
+      "Defensores sustentaram que a regra protege ocupantes de boa-fé e contribui para reduzir conflitos por terra.",
+      "O então presidente do Senado afirmou que o Congresso não poderia deixar de legislar sobre o assunto."
+    ],
+    "argumentos_contra": [
+      "Críticos argumentaram que a regra contraria a Constituição, que só poderia ser alterada por emenda constitucional, e não por lei comum.",
+      "Opositores lembraram que o STF já havia rejeitado a tese do marco temporal em julgamento anterior e consideraram a votação sem efeito jurídico.",
+      "Também foram criticados pontos além do marco temporal, como a previsão original de cultivo de transgênicos em terras indígenas e regras de contato com povos isolados, depois mantidos vetados."
+    ],
+    "situacao": "O STF declarou inconstitucional o marco temporal da Lei 14.701/2023 em julgamento encerrado em 19/12/2025 (ADC 87 e ADIs 7582, 7583 e 7586). Recursos contra essa decisão voltaram a ser julgados em agosto de 2026 e, até a última informação confirmada, ainda não tinham sido concluídos.",
+    "fontes": [
+      {
+        "titulo": "Agência Senado - Aprovado no Senado, marco temporal para terras indígenas segue para sanção (27/09/2023)",
+        "url": "https://www12.senado.leg.br/noticias/materias/2023/09/27/aprovado-no-senado-marco-temporal-para-terras-indigenas-segue-para-sancao"
+      },
+      {
+        "titulo": "Agência Câmara - Congresso derruba veto ao marco temporal das terras indígenas (14/12/2023)",
+        "url": "https://www.camara.leg.br/noticias/1026508-congresso-derruba-veto-ao-marco-temporal-das-terras-indigenas"
+      },
+      {
+        "titulo": "Planalto - Lei nº 14.701, de 20 de outubro de 2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14701.htm"
+      },
+      {
+        "titulo": "STF - STF considera inconstitucional trecho de lei que institui marco temporal para terras indígenas (22/12/2025)",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-considera-inconstitucional-trecho-de-lei-que-institui-marco-temporal-para-terras-indigenas/"
+      },
+      {
+        "titulo": "Migalhas - STF volta a julgar recursos sobre marco temporal (08/08/2026)",
+        "url": "https://www.migalhas.com.br/quentes/461936/stf-volta-a-julgar-recursos-sobre-marco-temporal"
+      }
+    ]
   }
 }
