@@ -108,5 +108,65 @@
     "materia": "PL 4614/2024",
     "descricao": "Aprovação do projeto",
     "link": ""
+  },
+  {
+    "pauta": "reforma-tributaria",
+    "tema": "Reforma tributária",
+    "casa": "Câmara",
+    "votacao_id": "2196833-373",
+    "data": "2023-07-06",
+    "materia": "PEC 45/2019",
+    "descricao": "Aprovação em 2º turno",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2196833"
+  },
+  {
+    "pauta": "reforma-tributaria",
+    "tema": "Reforma tributária",
+    "casa": "Senado",
+    "votacao_id": "6777",
+    "data": "2023-11-08",
+    "materia": "PEC 45/2019",
+    "descricao": "Aprovação em 2º turno",
+    "link": ""
+  },
+  {
+    "pauta": "arcabouco",
+    "tema": "Arcabouço fiscal",
+    "casa": "Câmara",
+    "votacao_id": "2357053-47",
+    "data": "2023-05-23",
+    "materia": "PLP 93/2023",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2357053"
+  },
+  {
+    "pauta": "arcabouco",
+    "tema": "Arcabouço fiscal",
+    "casa": "Senado",
+    "votacao_id": "6714",
+    "data": "2023-06-21",
+    "materia": "PLP 93/2023",
+    "descricao": "Aprovação do projeto",
+    "link": ""
+  },
+  {
+    "pauta": "marco-temporal",
+    "tema": "Marco temporal das terras indígenas",
+    "casa": "Câmara",
+    "votacao_id": "345311-270",
+    "data": "2023-05-30",
+    "materia": "PL 490/2007",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/345311"
+  },
+  {
+    "pauta": "marco-temporal",
+    "tema": "Marco temporal das terras indígenas",
+    "casa": "Senado",
+    "votacao_id": "6756",
+    "data": "2023-09-27",
+    "materia": "PL 2903/2023",
+    "descricao": "Aprovação do projeto",
+    "link": ""
   }
 ]
