@@ -240,6 +240,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 220563,Câmara,Icaro de Valmir,REPUBLICANOS,SE,ICARO BARBOSA COSTA,2001-04-10,Itabaiana-SE,Ensino Médio,https://www.camara.leg.br/deputados/220563,sim
 204533,Câmara,Idilvan Alencar,PSB,CE,ANTONIO IDILVAN DE LIMA ALENCAR,1968-09-23,Crato-CE,Mestrado,https://www.camara.leg.br/deputados/204533,sim
 204508,Câmara,Igor Timo,UNIÃO,MG,IGOR TARCIANO TIMO,1982-04-10,Virgem da Lapa-MG,Superior Incompleto,https://www.camara.leg.br/deputados/204508,sim
+74295,Câmara,Inácio Arruda,PCdoB,CE,INÁCIO FRANCISCO DE ASSIS NUNES ARRUDA,1957-05-05,Fortaleza-CE,Superior Incompleto,https://www.camara.leg.br/deputados/74295,sim
 98615,Câmara,Ismael,PL,SC,ISMAEL DOS SANTOS,1965-07-16,Blumenau-SC,Superior,https://www.camara.leg.br/deputados/98615,sim
 204436,Câmara,Isnaldo Bulhões Jr.,MDB,AL,ISNALDO BULHOES BARROS JUNIOR,1976-10-30,Maceió-AL,Superior,https://www.camara.leg.br/deputados/204436,sim
 225846,Câmara,Itamar Paim,PL,PR,ITAMAR PAIM PRUCH,1977-04-05,Paranaguá-PR,,https://www.camara.leg.br/deputados/225846,sim
@@ -262,7 +263,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 214694,Câmara,Jorge Goetten,REPUBLICANOS,SC,JORGE GOETTEN DE LIMA,1962-04-10,Mirim Doce-SC,Superior,https://www.camara.leg.br/deputados/214694,sim
 178857,Câmara,Jorge Solla,PT,BA,JORGE JOSE SANTOS PEREIRA SOLLA,1961-04-11,Salvador-BA,Doutorado,https://www.camara.leg.br/deputados/178857,sim
 141464,Câmara,José Airton Félix Cirilo,PT,CE,JOSÉ AIRTON FÉLIX CIRILO DA SILVA,1957-02-21,Aracati-CE,Mestrado,https://www.camara.leg.br/deputados/141464,sim
-141470,Câmara,José Guimarães,PT,CE,JOSÉ NOBRE GUIMARÃES,1957-02-13,Quixeramobim-CE,Superior,https://www.camara.leg.br/deputados/141470,sim
 204472,Câmara,José Medeiros,PL,MT,JOSE ANTONIO DOS SANTOS MEDEIROS,1970-03-19,Caicó-RN,Pós-Graduação,https://www.camara.leg.br/deputados/204472,sim
 204391,Câmara,José Nelto,UNIÃO,GO,JOSÉ NELTO LAGARES DAS MERCEZ,1960-09-19,Tiros-MG,Superior,https://www.camara.leg.br/deputados/204391,sim
 74079,Câmara,José Priante,MDB,PA,JOSÉ BENITO PRIANTE JÚNIOR,1963-12-02,Belém-PA,Superior,https://www.camara.leg.br/deputados/74079,sim
@@ -595,7 +595,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 3806,Senado,Zequinha Marinho,PODE,PA,José da Cruz Marinho,1959-09-18,Araguacema-TO,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/3806,sim
 204558,Câmara,Marcelo Nilo,REPUBLICANOS,BA,JOSÉ MARCELO DO NASCIMENTO NILO,1955-04-26,Antas-BA,Superior,https://www.camara.leg.br/deputados/204558,não
 236284,Câmara,Glaycon Franco,PSDB,MG,GLYCON MOREIRA FRANCO,1967-04-16,Conselheiro Lafaiete-MG,Superior,https://www.camara.leg.br/deputados/236284,não
-74295,Câmara,Inácio Arruda,PCdoB,CE,INÁCIO FRANCISCO DE ASSIS NUNES ARRUDA,1957-05-05,Fortaleza-CE,Superior Incompleto,https://www.camara.leg.br/deputados/74295,não
 235620,Câmara,Ilacir Bicalho,REPUBLICANOS,MG,ILACIR BICALHO DE BARROS,1954-10-06,Juramento-MG,Superior,https://www.camara.leg.br/deputados/235620,não
 234673,Câmara,Vanderlan Alves,SOLIDARIEDADE,CE,VALDERLAN ALVES DE SOUZA,1987-06-01,Caucaia-CE,,https://www.camara.leg.br/deputados/234673,não
 235869,Câmara,João Carlos,REPUBLICANOS,AM,JOÃO CARLOS DOS SANTOS MELLO,1976-08-06,Rio de Janeiro-RJ,,https://www.camara.leg.br/deputados/235869,não
@@ -631,6 +630,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 204422,Câmara,Ossesio Silva,REPUBLICANOS,PE,OSSESIO JOSE DA SILVA,1954-12-09,Rio de Janeiro-RJ,Superior Incompleto,https://www.camara.leg.br/deputados/204422,não
 73531,Câmara,Ivan Valente,PSOL,SP,IVAN VALENTE,1946-07-05,São Paulo-SP,Superior,https://www.camara.leg.br/deputados/73531,não
 231911,Câmara,Lenir de Assis,PT,PR,LENIR CANDIDA DE ASSIS,1969-09-18,Londrina-PR,Superior,https://www.camara.leg.br/deputados/231911,não
+141470,Câmara,José Guimarães,PT,CE,JOSÉ NOBRE GUIMARÃES,1957-02-13,Quixeramobim-CE,Superior,https://www.camara.leg.br/deputados/141470,não
 234388,Câmara,Fabiano Cazeca,PRD,MG,FABIANO LOPES FERREIRA CAZECA,1954-11-06,Itapecerica-MG,,https://www.camara.leg.br/deputados/234388,não
 234406,Câmara,Elmano Férrer,PP,PI,ELMANO FÉRRER DE ALMEIDA,1942-08-01,Lavras da Mangabeira-CE,Superior,https://www.camara.leg.br/deputados/234406,não
 234310,Câmara,Ricardo Galvão,REDE,SP,RICARDO MAGNUS OSÓRIO GALVÃO,1947-12-21,Itajubá-MG,Doutorado,https://www.camara.leg.br/deputados/234310,não
