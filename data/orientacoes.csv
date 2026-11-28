@@ -1,0 +1,124 @@
+pauta,casa,lideranca,tipo,orientacao,partidos
+6x1,Câmara,Oposição,oposicao,Liberado,
+6x1,Câmara,Governo,governo,Sim,
+6x1,Câmara,MISSÃO,partido,,MISSÃO
+6x1,Câmara,PDT,partido,Sim,PDT
+6x1,Câmara,PL,partido,Sim,PL
+6x1,Câmara,NOVO,partido,Não,NOVO
+6x1,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+6x1,Câmara,Maioria,maioria,Sim,
+6x1,Câmara,SOLIDARIEDADE,partido,Sim,SOLIDARIEDADE
+6x1,Câmara,PRD,partido,,PRD
+6x1,Câmara,PSB,partido,Sim,PSB
+6x1,Câmara,Minoria,minoria,Sim,
+6x1,Câmara,AVANTE,partido,Sim,AVANTE
+6x1,Câmara,Bl UniPpPsd...,bloco,Sim,PP|PSD|UNIÃO
+6x1,Câmara,Fdr PSOL-REDE,bloco,Sim,PSOL|REDE
+6x1,Senado,PSD,partido,Sim,PSD
+6x1,Senado,MDB,partido,Sim,MDB
+6x1,Senado,Governo,governo,Sim,
+6x1,Senado,Oposição,oposicao,Liberado,
+6x1,Senado,PSB,partido,Sim,PSB
+6x1,Senado,Republicanos,partido,Sim,REPUBLICANOS
+6x1,Senado,Progressistas,partido,Liberado,PP
+6x1,Senado,PT,partido,Sim,PT
+6x1,Senado,PSDB,partido,Sim,PSDB
+6x1,Senado,PL,partido,Liberado,PL
+6x1,Senado,UNIÃO,partido,Sim,UNIÃO
+6x1,Senado,Maioria,maioria,Sim,
+6x1,Senado,B.Feminina,bloco,Sim,
+blindagem,Câmara,Minoria,minoria,Sim,
+blindagem,Câmara,NOVO,partido,Não,NOVO
+blindagem,Câmara,Bl AvanSolidPrd...,bloco,,AVANTE|PRD|SOLIDARIEDADE
+blindagem,Câmara,PDT,partido,,PDT
+blindagem,Câmara,Oposição,oposicao,Sim,
+blindagem,Câmara,PSB,partido,,PSB
+blindagem,Câmara,Bl PlUniPpPsd...,bloco,Sim,PL|PP|PSD|UNIÃO
+blindagem,Câmara,Maioria,maioria,Liberado,
+blindagem,Câmara,Fdr PT-PCdoB-PV,bloco,Não,PCdoB|PT|PV
+blindagem,Câmara,Governo,governo,,
+blindagem,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+dosimetria,Câmara,PDT,partido,Não,PDT
+dosimetria,Câmara,PL,partido,Sim,PL
+dosimetria,Câmara,Governo,governo,Não,
+dosimetria,Câmara,Bl AvanSolidPrd...,bloco,Sim,AVANTE|PRD|SOLIDARIEDADE
+dosimetria,Câmara,Minoria,minoria,Sim,
+dosimetria,Câmara,Maioria,maioria,Não,
+dosimetria,Câmara,Bl UniPpPsd...,bloco,Sim,PP|PSD|UNIÃO
+dosimetria,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+dosimetria,Câmara,NOVO,partido,Sim,NOVO
+dosimetria,Câmara,Fdr PT-PCdoB-PV,bloco,Não,PCdoB|PT|PV
+dosimetria,Câmara,Oposição,oposicao,Sim,
+dosimetria,Câmara,PSB,partido,Não,PSB
+dosimetria,Senado,Banc Fem,bloco,Liberado,
+dosimetria,Senado,Governo,governo,Não,
+dosimetria,Senado,PL,partido,Sim,PL
+dosimetria,Senado,MDB,partido,Não,MDB
+dosimetria,Senado,UNIÃO,partido,Sim,UNIÃO
+dosimetria,Senado,PDT,partido,Não,PDT
+dosimetria,Senado,Oposição,oposicao,Sim,
+dosimetria,Senado,Republica,bloco,Sim,
+dosimetria,Senado,PP,partido,Sim,PP
+dosimetria,Senado,NOVO,partido,Sim,NOVO
+dosimetria,Senado,PT,partido,Não,PT
+fiscal-pec,Câmara,PSB,partido,Sim,PSB
+fiscal-pec,Câmara,Bl MdbPsdRepPode,bloco,Sim,MDB|PODE|PSD|REPUBLICANOS
+fiscal-pec,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+fiscal-pec,Câmara,Minoria,minoria,Não,
+fiscal-pec,Câmara,PL,partido,Não,PL
+fiscal-pec,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+fiscal-pec,Câmara,Maioria,maioria,Sim,
+fiscal-pec,Câmara,Governo,governo,Sim,
+fiscal-pec,Câmara,NOVO,partido,Não,NOVO
+fiscal-pec,Câmara,Oposição,oposicao,Não,
+fiscal-pec,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+fiscal-pec,Senado,PP,partido,Sim,PP
+fiscal-pec,Senado,Podemos,partido,Sim,PODE
+fiscal-pec,Senado,MDB,partido,Sim,MDB
+fiscal-pec,Senado,Oposição,oposicao,Liberado,
+fiscal-pec,Senado,PSD,partido,Sim,PSD
+fiscal-pec,Senado,Governo,governo,Sim,
+fiscal-pec,Senado,PL,partido,Não,PL
+fiscal-pec,Senado,PSB,partido,Sim,PSB
+fiscal-pec,Senado,Minoria,minoria,Liberado,
+fiscal-pec,Senado,NOVO,partido,Não,NOVO
+fiscal-pec,Senado,Republica,bloco,Não,
+fiscal-pec,Senado,UNIÃO,partido,Sim,UNIÃO
+fiscal-pec,Senado,PT,partido,Sim,PT
+fiscal-plp,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+fiscal-plp,Câmara,Minoria,minoria,Não,
+fiscal-plp,Câmara,NOVO,partido,Não,NOVO
+fiscal-plp,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+fiscal-plp,Câmara,Bl MdbPsdRepPode,bloco,Sim,MDB|PODE|PSD|REPUBLICANOS
+fiscal-plp,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+fiscal-plp,Câmara,Governo,governo,Sim,
+fiscal-plp,Câmara,PSB,partido,Sim,PSB
+fiscal-plp,Câmara,Oposição,oposicao,Não,
+fiscal-plp,Câmara,Maioria,maioria,Sim,
+fiscal-plp,Câmara,PL,partido,Não,PL
+fiscal-plp,Senado,MDB,partido,Sim,MDB
+fiscal-plp,Senado,PP,partido,Sim,PP
+fiscal-plp,Senado,Podemos,partido,Sim,PODE
+fiscal-plp,Senado,Banc Fem,bloco,Sim,
+fiscal-plp,Senado,Republica,bloco,Liberado,
+fiscal-plp,Senado,PSB,partido,Sim,PSB
+fiscal-plp,Senado,PDT,partido,Sim,PDT
+fiscal-plp,Senado,Oposição,oposicao,Liberado,
+fiscal-plp,Senado,PL,partido,Sim,PL
+fiscal-plp,Senado,Governo,governo,Sim,
+fiscal-plp,Senado,PSD,partido,Sim,PSD
+fiscal-plp,Senado,Minoria,minoria,Sim,
+fiscal-plp,Senado,UNIÃO,partido,Sim,UNIÃO
+fiscal-plp,Senado,NOVO,partido,Sim,NOVO
+fiscal-plp,Senado,PT,partido,Sim,PT
+fiscal-pl,Câmara,Minoria,minoria,Não,
+fiscal-pl,Câmara,Governo,governo,Sim,
+fiscal-pl,Câmara,Maioria,maioria,Sim,
+fiscal-pl,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+fiscal-pl,Câmara,NOVO,partido,Não,NOVO
+fiscal-pl,Câmara,PSB,partido,Sim,PSB
+fiscal-pl,Câmara,PL,partido,Não,PL
+fiscal-pl,Câmara,Bl MdbPsdRepPode,bloco,Sim,MDB|PODE|PSD|REPUBLICANOS
+fiscal-pl,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+fiscal-pl,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+fiscal-pl,Câmara,Oposição,oposicao,Não,

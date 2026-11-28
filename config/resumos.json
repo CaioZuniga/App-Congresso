@@ -1,0 +1,261 @@
+{
+  "6x1": {
+    "titulo_simples": "Fim da escala 6x1: duas folgas por semana e jornada máxima de 40 horas",
+    "o_que_e": "É uma mudança na Constituição (PEC 221/2019) que acaba com a escala em que o trabalhador trabalha seis dias e folga um. O texto garante dois dias de descanso remunerado por semana e reduz, aos poucos, o limite da jornada semanal de 44 para 40 horas, sem redução de salário. A proposta virou a Emenda Constitucional 141.",
+    "o_que_muda": [
+      "Dois dias de descanso semanal remunerado, um deles preferencialmente no domingo.",
+      "Limite da jornada cai de 44 para 42 horas semanais cerca de 60 dias após a publicação e para 40 horas cerca de 14 meses após a publicação.",
+      "A redução da jornada não pode diminuir salários nem pisos salariais.",
+      "Durante a transição, acordos e convenções coletivas podem ampliar a jornada diária, desde que os dois dias de descanso sejam mantidos.",
+      "Há exceções: empregados com diploma de nível superior que ganham ao menos 2,5 vezes o teto do INSS, e servidores públicos, que não têm a jornada alterada; uma lei complementar poderá prever adaptações para MEIs e micro e pequenas empresas."
+    ],
+    "argumentos_a_favor": [
+      "Defensores afirmam que a mudança dá ao trabalhador mais tempo para descanso, saúde, estudo e convívio familiar.",
+      "Defensores comparam a medida à redução da jornada de 48 para 44 horas feita na Constituição de 1988 e dizem que ela atende a uma reivindicação antiga dos trabalhadores.",
+      "Defensores argumentam que a exceção para profissionais de alta renda com diploma ajuda a desestimular a contratação de trabalhadores como pessoa jurídica (pejotização)."
+    ],
+    "argumentos_contra": [
+      "Críticos, como a Confederação Nacional da Indústria (CNI), argumentam que reduzir a jornada sem ganho de produtividade aumenta custos das empresas e pode elevar preços de bens e serviços.",
+      "Críticos afirmam que regras uniformes na Constituição limitam a negociação coletiva por setor e trazem risco maior para micro e pequenas empresas.",
+      "Críticos sustentam que o tema foi votado sob pressão do calendário eleitoral e que a mudança não alcança todos os trabalhadores, por causa das exceções e de pontos deixados para leis futuras."
+    ],
+    "situacao": "Promulgada pelo Congresso Nacional em 16/10/2026 como Emenda Constitucional 141. A primeira etapa (42 horas e dois dias de descanso) começa a valer 60 dias após a publicação, em meados de dezembro de 2026.",
+    "fontes": [
+      {
+        "titulo": "Agência Câmara: Câmara aprova em dois turnos fim da escala 6x1 com jornada máxima de 40 horas semanais",
+        "url": "https://www.camara.leg.br/noticias/1277141-camara-aprova-em-dois-turnos-fim-da-escala-6x1-com-jornada-maxima-de-40-horas-semanais"
+      },
+      {
+        "titulo": "Agência Senado: Congresso promulga o fim da escala 6x1 e aposentadoria de agentes de saúde",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude"
+      },
+      {
+        "titulo": "Agência Senado: Senado aprova fim da 6x1 e garante dois dias de descanso semanal",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-aprova-fim-da-6x1-e-garante-dois-dias-de-descanso-semanal"
+      },
+      {
+        "titulo": "Senado Federal: tramitação da PEC 221/2019",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174386"
+      },
+      {
+        "titulo": "CNI: aprovada pela Câmara, PEC que reduz jornada é inadequada e inoportuna",
+        "url": "https://noticias.portaldaindustria.com.br/posicionamentos/cni-aprovada-pela-camara-pec-que-reduz-jornada-e-inadequada-e-inoportuna/"
+      }
+    ]
+  },
+  "blindagem": {
+    "titulo_simples": "PEC que exigia aval do Congresso para processar deputados e senadores",
+    "o_que_e": "A PEC 3/2021, chamada oficialmente de PEC das Prerrogativas e apelidada pela imprensa de PEC da Blindagem, mudava a Constituição para ampliar as proteções de deputados e senadores. O ponto principal era exigir autorização da Câmara ou do Senado, em votação secreta, para que o Supremo Tribunal Federal (STF) pudesse abrir processo criminal contra um parlamentar. A Câmara aprovou o texto, mas o Senado o rejeitou.",
+    "o_que_muda": [
+      "O STF só poderia processar deputados e senadores com autorização da respectiva Casa, decidida em até 90 dias, por voto secreto da maioria absoluta.",
+      "Em caso de prisão em flagrante por crime inafiançável, a Casa decidiria em voto secreto se o parlamentar continuaria preso.",
+      "Medidas cautelares contra parlamentares só poderiam ser determinadas pelo STF, inclusive após o fim do mandato, para fatos ocorridos durante ele.",
+      "Presidentes nacionais de partidos com representação no Congresso passariam a ser julgados pelo STF (foro especial).",
+      "Como o Senado rejeitou a proposta, nenhuma dessas mudanças entrou em vigor."
+    ],
+    "argumentos_a_favor": [
+      "Defensores afirmam que as prerrogativas são instrumento para o exercício do mandato sem pressões externas.",
+      "Defensores argumentam que o voto secreto protege os parlamentares de pressões e interferências de ministros do STF.",
+      "Defensores dizem que presidentes de partidos atuam como agentes públicos e por isso deveriam ter foro no STF."
+    ],
+    "argumentos_contra": [
+      "Críticos argumentam que a proposta servia para proteger parlamentares acusados de crimes e que isso configuraria desvio de finalidade.",
+      "Críticos afirmam que o voto secreto impede o eleitor de saber como cada parlamentar decidiu e favorece o corporativismo.",
+      "Críticos lembram que a exigência de autorização prévia existia antes de 2001 e foi retirada da Constituição, e consideram a volta dessa regra um retrocesso."
+    ],
+    "situacao": "Rejeitada por unanimidade na Comissão de Constituição e Justiça (CCJ) do Senado em 24/09/2025. No mesmo dia, o presidente do Senado determinou o arquivamento definitivo, sem votação em Plenário.",
+    "fontes": [
+      {
+        "titulo": "Câmara dos Deputados: ficha da PEC 3/2021",
+        "url": "https://www.camara.leg.br/propostas-legislativas/2270800"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara conclui a votação da PEC das Prerrogativas; proposta segue para o Senado",
+        "url": "http://www.camara.leg.br/noticias/1201079-CAMARA-CONCLUI-A-VOTACAO-DA-PEC-DAS-PRERROGATIVAS;-PROPOSTA-SEGUE-PARA-O-SENADO"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara conclui votação em 1º turno da PEC das Prerrogativas",
+        "url": "http://www.camara.leg.br/noticias/1200675-CAMARA-CONCLUI-VOTACAO-EM-1º-TURNO-DA-PEC-DAS-PRERROGATIVAS;-ACOMPANHE"
+      },
+      {
+        "titulo": "Agência Senado: CCJ rejeita PEC que exige autorização para ação penal contra parlamentares",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/09/24/ccj-rejeita-pec-que-exige-autorizacao-para-acao-penal-contra-parlamentares"
+      },
+      {
+        "titulo": "Agência Senado: Davi manda arquivar PEC 3/2021",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/09/24/davi-manda-arquivar-pec-3-2021"
+      }
+    ]
+  },
+  "dosimetria": {
+    "titulo_simples": "Lei que reduz penas de condenados pelos atos de 8 de janeiro e pela trama golpista",
+    "o_que_e": "O PL 2162/2023 foi apresentado como projeto de anistia, mas o texto aprovado muda as regras de cálculo das penas (a chamada dosimetria) e de cumprimento da pena. Por isso a imprensa o chama de PL da Dosimetria. Na prática, reduz as penas de condenados pelos atos de 8 de janeiro de 2023 e pela tentativa de golpe de Estado; virou a Lei 15.402/2026.",
+    "o_que_muda": [
+      "Quando os crimes de tentativa de golpe de Estado e de tentativa de abolição violenta do Estado Democrático de Direito ocorrem no mesmo contexto, aplica-se só a pena mais grave, em vez de somar as duas.",
+      "Quem participou de atos em contexto de multidão, sem financiar nem liderar, pode ter a pena reduzida de um terço a dois terços.",
+      "Para esses crimes, a mudança para um regime mais brando passa a exigir o cumprimento de 16% da pena em regime fechado para réus primários (antes, 25%) e 20% para reincidentes (antes, 30%).",
+      "Pessoas em prisão domiciliar passam a poder reduzir a pena por estudo ou trabalho.",
+      "Por emenda aprovada no Senado, as reduções ficam restritas aos crimes ligados aos atos golpistas."
+    ],
+    "argumentos_a_favor": [
+      "Defensores afirmam que as penas aplicadas aos condenados do 8 de janeiro foram desproporcionais e que o projeto corrige distorções.",
+      "Defensores argumentam que não é adequado somar as penas de crimes parecidos cometidos no mesmo ato.",
+      "Defensores dizem que o texto é uma solução intermediária, que reduz penas sem conceder anistia ampla."
+    ],
+    "argumentos_contra": [
+      "Críticos afirmam que o projeto funciona como uma anistia disfarçada para condenados por ataque à democracia.",
+      "Críticos argumentam que a lei beneficia pessoas específicas, inclusive líderes já condenados pelo STF, e não apenas participantes sem papel de comando.",
+      "Críticos questionam a forma de tramitação no Senado, que tratou a mudança no alcance da lei como emenda de redação, sem devolver o texto à Câmara, e levaram o tema ao STF."
+    ],
+    "situacao": "O presidente vetou o projeto inteiro em 08/01/2026; o Congresso derrubou o veto em 30/04/2026 e a Lei 15.402 foi publicada em 08/05/2026. Em 09/05/2026, o relator no STF suspendeu a aplicação da lei às execuções penais dos condenados até o julgamento das ações que a questionam, marcado para sessão virtual de 4 a 15/12/2026.",
+    "fontes": [
+      {
+        "titulo": "Câmara dos Deputados: ficha do PL 2162/2023",
+        "url": "https://www.camara.leg.br/propostas-legislativas/2358548"
+      },
+      {
+        "titulo": "Agência Senado: PL da dosimetria segue para sanção",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/12/17/pl-da-dosimetria-segue-para-sancao"
+      },
+      {
+        "titulo": "Agência Câmara: Congresso derruba veto e reduz penas de condenados por tentativa de golpe",
+        "url": "http://www.camara.leg.br/noticias/1267930-CONGRESSO-DERRUBA-VETO-E-REDUZ-PENAS-DE-CONDENADOS-POR-TENTATIVA-DE-GOLPE"
+      },
+      {
+        "titulo": "STF: Relator suspende aplicação da Lei da Dosimetria a execuções penais no STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/"
+      },
+      {
+        "titulo": "Congresso em Foco: Moraes libera processos da Lei da Dosimetria para julgamento",
+        "url": "https://www.congressoemfoco.com.br/noticia/131752/moraes-libera-processos-da-lei-da-dosimetria-para-julgamento"
+      }
+    ]
+  },
+  "fiscal-pec": {
+    "titulo_simples": "Pacote fiscal: PEC que restringe o abono salarial e muda regras do Fundeb",
+    "o_que_e": "É a parte do pacote de corte de gastos de 2024 que precisava mudar a Constituição. Ela reduz aos poucos o número de trabalhadores com direito ao abono salarial do PIS/Pasep, direciona parte do Fundeb para escolas em tempo integral e muda a forma de definir quais pagamentos podem ficar fora do teto salarial do serviço público. Tramitou como PEC 45/2024 (apensada à PEC 31/2007) na Câmara e PEC 54/2024 no Senado, e virou a Emenda Constitucional 135.",
+    "o_que_muda": [
+      "Abono salarial: o limite de renda deixa de ser de dois salários mínimos e passa a ser um valor fixo (R$ 2.640) corrigido só pela inflação (INPC) a partir de 2026, até chegar ao equivalente a 1,5 salário mínimo.",
+      "Fundeb: em 2025, até 10% dos repasses da União podem financiar matrículas em tempo integral; a partir de 2026, estados e municípios devem aplicar ao menos 4% do fundo nessa finalidade.",
+      "Supersalários: as parcelas que podem ficar fora do teto salarial passam a ser definidas por lei ordinária nacional; até lá, continuam valendo as regras atuais.",
+      "A Desvinculação de Receitas da União (DRU), que dá ao governo liberdade para usar parte da arrecadação, é prorrogada até 2032.",
+      "O governo pode reduzir ou limitar despesas com subsídios e benefícios financeiros para cumprir as regras fiscais."
+    ],
+    "argumentos_a_favor": [
+      "Defensores afirmam que as medidas ajudam a conter o crescimento dos gastos obrigatórios e a retomar o equilíbrio das contas públicas.",
+      "Defensores argumentam que são ajustes pontuais que não retiram direitos sociais e buscam direcionar o gasto a quem mais precisa.",
+      "Defensores dizem que a transição do abono é gradual e preserva o benefício para os trabalhadores de menor renda."
+    ],
+    "argumentos_contra": [
+      "Críticos argumentam que a mudança no abono reduz a quantidade de trabalhadores que recebem o benefício.",
+      "Críticos afirmam que as regras sobre supersalários não limitam de fato os pagamentos acima do teto e podem até facilitar exceções.",
+      "Críticos apontaram que o texto foi votado com pouco debate com a sociedade e questionaram o uso de recursos do Fundeb fora do ensino, ponto que acabou retirado pelo Senado."
+    ],
+    "situacao": "Promulgada pelo Congresso Nacional em 20/12/2024 como Emenda Constitucional 135, em vigor desde a publicação. O trecho aprovado pela Câmara que permitia usar o Fundeb na merenda escolar foi retirado pelo Senado e não entrou no texto final.",
+    "fontes": [
+      {
+        "titulo": "Planalto: Emenda Constitucional nº 135, de 20 de dezembro de 2024",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara aprova em segundo turno a PEC do corte de gastos do governo",
+        "url": "https://www.camara.leg.br/noticias/1123392-camara-aprova-em-segundo-turno-a-pec-do-corte-de-gastos-do-governo/"
+      },
+      {
+        "titulo": "Agência Senado: Aprovada PEC que corta gastos e restringe abono do PIS/Pasep",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/aprovada-pec-que-corta-gastos-e-restringe-abono-do-pis-pasep"
+      },
+      {
+        "titulo": "Agência Câmara: Congresso promulga emenda constitucional que corta gastos e restringe abono do PIS/Pasep",
+        "url": "https://www.camara.leg.br/noticias/1124157-congresso-promulga-emenda-constitucional-que-corta-gastos-e-restringe-abono-do-pis-pasep/"
+      }
+    ]
+  },
+  "fiscal-plp": {
+    "titulo_simples": "Pacote fiscal: travas automáticas de gastos quando as contas fecham no vermelho",
+    "o_que_e": "O PLP 210/2024 altera a lei do arcabouço fiscal, que define limites para os gastos do governo federal. Ele cria gatilhos, isto é, travas automáticas que passam a valer quando o governo fecha o ano com déficit (gasta mais do que arrecada, sem contar juros) ou quando os gastos livres do orçamento caem. O projeto virou a Lei Complementar 211/2024.",
+    "o_que_muda": [
+      "Se houver déficit primário a partir de 2025, fica proibido criar, ampliar ou prorrogar benefícios tributários até as contas voltarem ao superávit.",
+      "Até 2030, em ano de déficit, os gastos com pessoal de cada Poder não podem crescer mais de 0,6% acima da inflação, exceto valores de decisões judiciais.",
+      "A partir do orçamento de 2027, as mesmas travas valem se as despesas discricionárias (não obrigatórias) caírem em relação ao ano anterior.",
+      "Entre 2025 e 2030, sobras de cinco fundos federais podem ser usadas para pagar a dívida pública.",
+      "Revoga a lei que recriava o seguro obrigatório para vítimas de trânsito (SPVAT, antigo DPVAT)."
+    ],
+    "argumentos_a_favor": [
+      "Defensores afirmam que as travas reforçam o arcabouço fiscal e ajudam a estabilizar a dívida pública.",
+      "Defensores argumentam que impedir novos benefícios tributários em anos de déficit evita a perda de arrecadação quando as contas estão no vermelho.",
+      "Defensores dizem que o pacote como um todo gera economia relevante para o governo nos dois anos seguintes."
+    ],
+    "argumentos_contra": [
+      "Críticos que defendiam cortes maiores consideram as medidas insuficientes e afirmam que a economia prevista pelo governo está superestimada.",
+      "Críticos que se opunham aos cortes argumentam que eles eram desnecessários e que limitar o crescimento dos gastos com pessoal prejudica os servidores públicos.",
+      "Críticos apontaram que a proibição de renovar benefícios tributários pode afetar setores que dependem deles, como o esporte financiado pela Lei de Incentivo."
+    ],
+    "situacao": "Sancionada com veto parcial como Lei Complementar 211, de 30/12/2024. O veto atinge o artigo sobre bloqueio e contingenciamento de emendas parlamentares e, segundo a página do Congresso Nacional, ainda não foi votado pelo Congresso.",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei Complementar nº 211, de 30 de dezembro de 2024",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp211.htm"
+      },
+      {
+        "titulo": "Agência Câmara: Aprovado texto-base de projeto do ajuste fiscal que prevê novo limite de gastos em caso de déficit nas contas",
+        "url": "https://www.camara.leg.br/noticias/1122666-aprovado-texto-base-de-projeto-do-ajuste-fiscal-que-preve-novo-limite-de-gastos-em-caso-de-deficit-nas-contas"
+      },
+      {
+        "titulo": "Agência Senado: Senado aprova limite de gastos mais duro em caso de déficit; texto vai à sanção",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/12/19/senado-aprova-limite-de-gastos-mais-duro-em-caso-de-deficit-texto-vai-a-sancao"
+      },
+      {
+        "titulo": "Agência Senado: Sancionada lei que limita gastos públicos em caso de déficit primário",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/01/02/sancionada-lei-que-limita-gastos-publicos-em-caso-de-deficit-primario"
+      },
+      {
+        "titulo": "Congresso Nacional: Veto nº 48/2024 (PLP 210/2024)",
+        "url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17009"
+      }
+    ]
+  },
+  "fiscal-pl": {
+    "titulo_simples": "Pacote fiscal: limite ao aumento do salário mínimo e novas regras para o BPC",
+    "o_que_e": "O PL 4614/2024 faz parte do pacote de corte de gastos de 2024. Ele limita o ganho real (acima da inflação) do salário mínimo até 2030 e muda regras de acesso e de cadastro do Benefício de Prestação Continuada (BPC), pago a idosos e pessoas com deficiência de baixa renda, e de programas como o Bolsa Família. O projeto virou a Lei 15.077/2024.",
+    "o_que_muda": [
+      "Entre 2025 e 2030, o aumento real do salário mínimo fica entre 0,6% e 2,5% ao ano, seguindo os limites do arcabouço fiscal.",
+      "BPC passa a exigir cadastro biométrico e atualização no Cadastro Único a cada 24 meses, no máximo.",
+      "Para calcular a renda familiar do BPC, somam-se os rendimentos de todos que moram na mesma casa; o BPC recebido por outro familiar não entra na conta.",
+      "Programas que usam o Cadastro Único passam a exigir atualização a cada 24 meses (antes, 48), com aviso prévio de 90 dias antes da suspensão do benefício."
+    ],
+    "argumentos_a_favor": [
+      "Defensores afirmam que as mudanças combatem fraudes e tornam os gastos com benefícios sustentáveis.",
+      "Defensores argumentam que, sem ajustes, o BPC teria um crescimento que comprometeria o programa no longo prazo.",
+      "Defensores dizem que a regra do salário mínimo mantém ganho real todos os anos, dentro dos limites das contas públicas."
+    ],
+    "argumentos_contra": [
+      "Críticos afirmam que as regras dificultam o acesso ao BPC de pessoas com deficiência, especialmente na versão aprovada pelo Congresso, que excluía deficiências leves.",
+      "Críticos argumentam que limitar o reajuste do salário mínimo atinge aposentados e beneficiários que recebem um salário mínimo.",
+      "Críticos sustentam que o combate a fraudes não justifica cortes em programas sociais e que a economia obtida é pequena."
+    ],
+    "situacao": "Sancionada com vetos parciais como Lei 15.077, publicada em 27/12/2024. Foi vetado, entre outros pontos, o trecho que deixava pessoas com deficiência leve fora do BPC; os vetos foram mantidos pelo Congresso.",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 15.077, de 27 de dezembro de 2024",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/Lei/L15077.htm"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara aprova projeto que muda regras de aumento do salário mínimo e de acesso ao BPC",
+        "url": "https://www.camara.leg.br/noticias/1123798-camara-aprova-projeto-que-limita-o-aumento-do-salario-minimo-e-restringe-acesso-ao-bpc"
+      },
+      {
+        "titulo": "Agência Senado: Novas regras sobre reajuste do salário mínimo e acesso ao BPC vão à sanção",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/novas-regras-sobre-reajuste-do-salario-minimo-e-acesso-ao-bpc-vao-a-sancao"
+      },
+      {
+        "titulo": "Agência Senado: Sancionada com veto lei que endurece regras do BPC",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/12/30/sancionada-com-veto-lei-que-endurece-regras-do-bpc"
+      },
+      {
+        "titulo": "Câmara dos Deputados (Legislação): dados da Lei nº 15.077/2024",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2024/lei-15077-27-dezembro-2024-796833-norma-pl.html"
+      }
+    ]
+  }
+}

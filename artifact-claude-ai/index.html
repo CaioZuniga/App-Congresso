@@ -1,0 +1,480 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .pl-wrap { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .pl-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .pl-sub { color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; max-width: 60em; }
+  .pl-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); }
+  .pl-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .pl-chips { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); min-height: 2.2em; }
+  .pl-chip { font: inherit; font-size: var(--cds-font-size-body); padding: 6px 14px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+  .pl-chip[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+  .pl-resumo { font-size: var(--cds-font-size-heading); margin: 0; min-height: 1.4em; }
+  .pl-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--cds-gap-lg); min-height: 120px; }
+  .pl-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
+  .pl-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--cds-gap-sm); flex-wrap: wrap; }
+  .pl-casa { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-heading); }
+  .pl-placar { display: flex; gap: var(--cds-gap-lg); align-items: baseline; }
+  .pl-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+  .pl-lbl { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: block; }
+  .pl-vazio { color: var(--color-fg-muted); padding: var(--cds-pad-md) 0; margin: 0; }
+
+  .pl-toolbar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: center; justify-content: space-between; margin-bottom: var(--cds-gap-md); }
+  .pl-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: 999px; overflow: hidden; }
+  .pl-seg button { font: inherit; border: 0; padding: 6px 16px; background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+  .pl-seg button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+  .pl-legend { display: flex; gap: var(--cds-gap-md); flex-wrap: wrap; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); align-items: center; }
+  .pl-sw { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; background: var(--cds-chart-muted); }
+
+  .pl-plen { display: flex; flex-wrap: wrap; gap: var(--cds-gap-lg); align-items: flex-start; }
+  .pl-seats { flex: 999 1 460px; min-width: 0; position: relative; display: flex; flex-wrap: wrap; gap: var(--cds-gap-md) var(--cds-gap-lg); align-content: flex-start; min-height: 240px; }
+  .pl-bloco { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .pl-bloco-head { font-size: var(--cds-font-size-caption); display: flex; gap: 6px; align-items: baseline; white-space: nowrap; }
+  .pl-bloco-head b { font-weight: var(--cds-font-weight-medium); }
+  .pl-bloco-ex { flex-basis: 100%; border-top: 1px dashed var(--color-border-line); padding-top: var(--cds-gap-md); }
+  .pl-grid { display: grid; gap: 3px; }
+  .pl-seat { width: var(--seat, 13px); height: var(--seat, 13px); padding: 0; border: 0; border-radius: 40% 40% 25% 25%; cursor: pointer; background: var(--cds-chart-muted); }
+  .pl-seat:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 1px; }
+  .pl-seat.pl-sel { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  .pl-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 3; }
+
+  .pl-perfil { flex: 1 1 280px; max-width: 100%; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+  .pl-pf-top { display: flex; gap: var(--cds-gap-md); align-items: center; }
+  .pl-avatar { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-weight: var(--cds-font-weight-medium); background: var(--color-bg); border: 1px solid var(--color-border-line); }
+  .pl-pf-nome { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-heading); margin: 0; }
+  .pl-dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; font-size: var(--cds-font-size-body); }
+  .pl-dl dt { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); align-self: center; }
+  .pl-dl dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+  .pl-hist { display: flex; flex-direction: column; gap: 6px; }
+  .pl-hist-row { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; padding: 6px 0; border-top: 1px solid var(--color-border-line); }
+  .pl-hist-row .pl-muted { grid-column: 1 / -1; }
+
+  .pl-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); margin-bottom: var(--cds-gap-sm); align-items: center; }
+  .pl-input { font: inherit; padding: 6px 10px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); min-width: 0; flex: 1 1 220px; max-width: 360px; }
+  .pl-tablewrap { overflow-x: auto; }
+  .pl-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-body); }
+  .pl-table th, .pl-table td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pl-table th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .pl-table tbody tr { cursor: pointer; }
+  .pl-table tbody tr:hover { background: var(--color-panel); }
+  .pl-v { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pl-scroll { max-height: 480px; overflow-y: auto; }
+  .pl-foot summary { cursor: pointer; color: var(--color-fg-muted); }
+  .pl-foot p { color: var(--color-fg-muted); max-width: 60em; }
+</style>
+
+<div class="pl-wrap">
+  <header id="topo">
+    <h1 class="pl-title">Placar das grandes votações</h1>
+    <p class="pl-sub">Só a votação decisiva de cada pauta (texto principal ou 2º turno, no caso de PEC), com o voto oficial de cada deputado e senador. Requerimentos, destaques e votações de procedimento ficam de fora.</p>
+  </header>
+
+  <section id="pautas">
+    <h2 class="pl-h2">Escolha a pauta</h2>
+    <div class="pl-chips dash-skeleton" data-draw="chips" data-source="votacoes"></div>
+  </section>
+
+  <section id="resultado">
+    <p class="pl-resumo dash-skeleton" data-draw="resumo">—</p>
+    <div class="pl-cards" data-draw="cards" data-source="votacoes"></div>
+  </section>
+
+  <section id="plenario">
+    <div class="pl-toolbar">
+      <div class="pl-seg" role="group" aria-label="Casa">
+        <button type="button" class="pl-casa-btn" data-casa="Câmara" aria-pressed="true">Câmara</button>
+        <button type="button" class="pl-casa-btn" data-casa="Senado" aria-pressed="false">Senado</button>
+      </div>
+      <div class="pl-legend">
+        <span><span class="pl-sw" data-cor="Sim"></span>A favor</span>
+        <span><span class="pl-sw" data-cor="Não"></span>Contra</span>
+        <span><span class="pl-sw" data-cor="outro"></span>Abstenção, obstrução ou presidente</span>
+        <span><span class="pl-sw"></span>Não votou ou não estava no mandato</span>
+      </div>
+    </div>
+    <div class="pl-plen">
+      <div class="pl-seats" data-draw="plenario" data-source="parlamentares votos bloco_votos bancadas"></div>
+      <aside class="pl-perfil" id="perfil" data-draw="perfil" data-source="parlamentares votos por_partido"></aside>
+    </div>
+    <p class="pl-muted">Cada bloco é a bancada atual de um partido, e cada cadeira é sempre a mesma pessoa, em todas as pautas. Quem votou numa dessas pautas e já deixou o mandato fica no bloco tracejado no fim. Clique numa cadeira para ver o perfil.</p>
+  </section>
+
+  <section id="busca">
+    <h2 class="pl-h2">Buscar parlamentar</h2>
+    <div class="pl-controls">
+      <input class="pl-input" id="pl-busca" type="search" placeholder="Digite um nome, ex.: Tabata, Mourão…" aria-label="Buscar parlamentar">
+    </div>
+    <div class="pl-tablewrap" data-draw="historico" data-source="historico"></div>
+  </section>
+
+  <section id="lista">
+    <h2 class="pl-h2">Lista nominal da pauta escolhida</h2>
+    <div class="pl-controls">
+      <select class="dash-select" id="pl-casa" aria-label="Casa">
+        <option value="">Câmara e Senado</option>
+        <option value="Câmara">Só Câmara</option>
+        <option value="Senado">Só Senado</option>
+      </select>
+      <select class="dash-select" id="pl-voto" aria-label="Voto">
+        <option value="">Todos os votos</option>
+        <option value="Sim">A favor (Sim)</option>
+        <option value="Não">Contra (Não)</option>
+        <option value="outros">Outros</option>
+      </select>
+      <select class="dash-select" data-draw="uf" aria-label="Estado" data-source="votos"></select>
+    </div>
+    <div class="pl-tablewrap pl-scroll" data-draw="lista" data-source="votos"></div>
+  </section>
+
+  <details class="pl-foot" id="metodo">
+    <summary>De onde vêm os dados e como as votações foram escolhidas</summary>
+    <p>Os votos e os perfis foram baixados das APIs de dados abertos da Câmara (dadosabertos.camara.leg.br) e do Senado (legis.senado.leg.br/dadosabertos). Cada pauta tem dezenas de votações registradas; aqui entra só a que decidiu o texto: o 2º turno nas PECs e a aprovação do texto-base nos projetos de lei. O pacote fiscal de dez/2024 foi dividido nas suas três peças. As bancadas são a composição atual; o partido que aparece em cada votação é o da época. Na Câmara, a lista oficial traz só quem registrou voto. Os dados não são ao vivo: cada pauta nova precisa ser acrescentada.</p>
+  </details>
+</div>
+
+<script>
+  window.PL = window.PL || { pauta: '6x1', busca: '', casa: '', voto: '', uf: '', plen: 'Câmara', sel: null };
+  window.PL_MESES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  window.PL_data = function (s) { const p = String(s || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + window.PL_MESES[+p[1] - 1] + ' ' + p[0] : (s || ''); };
+  window.PL_NOTAS = { blindagem: { Senado: 'Não houve votação no plenário do Senado: a PEC foi rejeitada na CCJ do Senado em setembro de 2025 e arquivada.' } };
+  window.PL_cor = function (v) {
+    if (v === 'Sim') return dash.colors[0];
+    if (v === 'Não') return dash.colors[1];
+    if (v === 'Abstenção' || v === 'Obstrução' || v === 'Presidente' || v === 'outro') return dash.colors[2];
+    return 'var(--cds-chart-muted)';
+  };
+  window.PL_curto = { '6x1': 'Fim da 6x1', 'blindagem': 'Blindagem', 'dosimetria': 'Dosimetria', 'fiscal-pec': 'Fiscal: PEC', 'fiscal-plp': 'Fiscal: PLP 210', 'fiscal-pl': 'Fiscal: PL 4614' };
+  window.PL_chip = function (v) {
+    const s = document.createElement('span'); s.className = 'pl-v'; s.textContent = v;
+    if (v === 'Sim' || v === 'Não') { s.style.background = window.PL_cor(v); s.style.color = 'var(--color-bg)'; s.style.borderColor = 'transparent'; }
+    return s;
+  };
+  window.PL_abrir = function (casa, id) {
+    window.PL.sel = { casa, id: String(id) };
+    if (window.PL.plen !== casa) { window.PL.plen = casa; document.querySelectorAll('.pl-casa-btn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.casa === casa))); }
+    dash.draw('plenario'); dash.draw('perfil');
+    document.querySelectorAll('#perfil').forEach((p) => { if (p.getBoundingClientRect().top < 0 || p.getBoundingClientRect().top > window.innerHeight) p.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); });
+  };
+
+  dash.calc('por_partido', {
+    title: 'Votos por partido em cada votação',
+    description: 'Quantos votos a favor, contra e outros cada partido (o da época) deu em cada votação.',
+    inputs: ['votos'],
+    fn: (votos) => {
+      const m = new Map();
+      for (const v of votos) {
+        const k = v.pauta + '|' + v.casa + '|' + v.partido;
+        let r = m.get(k);
+        if (!r) { r = { chave: k, pauta: v.pauta, casa: v.casa, partido: v.partido, sim: 0, nao: 0, outros: 0 }; m.set(k, r); }
+        if (v.voto === 'Sim') r.sim++; else if (v.voto === 'Não') r.nao++; else r.outros++;
+      }
+      return [...m.values()];
+    }
+  });
+
+  dash.calc('bancadas', {
+    title: 'Cadeiras de cada bancada',
+    description: 'Quantos parlamentares em exercício cada partido tem hoje, mais o grupo de quem já saiu do mandato.',
+    inputs: ['parlamentares'],
+    fn: (parlamentares) => {
+      const m = new Map();
+      for (const p of parlamentares) {
+        const bloco = p.em_exercicio === 'sim' ? p.partido : 'Saíram do mandato';
+        const k = p.casa + '|' + bloco;
+        if (!m.has(k)) m.set(k, { chave: k, casa: p.casa, bloco, cadeiras: 0 });
+        m.get(k).cadeiras++;
+      }
+      return [...m.values()];
+    }
+  });
+
+  dash.calc('bloco_votos', {
+    title: 'Votos de cada bancada atual',
+    description: 'Em cada votação, quantos membros de cada bancada atual votaram a favor e contra.',
+    inputs: ['parlamentares', 'votos'],
+    fn: (parlamentares, votos) => {
+      const bloco = new Map(parlamentares.map((p) => [p.casa + '|' + p.id, p.em_exercicio === 'sim' ? p.partido : 'Saíram do mandato']));
+      const m = new Map();
+      for (const v of votos) {
+        const b = bloco.get(v.casa + '|' + v.id); if (!b) continue;
+        const k = v.pauta + '|' + v.casa + '|' + b;
+        if (!m.has(k)) m.set(k, { chave: k, pauta: v.pauta, casa: v.casa, bloco: b, sim: 0, nao: 0 });
+        const r = m.get(k); if (v.voto === 'Sim') r.sim++; else if (v.voto === 'Não') r.nao++;
+      }
+      return [...m.values()];
+    }
+  });
+
+  dash.calc('historico', {
+    title: 'Voto de cada parlamentar em cada pauta',
+    description: 'Uma linha por parlamentar, com o voto em cada pauta; partido e UF da votação mais recente.',
+    inputs: ['votos', 'votacoes'],
+    fn: (votos, votacoes) => {
+      const datas = new Map(votacoes.map((x) => [x.pauta + '|' + x.casa, x.data]));
+      const m = new Map();
+      for (const v of votos) {
+        const k = v.casa + '|' + v.id;
+        const d = datas.get(v.pauta + '|' + v.casa) || '';
+        let r = m.get(k);
+        if (!r) { r = { chave: k, id: v.id, parlamentar: v.parlamentar, casa: v.casa, partido: v.partido, uf: v.uf, _d: d }; m.set(k, r); }
+        if (d >= r._d) { r.partido = v.partido; r.uf = v.uf; r.parlamentar = v.parlamentar; r._d = d; }
+        r[v.pauta] = v.voto;
+      }
+      return [...m.values()].map((r) => { const o = { ...r }; delete o._d; return o; });
+    }
+  });
+
+  document.querySelectorAll('.pl-sw[data-cor]').forEach((s) => { s.style.background = window.PL_cor(s.dataset.cor); });
+  document.querySelectorAll('.pl-casa-btn').forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.casa === window.PL.plen));
+    b.addEventListener('click', () => {
+      window.PL.plen = b.dataset.casa;
+      document.querySelectorAll('.pl-casa-btn').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      dash.draw('plenario');
+    });
+  });
+
+  dash.draw('chips', (el) => {
+    const s = dash.data('votacoes');
+    if (s.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (s.status !== 'ok') { el.textContent = 'Não foi possível carregar as pautas.'; return; }
+    const vistos = []; const titulos = {};
+    for (const r of s.data) if (!titulos[r.pauta]) { titulos[r.pauta] = r.tema; vistos.push(r.pauta); }
+    el.replaceChildren(...vistos.map((p) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'pl-chip';
+      b.textContent = titulos[p];
+      b.setAttribute('aria-pressed', String(window.PL.pauta === p));
+      b.addEventListener('click', () => { window.PL.pauta = p; window.PL.uf = ''; ['chips', 'resumo', 'cards', 'plenario', 'uf', 'lista'].forEach((n) => dash.draw(n)); });
+      return b;
+    }));
+  });
+
+  dash.draw('resumo', (el) => {
+    const s = dash.data('votacoes');
+    if (s.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (s.status !== 'ok') { el.textContent = '—'; return; }
+    const rows = s.data.filter((r) => r.pauta === window.PL.pauta);
+    if (!rows.length) { el.textContent = '—'; return; }
+    const parts = [document.createTextNode(rows[0].tema + ' — ')];
+    rows.forEach((r, i) => {
+      if (i) parts.push(document.createTextNode('; '));
+      const w = 'pauta=' + r.pauta + '&casa=' + r.casa;
+      const a = document.createElement('span'); a.textContent = r.sim; a.dataset.source = 'votacoes'; a.dataset.field = 'sim'; a.dataset.where = w;
+      const b = document.createElement('span'); b.textContent = r.nao; b.dataset.source = 'votacoes'; b.dataset.field = 'nao'; b.dataset.where = w;
+      parts.push(document.createTextNode(r.casa + ': '), a, document.createTextNode(' a favor, '), b, document.createTextNode(' contra'));
+    });
+    if (rows.length === 1) parts.push(document.createTextNode('; não passou pelo plenário da outra Casa'));
+    parts.push(document.createTextNode('.'));
+    el.replaceChildren(...parts);
+  });
+
+  dash.draw('cards', (el) => {
+    const s = dash.data('votacoes');
+    if (s.status === 'loading') { el.replaceChildren(); return; }
+    if (s.status !== 'ok') { el.textContent = 'Não foi possível carregar as votações.'; return; }
+    const pauta = window.PL.pauta;
+    el.replaceChildren(...['Câmara', 'Senado'].map((casa) => {
+      const card = document.createElement('div'); card.className = 'pl-card'; card.id = 'card-' + (casa === 'Câmara' ? 'camara' : 'senado');
+      const r = s.data.find((x) => x.pauta === pauta && x.casa === casa);
+      const head = document.createElement('div'); head.className = 'pl-card-head';
+      const t = document.createElement('span'); t.className = 'pl-casa'; t.textContent = casa; head.append(t);
+      if (!r) {
+        card.append(head);
+        const p = document.createElement('p'); p.className = 'pl-vazio';
+        p.textContent = (window.PL_NOTAS[pauta] && window.PL_NOTAS[pauta][casa]) || 'Esta pauta não teve votação nominal no plenário desta Casa.';
+        card.append(p); return card;
+      }
+      const w = 'pauta=' + r.pauta + '&casa=' + r.casa;
+      const mk = (tag, cls, txt, field) => { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = txt; if (field) { e.dataset.source = 'votacoes'; e.dataset.field = field; e.dataset.where = w; } return e; };
+      head.append(mk('span', 'pl-muted', window.PL_data(r.data), 'data'));
+      card.append(head);
+      const info = document.createElement('div'); info.className = 'pl-muted';
+      info.append(mk('span', '', r.materia, 'materia'), document.createTextNode(' · '), mk('span', '', r.descricao, 'descricao'));
+      if (/^https:\/\//.test(r.link || '')) { const a = document.createElement('a'); a.href = r.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'ver no site oficial'; info.append(document.createTextNode(' · '), a); }
+      card.append(info);
+      const placar = document.createElement('div'); placar.className = 'pl-placar';
+      const b1 = document.createElement('div'); b1.append(mk('span', 'pl-lbl', 'A favor'), mk('span', 'pl-num', r.sim, 'sim'));
+      const b2 = document.createElement('div'); b2.append(mk('span', 'pl-lbl', 'Contra'), mk('span', 'pl-num', r.nao, 'nao'));
+      placar.append(b1, b2); card.append(placar);
+      return card;
+    }));
+  });
+
+  dash.draw('plenario', (el) => {
+    const P = dash.data('parlamentares'), V = dash.data('votos'), B = dash.data('bancadas'), BV = dash.data('bloco_votos');
+    if ([P, V].some((x) => x.status === 'error')) { const p = document.createElement('p'); p.className = 'pl-vazio'; p.textContent = 'Não foi possível carregar as cadeiras.'; el.replaceChildren(p); return; }
+    if (P.status !== 'ok' || V.status !== 'ok') { const p = document.createElement('p'); p.className = 'pl-vazio'; p.textContent = 'Carregando o plenário…'; el.replaceChildren(p); return; }
+    const casa = window.PL.plen, pauta = window.PL.pauta, sel = window.PL.sel;
+    const voto = new Map(V.data.filter((v) => v.pauta === pauta && v.casa === casa).map((v) => [String(v.id), v.voto]));
+    const blocos = new Map();
+    for (const p of P.data) {
+      if (p.casa !== casa) continue;
+      const b = p.em_exercicio === 'sim' ? p.partido : 'Saíram do mandato';
+      if (!blocos.has(b)) blocos.set(b, []);
+      blocos.get(b).push(p);
+    }
+    const ordem = [...blocos.keys()].sort((a, b) => (a === 'Saíram do mandato') - (b === 'Saíram do mandato') || blocos.get(b).length - blocos.get(a).length || a.localeCompare(b));
+    const seat = casa === 'Senado' ? 20 : 13;
+    el.style.setProperty('--seat', seat + 'px');
+    const tip = document.createElement('div'); tip.className = 'pl-tip'; tip.hidden = true;
+    const nodes = ordem.map((b) => {
+      const membros = blocos.get(b).slice().sort((x, y) => x.nome.localeCompare(y.nome));
+      const box = document.createElement('div'); box.className = 'pl-bloco' + (b === 'Saíram do mandato' ? ' pl-bloco-ex' : '');
+      box.id = 'bloco-' + casa + '-' + b;
+      const head = document.createElement('div'); head.className = 'pl-bloco-head';
+      const nm = document.createElement('b'); nm.textContent = b;
+      const nc = document.createElement('span'); nc.className = 'pl-muted'; nc.textContent = membros.length;
+      nc.dataset.source = 'bancadas'; nc.dataset.field = 'cadeiras'; nc.dataset.where = 'chave=' + casa + '|' + b;
+      head.append(nm, nc);
+      const bv = BV.status === 'ok' ? BV.data.find((r) => r.chave === pauta + '|' + casa + '|' + b) : null;
+      if (bv) {
+        const w = 'chave=' + bv.chave;
+        const s1 = document.createElement('span'); s1.textContent = bv.sim; s1.dataset.source = 'bloco_votos'; s1.dataset.field = 'sim'; s1.dataset.where = w; s1.style.color = window.PL_cor('Sim');
+        const s2 = document.createElement('span'); s2.textContent = bv.nao; s2.dataset.source = 'bloco_votos'; s2.dataset.field = 'nao'; s2.dataset.where = w; s2.style.color = window.PL_cor('Não');
+        const wrap = document.createElement('span'); wrap.className = 'pl-muted'; wrap.append('· ', s1, ' sim · ', s2, ' não');
+        head.append(wrap);
+      }
+      const cols = b === 'Saíram do mandato' ? Math.min(membros.length, casa === 'Senado' ? 9 : 24) : Math.max(3, Math.min(membros.length, Math.ceil(Math.sqrt(membros.length * 1.8))));
+      const grid = document.createElement('div'); grid.className = 'pl-grid';
+      grid.style.gridTemplateColumns = `repeat(${cols}, ${seat}px)`;
+      for (const m of membros) {
+        const v = voto.get(String(m.id)) || '';
+        const bt = document.createElement('button'); bt.type = 'button'; bt.className = 'pl-seat';
+        if (sel && sel.casa === casa && sel.id === String(m.id)) bt.classList.add('pl-sel');
+        bt.style.background = window.PL_cor(v);
+        const desc = `${m.nome} (${m.partido}-${m.uf}): ${v || 'não votou'}`;
+        bt.setAttribute('aria-label', desc);
+        bt.addEventListener('pointerenter', () => {
+          tip.textContent = desc; tip.hidden = false;
+          const r0 = el.getBoundingClientRect(), r1 = bt.getBoundingClientRect();
+          const tw = tip.offsetWidth;
+          tip.style.left = Math.max(0, Math.min(r1.left - r0.left - tw / 2 + seat / 2, el.clientWidth - tw)) + 'px';
+          tip.style.top = (r1.top - r0.top - tip.offsetHeight - 6) + 'px';
+        });
+        bt.addEventListener('pointerleave', () => { tip.hidden = true; });
+        bt.addEventListener('click', () => window.PL_abrir(casa, m.id));
+        grid.append(bt);
+      }
+      box.append(head, grid);
+      return box;
+    });
+    el.replaceChildren(...nodes, tip);
+  });
+
+  dash.draw('perfil', (el) => {
+    const sel = window.PL.sel;
+    const P = dash.data('parlamentares'), V = dash.data('votos'), PP = dash.data('por_partido'), VT = dash.data('votacoes');
+    const msg = (t) => { const p = document.createElement('p'); p.className = 'pl-vazio'; p.textContent = t; el.replaceChildren(p); };
+    if (!sel) { msg('Clique numa cadeira para ver o perfil do parlamentar e como ele votou em cada pauta.'); return; }
+    if (P.status !== 'ok' || V.status !== 'ok' || VT.status !== 'ok') { msg(P.status === 'error' ? 'Não foi possível carregar o perfil.' : 'Carregando…'); return; }
+    const p = P.data.find((x) => x.casa === sel.casa && String(x.id) === sel.id);
+    if (!p) { msg('Parlamentar não encontrado.'); return; }
+    const wP = 'casa=' + p.casa + '&id=' + p.id;
+    const mk = (tag, cls, txt, field) => { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = txt; if (field) { e.dataset.source = 'parlamentares'; e.dataset.field = field; e.dataset.where = wP; } return e; };
+    const top = document.createElement('div'); top.className = 'pl-pf-top';
+    const av = document.createElement('div'); av.className = 'pl-avatar';
+    av.textContent = p.nome.split(/\s+/).filter(Boolean).map((s) => s[0]).slice(0, 2).join('').toUpperCase();
+    const nb = document.createElement('div');
+    const sub = document.createElement('div'); sub.className = 'pl-muted';
+    sub.append(mk('span', '', p.partido, 'partido'), '-', mk('span', '', p.uf, 'uf'), ' · ', p.casa === 'Câmara' ? 'Deputado(a) federal' : 'Senador(a)');
+    nb.append(mk('h3', 'pl-pf-nome', p.nome, 'nome'), sub);
+    top.append(av, nb);
+    const dl = document.createElement('dl'); dl.className = 'pl-dl';
+    const add = (lbl, val, field, fmt) => { if (!val) return; const dt = document.createElement('dt'); dt.textContent = lbl; const dd = mk('dd', '', fmt ? fmt(val) : val, field); dl.append(dt, dd); };
+    add('Nome civil', p.nome_civil, 'nome_civil', (s) => s.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase()));
+    add('Nascimento', p.nascimento, 'nascimento', window.PL_data);
+    add('Naturalidade', p.naturalidade, 'naturalidade');
+    add('Escolaridade', p.escolaridade, 'escolaridade');
+    add('Situação', p.em_exercicio === 'sim' ? 'Em exercício' : 'Fora do mandato hoje', null);
+    if (/^https:\/\//.test(p.link || '')) { const dt = document.createElement('dt'); dt.textContent = 'Perfil oficial'; const dd = document.createElement('dd'); const a = document.createElement('a'); a.href = p.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = p.casa === 'Câmara' ? 'camara.leg.br' : 'senado.leg.br'; dd.append(a); dl.append(dt, dd); }
+    const h = document.createElement('div'); h.className = 'pl-hist';
+    const ht = document.createElement('b'); ht.textContent = 'Histórico nas pautas'; h.append(ht);
+    const meus = new Map(V.data.filter((v) => v.casa === p.casa && String(v.id) === String(p.id)).map((v) => [v.pauta, v]));
+    for (const vt of VT.data.filter((x) => x.casa === p.casa)) {
+      const row = document.createElement('div'); row.className = 'pl-hist-row';
+      const nm = document.createElement('span'); nm.textContent = vt.tema;
+      const v = meus.get(vt.pauta);
+      const right = document.createElement('span');
+      const det = document.createElement('span'); det.className = 'pl-muted';
+      if (v) {
+        const c = window.PL_chip(v.voto); c.dataset.source = 'votos'; c.dataset.field = 'voto'; c.dataset.where = 'pauta=' + v.pauta + '&casa=' + v.casa + '&id=' + v.id; right.append(c);
+        const pp = PP.status === 'ok' ? PP.data.find((r) => r.chave === v.pauta + '|' + v.casa + '|' + v.partido) : null;
+        let txt = window.PL_data(vt.data) + ' · votou pelo ' + v.partido;
+        if (pp && (v.voto === 'Sim' || v.voto === 'Não') && pp.sim + pp.nao > 1 && pp.sim !== pp.nao) {
+          const maioria = pp.sim > pp.nao ? 'Sim' : 'Não';
+          txt += v.voto === maioria ? ' · com a maioria do partido' : ' · contra a maioria do partido';
+        }
+        det.textContent = txt;
+      } else {
+        right.append(window.PL_chip('Não votou'));
+        det.textContent = window.PL_data(vt.data) + ' · sem voto registrado (ausente ou fora do mandato)';
+      }
+      row.append(nm, right, det); h.append(row);
+    }
+    el.replaceChildren(top, dl, h);
+  });
+
+  dash.draw('historico', (el) => {
+    const h = dash.data('historico'); const vt = dash.data('votacoes');
+    const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const q = norm(window.PL.busca.trim());
+    const msg = (t) => { const p = document.createElement('p'); p.className = 'pl-vazio'; p.textContent = t; el.replaceChildren(p); };
+    if (h.status !== 'ok' || vt.status !== 'ok') { msg(h.status === 'error' ? 'Não foi possível carregar os votos.' : 'Carregando…'); return; }
+    if (q.length < 2) { msg('Digite pelo menos 2 letras do nome. Clique numa linha para abrir o perfil.'); return; }
+    const found = h.data.filter((r) => norm(r.parlamentar).includes(q)).sort((a, b) => a.parlamentar.localeCompare(b.parlamentar)).slice(0, 60);
+    if (!found.length) { msg('Nenhum parlamentar encontrado com esse nome.'); return; }
+    const pautas = []; for (const r of vt.data) if (!pautas.includes(r.pauta)) pautas.push(r.pauta);
+    const table = document.createElement('table'); table.className = 'pl-table'; table.dataset.source = 'historico'; table.dataset.rowKey = 'chave';
+    const thead = table.createTHead().insertRow();
+    [['parlamentar', 'Parlamentar'], ['casa', 'Casa'], ['partido', 'Partido'], ['uf', 'UF'], ...pautas.map((p) => [p, window.PL_curto[p] || p])].forEach(([f, l]) => { const th = document.createElement('th'); th.dataset.field = f; th.textContent = l; thead.append(th); });
+    const tb = table.createTBody();
+    for (const r of found) {
+      const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.chave);
+      tr.addEventListener('click', () => window.PL_abrir(r.casa, r.id));
+      ['parlamentar', 'casa', 'partido', 'uf'].forEach((f) => { tr.insertCell().textContent = r[f]; });
+      for (const p of pautas) {
+        const td = tr.insertCell(); const v = r[p];
+        if (!v) { td.textContent = '—'; td.className = 'pl-muted'; continue; }
+        td.append(window.PL_chip(v));
+      }
+    }
+    el.replaceChildren(table);
+  });
+
+  dash.draw('uf', (sel) => {
+    const s = dash.data('votos');
+    const ufs = s.status === 'ok' ? [...new Set(s.data.filter((r) => r.pauta === window.PL.pauta).map((r) => r.uf))].sort() : [];
+    sel.replaceChildren(new Option('Todos os estados', ''), ...ufs.map((u) => new Option(u, u)));
+    sel.value = window.PL.uf;
+    sel.onchange = () => { window.PL.uf = sel.value; dash.draw('lista'); };
+  });
+
+  dash.draw('lista', (el) => {
+    const s = dash.data('votos');
+    const msg = (t) => { const p = document.createElement('p'); p.className = 'pl-vazio'; p.textContent = t; el.replaceChildren(p); };
+    if (s.status !== 'ok') { msg(s.status === 'error' ? 'Não foi possível carregar os votos.' : 'Carregando…'); return; }
+    const st = window.PL;
+    const rows = s.data.filter((r) => r.pauta === st.pauta && (!st.casa || r.casa === st.casa) && (!st.uf || r.uf === st.uf) &&
+      (!st.voto || (st.voto === 'outros' ? (r.voto !== 'Sim' && r.voto !== 'Não') : r.voto === st.voto)))
+      .sort((a, b) => a.casa.localeCompare(b.casa) || a.parlamentar.localeCompare(b.parlamentar));
+    if (!rows.length) { msg('Ninguém com esses filtros nesta pauta.'); return; }
+    const table = document.createElement('table'); table.className = 'pl-table'; table.dataset.source = 'votos'; table.dataset.rowKey = 'pauta,casa,id';
+    const thead = table.createTHead().insertRow();
+    [['parlamentar', 'Parlamentar'], ['casa', 'Casa'], ['partido', 'Partido'], ['uf', 'UF'], ['voto', 'Voto']].forEach(([f, l]) => { const th = document.createElement('th'); th.dataset.field = f; th.textContent = l; thead.append(th); });
+    const tb = table.createTBody();
+    for (const r of rows) {
+      const tr = tb.insertRow(); tr.dataset.key = [r.pauta, r.casa, r.id].map(encodeURIComponent).join(',');
+      tr.addEventListener('click', () => window.PL_abrir(r.casa, r.id));
+      ['parlamentar', 'casa', 'partido', 'uf'].forEach((f) => { tr.insertCell().textContent = r[f]; });
+      tr.insertCell().append(window.PL_chip(r.voto));
+    }
+    el.replaceChildren(table);
+  });
+
+  document.querySelectorAll('#pl-busca').forEach((inp) => inp.addEventListener('input', () => { window.PL.busca = inp.value; dash.draw('historico'); }));
+  document.querySelectorAll('#pl-casa').forEach((sel) => sel.addEventListener('change', () => { window.PL.casa = sel.value; dash.draw('lista'); }));
+  document.querySelectorAll('#pl-voto').forEach((sel) => sel.addEventListener('change', () => { window.PL.voto = sel.value; dash.draw('lista'); }));
+</script>

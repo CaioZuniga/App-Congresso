@@ -1,0 +1,129 @@
+# Contexto e histórico do desenvolvimento
+
+## Objetivo do usuário
+
+Ver de forma **visual e fácil** como cada senador e deputado votou em **temas grandes**
+(não em requerimentos, "prioridade" ou votações menores). Exemplos citados: pacote fiscal,
+fim da escala 6x1. Não precisa ser ao vivo.
+
+## Linha do tempo
+
+1. **Pesquisa de ferramentas existentes.** Não há site único que filtre só as grandes pautas.
+   O mais próximo são as matérias de "placar" da imprensa (Congresso em Foco, Gazeta do Povo,
+   jornais regionais) e os portais oficiais (que mostram tudo, sem curadoria).
+2. **Como a contagem é feita.** Os jornais copiam o painel eletrônico oficial. Confirmado pela
+   API da Câmara: 2º turno da PEC 221/2019 (6x1) = 461 Sim, 19 Não, idêntico ao noticiado.
+   Descoberta-chave: essa PEC tem **123 votações registradas**, só 2 relevantes, e nada na API
+   indica qual é a importante → o valor do projeto é a **curadoria**.
+3. **v1 do painel (claude.ai):** seleção de pauta, placar Câmara x Senado, barras por partido,
+   busca de parlamentar com histórico, lista nominal filtrável.
+4. **Ajuste:** partido MISSÃO "não aparecia" — tinha 1 voto (Kim Kataguiri, só na 6x1; antes ele era
+   do UNIÃO). Barras ganharam largura mínima.
+5. **v2 (atual):** "plenário de cadeiras" — cada partido é um bloco, cada cadeira é sempre a mesma
+   pessoa, cor = voto na pauta escolhida (cinza = não votou). Clique abre perfil com dados básicos
+   e histórico (partido da época, votou com/contra a maioria do partido). Barras por partido
+   foram substituídas pelos blocos.
+6. **Exportação** para este projeto (Claude Code), com versão autônoma da página.
+7. **v3 — app (28/11/2026).** O painel virou site + PWA instalável, sem dependências:
+   - Telas: início (lista de pautas), pauta em abas (Entenda, Placar, Partidos, Estados,
+     Quem votou como, Saiba mais), busca de parlamentares, perfil, sobre.
+   - **Ausente x fora do mandato**: Câmara pelo `/deputados/{id}/historico` (situação na data);
+     Senado pela lista da própria votação (quem não aparece não estava no mandato).
+   - **Orientações** de Governo/Oposição/Maioria/Minoria/partidos/blocos (Câmara:
+     `/votacoes/{id}/orientacoes`; Senado: `/plenario/votacao/orientacaoBancada/{data}`, casando
+     pelo `sequencialVotacao`). Blocos abreviados ("Bl MdbPsdRepPode") e federações
+     ("Fdr PT-PCdoB-PV") são decompostos em partidos (`ABREV_BLOCO` em `scripts/api.py`).
+     Blocos truncados com "..." só contam os partidos legíveis.
+   - **Fidelidade** no perfil: % de votos Sim/Não iguais à orientação do partido, do Governo e à
+     maioria da bancada. Com 6 pautas é indicativo — o texto da tela avisa.
+   - **Hemiciclo** em SVG (alternativa aos blocos), **mapa em grade** por UF (escala divergente
+     vermelho–cinza–azul em 5 faixas), **fotos oficiais** (Câmara bandep / Senado UrlFotoParlamentar,
+     ambas via https).
+   - **Resumos** (`config/resumos.json`) redigidos a partir de fontes oficiais, com argumentos dos
+     dois lados e fontes. **Notícias e vídeos** buscados automaticamente nas páginas oficiais de
+     cada proposição (Agência Câmara, Agência Senado, TV Senado) e no evento da sessão da Câmara
+     (`urlRegistro` = YouTube). O RSS do Google Notícias foi descartado: os termos só permitem uso
+     pessoal; a GDELT só cobre ~3 meses.
+   - Cores: Sim azul, Não vermelho, outros amarelo (antes verde/vermelho, ruim para daltônicos).
+     Validado com o validador da skill dataviz; o tema escuro exigiu `#c84c4c`/`#c08800`.
+   - Data da dosimetria na Câmara corrigida para 09/12/2025 (data da sessão na API; o voto foi
+     registrado às 02h58 de 10/12). No Senado também vale a data da sessão (o PL 4614 aparece em
+     19/12/2024; a Agência Senado noticia em 20/12).
+   - Publicação: GitHub Pages + atualização semanal automática (GitHub Actions).
+
+## Pautas e votações escolhidas
+
+| pauta | Casa | votação | matéria | etapa | Sim x Não |
+|---|---|---|---|---|---|
+| 6x1 | Câmara | 2233802-438 | PEC 221/2019 | 2º turno, 27/05/2026 | 461 x 19 |
+| 6x1 | Senado | 7107 | PEC 221/2019 | 2º turno, 14/10/2026 | 75 x 1 |
+| blindagem | Câmara | 2270800-160 | PEC 3/2021 | 2º turno, 16/09/2025 | 344 x 133 |
+| blindagem | Senado | — | — | rejeitada na CCJ (set/2025), não foi ao plenário | — |
+| dosimetria | Câmara | 2358548-89 | PL 2162/2023 | texto-base, 09/12/2025 (sessão) | 291 x 148 |
+| dosimetria | Senado | 7041 | PL 2162/2023 | 17/12/2025 | 48 x 25 |
+| fiscal-pec | Câmara | 347421-221 | PEC 31/2007 (PEC 45/2024 apensada) | 2º turno, 19/12/2024 | 348 x 146 |
+| fiscal-pec | Senado | 6916 | PEC 54/2024 | 2º turno, 19/12/2024 | 55 x 18 |
+| fiscal-plp | Câmara | 2473389-58 | PLP 210/2024 | texto-base, 17/12/2024 | 318 x 149 |
+| fiscal-plp | Senado | 6910 | PLP 210/2024 | texto-base, 19/12/2024 | 72 x 1 |
+| fiscal-pl | Câmara | 2473375-59 | PL 4614/2024 | texto-base, 19/12/2024 | 264 x 209 |
+| fiscal-pl | Senado | 6917 | PL 4614/2024 | 19/12/2024 | 42 x 31 |
+
+O pacote fiscal (dez/2024) foi dividido nas três peças porque os placares são bem diferentes.
+A nota sobre a Blindagem no Senado está fixa no código (`PL_NOTAS` em web/index.html).
+
+## Modelo de dados
+
+- `votos.csv`: pauta, casa, id, parlamentar, partido (**da época**), uf, voto.
+  Votos normalizados: Sim, Não, Abstenção, Obstrução, Presidente, Não votou, Ausente.
+  - Câmara: a API só lista **quem registrou voto** (ausentes não aparecem). "Artigo 17" → Presidente.
+  - Senado: lista todos; P-NRV → "Não votou"; AP/LS/MIS/NCom etc. → "Ausente".
+- `votacoes.csv`: uma linha por pauta+Casa, com metadados e placar Sim/Não.
+- `parlamentares.csv`: id, casa, nome, partido (**atual**), uf, nome_civil, nascimento,
+  naturalidade, escolaridade (só Câmara), link oficial, em_exercicio (sim/não).
+  Inclui 513 deputados + 81 senadores em exercício, mais 68 deputados e 9 senadores que
+  votaram em alguma pauta e já saíram do mandato (partido/UF = da votação mais recente).
+- Chave do parlamentar: `casa + id` (id da Câmara ou código do Senado).
+
+## Decisões de design
+
+- **Cadeiras fixas** = composição atual, agrupada pela bancada **atual**, blocos do maior para o menor.
+  O perfil mostra o partido de cada votação (trocas de partido são comuns).
+- **Bloco "Saíram do mandato"** (tracejado) para quem votou e não está mais no cargo — sem ele,
+  até 42 votos do pacote fiscal ficariam sem cadeira; com ele, as cadeiras somam o placar oficial.
+- **Cinza** mistura "faltou" e "não estava no mandato naquela data" (ex.: suplente que assumiu depois).
+- **Sem fotos**: o runtime do claude.ai bloqueia imagens externas; usamos iniciais. Fora dele,
+  dá para usar `https://www.camara.leg.br/internet/deputado/bandep/{id}.jpg` (campo urlFoto da API)
+  e as fotos do Senado (`UrlFotoParlamentar` em /senador/{cod}.json).
+- Cores: Sim = série 1, Não = série 2, abstenção/obstrução/presidente = série 3, sem voto = cinza.
+- Ordem dos blocos por tamanho (evita juízo de posicionamento ideológico).
+
+## Sobre o código da página
+
+`web/index.html` é o mesmo código do painel do claude.ai, que usa a API `dash`
+(`dash.calc`, `dash.draw`, `dash.data`, `dash.colors`). `web/dash-shim.js` reimplementa só o
+necessário para rodar fora do claude.ai. Calcs existentes: `por_partido`, `bancadas`,
+`bloco_votos`, `historico`. Estado da UI em `window.PL` (pauta, casa do plenário, seleção, filtros).
+Atributos `data-source/data-field/data-where` são marcas de verificação do runtime do claude.ai;
+são inofensivos fora dele.
+
+Se o projeto crescer, é razoável migrar para um framework (ex.: Vite + Svelte/React) e gerar os
+dados em JSON já agregados.
+
+## Próximos passos
+
+Feitos na v3: ausente x fora do mandato, orientações, fidelidade, mapa por estado, fotos,
+hemiciclo, resumos, notícias/vídeos, PWA.
+
+Pendentes:
+- Mais pautas (reforma tributária, arcabouço fiscal, marco temporal etc.) — cada uma com resumo.
+- Checagem automática: comparar o placar baixado com o "Sim: X; Não: Y" da descrição da
+  votação na Câmara (`/votacoes/{id}`, campo `descricao`) e falhar o fluxo se divergir.
+- Revisar `config/resumos.json` depois de 15/12/2026 (julgamento no STF das ADIs da Lei da
+  Dosimetria) e do Veto 48/2024 (PLP 210), que podem mudar a "situação".
+- Orientação do Senado no PL 4614 (19/12/2024) não está na API de orientações; o painel mostra
+  "sem orientação registrada".
+- Lideranças do Senado com nomes de bloco ("Republica", "Banc Fem") não são decompostas em partidos.
+- Vídeos além da sessão: busca no YouTube exigiria chave da YouTube Data API (opcional, via
+  variável de ambiente no fluxo de atualização).
+- Página por partido e comparação entre dois parlamentares.
+- Compartilhamento (link/imagem do voto de um parlamentar numa pauta).

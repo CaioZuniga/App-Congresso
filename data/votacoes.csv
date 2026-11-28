@@ -1,0 +1,12 @@
+pauta,tema,casa,votacao_id,data,materia,descricao,link,sim,nao
+6x1,Fim da escala 6x1,Câmara,2233802-438,2026-05-27,PEC 221/2019,Aprovação em 2º turno,https://www.camara.leg.br/propostas-legislativas/2233802,461,19
+6x1,Fim da escala 6x1,Senado,7107,2026-10-14,PEC 221/2019,Aprovação em 2º turno,https://www25.senado.leg.br/web/atividade/materias/-/materia/174386,75,1
+blindagem,PEC da Blindagem,Câmara,2270800-160,2025-09-16,PEC 3/2021,Aprovação em 2º turno,https://www.camara.leg.br/propostas-legislativas/2270800,344,133
+dosimetria,PL da Dosimetria,Câmara,2358548-89,2025-12-09,PL 2162/2023,Aprovação do texto-base,https://www.camara.leg.br/propostas-legislativas/2358548,291,148
+dosimetria,PL da Dosimetria,Senado,7041,2025-12-17,PL 2162/2023,Aprovação do projeto,,48,25
+fiscal-pec,"Pacote fiscal: PEC (abono, Fundeb, supersalários)",Câmara,347421-221,2024-12-19,PEC 31/2007 (PEC 45/2024 apensada),Aprovação em 2º turno,https://www.camara.leg.br/propostas-legislativas/347421,348,146
+fiscal-pec,"Pacote fiscal: PEC (abono, Fundeb, supersalários)",Senado,6916,2024-12-19,PEC 54/2024,Aprovação em 2º turno,,55,18
+fiscal-plp,Pacote fiscal: PLP 210 (gatilhos do arcabouço),Câmara,2473389-58,2024-12-17,PLP 210/2024,Aprovação do texto-base,https://www.camara.leg.br/propostas-legislativas/2473389,318,149
+fiscal-plp,Pacote fiscal: PLP 210 (gatilhos do arcabouço),Senado,6910,2024-12-19,PLP 210/2024,Aprovação do texto-base,,72,1
+fiscal-pl,"Pacote fiscal: PL 4614 (BPC, salário mínimo)",Câmara,2473375-59,2024-12-19,PL 4614/2024,Aprovação do texto-base,https://www.camara.leg.br/propostas-legislativas/2473375,264,209
+fiscal-pl,"Pacote fiscal: PL 4614 (BPC, salário mínimo)",Senado,6917,2024-12-19,PL 4614/2024,Aprovação do projeto,,42,31

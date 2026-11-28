@@ -1,0 +1,112 @@
+[
+  {
+    "pauta": "6x1",
+    "tema": "Fim da escala 6x1",
+    "casa": "Câmara",
+    "votacao_id": "2233802-438",
+    "data": "2026-05-27",
+    "materia": "PEC 221/2019",
+    "descricao": "Aprovação em 2º turno",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2233802"
+  },
+  {
+    "pauta": "6x1",
+    "tema": "Fim da escala 6x1",
+    "casa": "Senado",
+    "votacao_id": "7107",
+    "data": "2026-10-14",
+    "materia": "PEC 221/2019",
+    "descricao": "Aprovação em 2º turno",
+    "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174386"
+  },
+  {
+    "pauta": "blindagem",
+    "tema": "PEC da Blindagem",
+    "casa": "Câmara",
+    "votacao_id": "2270800-160",
+    "data": "2025-09-16",
+    "materia": "PEC 3/2021",
+    "descricao": "Aprovação em 2º turno",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2270800"
+  },
+  {
+    "pauta": "dosimetria",
+    "tema": "PL da Dosimetria",
+    "casa": "Câmara",
+    "votacao_id": "2358548-89",
+    "data": "2025-12-09",
+    "materia": "PL 2162/2023",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2358548"
+  },
+  {
+    "pauta": "dosimetria",
+    "tema": "PL da Dosimetria",
+    "casa": "Senado",
+    "votacao_id": "7041",
+    "data": "2025-12-17",
+    "materia": "PL 2162/2023",
+    "descricao": "Aprovação do projeto",
+    "link": ""
+  },
+  {
+    "pauta": "fiscal-pec",
+    "tema": "Pacote fiscal: PEC (abono, Fundeb, supersalários)",
+    "casa": "Câmara",
+    "votacao_id": "347421-221",
+    "data": "2024-12-19",
+    "materia": "PEC 31/2007 (PEC 45/2024 apensada)",
+    "descricao": "Aprovação em 2º turno",
+    "link": "https://www.camara.leg.br/propostas-legislativas/347421"
+  },
+  {
+    "pauta": "fiscal-pec",
+    "tema": "Pacote fiscal: PEC (abono, Fundeb, supersalários)",
+    "casa": "Senado",
+    "votacao_id": "6916",
+    "data": "2024-12-19",
+    "materia": "PEC 54/2024",
+    "descricao": "Aprovação em 2º turno",
+    "link": ""
+  },
+  {
+    "pauta": "fiscal-plp",
+    "tema": "Pacote fiscal: PLP 210 (gatilhos do arcabouço)",
+    "casa": "Câmara",
+    "votacao_id": "2473389-58",
+    "data": "2024-12-17",
+    "materia": "PLP 210/2024",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2473389"
+  },
+  {
+    "pauta": "fiscal-plp",
+    "tema": "Pacote fiscal: PLP 210 (gatilhos do arcabouço)",
+    "casa": "Senado",
+    "votacao_id": "6910",
+    "data": "2024-12-19",
+    "materia": "PLP 210/2024",
+    "descricao": "Aprovação do texto-base",
+    "link": ""
+  },
+  {
+    "pauta": "fiscal-pl",
+    "tema": "Pacote fiscal: PL 4614 (BPC, salário mínimo)",
+    "casa": "Câmara",
+    "votacao_id": "2473375-59",
+    "data": "2024-12-19",
+    "materia": "PL 4614/2024",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2473375"
+  },
+  {
+    "pauta": "fiscal-pl",
+    "tema": "Pacote fiscal: PL 4614 (BPC, salário mínimo)",
+    "casa": "Senado",
+    "votacao_id": "6917",
+    "data": "2024-12-19",
+    "materia": "PL 4614/2024",
+    "descricao": "Aprovação do projeto",
+    "link": ""
+  }
+]

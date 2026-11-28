@@ -1,0 +1,600 @@
+{
+ "6x1": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PEC 221/2019)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1845483",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2233802",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174386",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Fim da escala 6x1 é promulgado em sessão do Congresso Nacional",
+    "url": "https://www12.senado.leg.br/noticias/videos/2026/10/fim-da-escala-6x1-e-promulgada-em-sessao-do-congresso-nacional",
+    "data": "2026-10",
+    "fonte": "TV Senado",
+    "tipo": "reportagem"
+   },
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (27/05/2026)",
+    "url": "https://www.youtube.com/watch?v=hZ9Yl4MFHQs",
+    "fonte": "TV Câmara",
+    "data": "2026-05-27",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Senado aprova fim da 6x1 e garante dois dias de descanso semanal",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-aprova-fim-da-6x1-e-garante-dois-dias-de-descanso-semanal",
+    "data": "2026-11-13",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso promulga o fim da escala 6x1 e aposentadoria de agentes de saúde",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude",
+    "data": "2026-10-16",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Hugo Motta comemora aprovação do fim da escala 6x1 no Senado",
+    "url": "https://www.camara.leg.br/noticias/1311348-HUGO-MOTTA-COMEMORA-APROVACAO-DO-FIM-DA-ESCALA-6X1-NO-SENADO",
+    "fonte": "Agência Câmara",
+    "data": "2026-10-15"
+   },
+   {
+    "titulo": "Congresso promulga nesta sexta emendas sobre 6x1 e agentes de saúde",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/15/congresso-promulga-nesta-sexta-emendas-sobre-6x1-e-agentes-de-saude",
+    "data": "2026-10-15",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Cleitinho defende incentivos a empresas com redução da jornada",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/15/cleitinho-defende-incentivos-a-empresas-com-reducao-da-jornada",
+    "data": "2026-10-15",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Escala 5x2 amplia qualidade de vida dos trabalhadores, diz Veneziano",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/15/escala-5x2-amplia-qualidade-de-vida-dos-trabalhadores-diz-veneziano",
+    "data": "2026-10-15",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Paim celebra aprovação do fim da 6x1 e defende PEC da Segurança Pública",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/15/paim-celebra-aprovacao-do-fim-da-6x1-e-defende-pec-da-seguranca-publica",
+    "data": "2026-10-15",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Carga máxima de trabalho passará a 42 horas semanais em 15 de dezembro",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/10/carga-maxima-de-trabalho-passara-a-42-horas-semanais-em-15-de-dezembro",
+    "data": "2026-10",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Emenda Constitucional garante fim da escala 6x1",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/10/emenda-constitucional-garante-fim-da-escala-6x1",
+    "data": "2026-10",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso promulga emendas sobre fim da escala 6x1 e agentes de saúde",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/10/congresso-promulga-emendas-sobre-fim-da-escala-6x1-e-agentes-de-saude",
+    "data": "2026-10",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Motta diz que Congresso deve votar na semana que vem fim da taxa das blusinhas",
+    "url": "https://www.camara.leg.br/noticias/1300443-MOTTA-DIZ-QUE-CONGRESSO-DEVE-VOTAR-NA-SEMANA-QUE-VEM-FIM-DA-TAXA-DAS-BLUSINHAS",
+    "fonte": "Agência Câmara",
+    "data": "2026-08-26"
+   },
+   {
+    "titulo": "Retrospectiva: fim da escala 6x1 foi o destaque das aprovações da Câmara na área de trabalho",
+    "url": "https://www.camara.leg.br/noticias/1293115-RETROSPECTIVA:-FIM-DA-ESCALA-6X1-FOI-O-DESTAQUE-DAS-APROVACOES-DA-CAMARA-NA-AREA-DE-TRABALHO",
+    "fonte": "Agência Câmara",
+    "data": "2026-07-23"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos.",
+   "Senado": "Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras providências."
+  }
+ },
+ "blindagem": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PEC 3/2021)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1966562",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2270800",
+    "fonte": "Câmara dos Deputados"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (16/09/2025)",
+    "url": "https://www.youtube.com/watch?v=wpF09bdO_68",
+    "fonte": "TV Câmara",
+    "data": "2025-09-16",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Câmara conclui a votação da PEC das Prerrogativas; proposta segue para o Senado",
+    "url": "https://www.camara.leg.br/noticias/1201079-CAMARA-CONCLUI-A-VOTACAO-DA-PEC-DAS-PRERROGATIVAS;-PROPOSTA-SEGUE-PARA-O-SENADO",
+    "fonte": "Agência Câmara",
+    "data": "2025-09-17"
+   },
+   {
+    "titulo": "Câmara aprova em 2º turno o texto-base da PEC das Prerrogativas",
+    "url": "https://www.camara.leg.br/noticias/1200769-CAMARA-APROVA-EM-2º-TURNO-O-TEXTO-BASE-DA-PEC-DAS-PRERROGATIVAS",
+    "fonte": "Agência Câmara",
+    "data": "2025-09-16"
+   },
+   {
+    "titulo": "Câmara conclui votação em 1º turno da PEC das Prerrogativas; acompanhe",
+    "url": "https://www.camara.leg.br/noticias/1200675-CAMARA-CONCLUI-VOTACAO-EM-1º-TURNO-DA-PEC-DAS-PRERROGATIVAS;-ACOMPANHE",
+    "fonte": "Agência Câmara",
+    "data": "2025-09-16"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Altera os arts. 14, 27, 53, 102 e 105 da Constituição Federal, para dispor sobre as prerrogativas parlamentares e dá outras providências."
+  }
+ },
+ "dosimetria": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PL 2162/2023)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2264284",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2358548",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172003",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (10/12/2025)",
+    "url": "https://www.youtube.com/watch?v=V4l2pnKOi2w",
+    "fonte": "TV Câmara",
+    "data": "2025-12-10",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Davi e Motta pedem julgamento das ações da Lei da Dosimetria",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/davi-e-motta-pedem-julgamento-das-acoes-da-lei-da-dosimetria",
+    "data": "2026-11-17",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Promulgada lei que possibilita redução de penas pelo 8 de janeiro",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/05/08/promulgada-lei-que-possibilita-reducao-de-penas-pelo-8-de-janeiro",
+    "data": "2026-05-08",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Davi Alcolumbre promulga Lei da Dosimetria",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/05/08/davi-alcolumbre-promulga-lei-da-dosimetria",
+    "data": "2026-05-08",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso derruba veto e reduz penas para condenados por tentativa de golpe",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/05/congresso-derruba-veto-e-reduz-penas-para-condenados-por-tentativa-de-golpe",
+    "data": "2026-05",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso derruba veto e reduz penas de condenados por tentativa de golpe",
+    "url": "https://www.camara.leg.br/noticias/1267930-CONGRESSO-DERRUBA-VETO-E-REDUZ-PENAS-DE-CONDENADOS-POR-TENTATIVA-DE-GOLPE",
+    "fonte": "Agência Câmara",
+    "data": "2026-04-30"
+   },
+   {
+    "titulo": "Congresso derruba veto e possibilita redução de penas pelo 8 de janeiro",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/04/30/congresso-derruba-veto-e-possibilita-reducao-de-penas-pelo-8-de-janeiro",
+    "data": "2026-04-30",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Davi retira trechos de veto à dosimetria de penas; decisão divide parlamentares",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/04/30/davi-retira-trechos-de-veto-a-dosimetria-de-penas-decisao-divide-parlamentares",
+    "data": "2026-04-30",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Izalci Lucas informa que PL votará contra indicação de Jorge Messias ao STF",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/04/27/izalci-lucas-informa-que-pl-votara-contra-indicacao-de-jorge-messias-ao-stf",
+    "data": "2026-04-27",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso decide nesta quinta se mantém veto à dosimetria",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/04/24/congresso-decide-no-dia-30-se-mantem-veto-a-dosimetria",
+    "data": "2026-04-24",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Damares pede análise individualizada dos condenados por atos de 8 de janeiro",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/04/14/damares-pede-analise-individualizada-dos-condenados-por-atos-de-8-de-janeiro",
+    "data": "2026-04-14",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Convocada sessão do Congresso para análise do veto à redução das penas dos condenados pelos atos de 8 de janeiro",
+    "url": "https://www.camara.leg.br/noticias/1261933-CONVOCADA-SESSAO-DO-CONGRESSO-PARA-ANALISE-DO-VETO-A-REDUCAO-DAS-PENAS-DOS-CONDENADOS-PELOS-ATOS-DE-8-DE-JANEIRO",
+    "fonte": "Agência Câmara",
+    "data": "2026-04-09"
+   },
+   {
+    "titulo": "Davi convoca sessão do Congresso para analisar veto à dosimetria",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/04/09/davi-convoca-sessao-do-congresso-para-analisar-veto-a-dosimetria",
+    "data": "2026-04-09",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Retrospectiva 2025: aprovado o novo marco legal contra o crime organizado",
+    "url": "https://www.camara.leg.br/noticias/1234950-RETROSPECTIVA-2025:-APROVADO-O-NOVO-MARCO-LEGAL-CONTRA-O-CRIME-ORGANIZADO",
+    "fonte": "Agência Câmara",
+    "data": "2025-12-22"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Concede anistia aos participantes das manifestações reivindicatórias de motivação política ocorridas entre o dia 30 de outubro de 2022 e o dia de entrada em vigor desta Lei, e dá outras providências.",
+   "Senado": "Altera dispositivos da Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal) e do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)."
+  }
+ },
+ "fiscal-pec": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PEC 31/2007)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=449540",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/347421",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166889",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (19/12/2024)",
+    "url": "https://www.youtube.com/watch?v=Y4gwqOamSTY",
+    "fonte": "TV Câmara",
+    "data": "2024-12-19",
+    "tipo": "sessao"
+   },
+   {
+    "titulo": "Senado Aprova: pacote de corte de gastos e restrição a celular nas escolas",
+    "url": "https://www12.senado.leg.br/noticias/videos/2024/12/senado-aprova-pacote-de-corte-de-gastos-e-restricao-a-celular-nas-escolas",
+    "data": "2024-12",
+    "fonte": "TV Senado",
+    "tipo": "reportagem"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Senado votou 1.197 proposições em 2024",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/26/senado-votou-1-197-proposicoes-em-2024",
+    "data": "2024-12-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso promulga emenda constitucional que corta gastos e restringe abono do PIS/Pasep",
+    "url": "https://www.camara.leg.br/noticias/1124157-CONGRESSO-PROMULGA-EMENDA-CONSTITUCIONAL-QUE-CORTA-GASTOS-E-RESTRINGE-ABONO-DO-PISPASEP",
+    "fonte": "Agência Câmara",
+    "data": "2024-12-20"
+   },
+   {
+    "titulo": "Congresso reúne-se hoje para promulgar a PEC do corte de gastos do governo",
+    "url": "https://www.camara.leg.br/noticias/1124068-CONGRESSO-REUNE-SE-HOJE-PARA-PROMULGAR-A-PEC-DO-CORTE-DE-GASTOS-DO-GOVERNO",
+    "fonte": "Agência Câmara",
+    "data": "2024-12-20"
+   },
+   {
+    "titulo": "Congresso promulga a Emenda Constitucional 135, do corte de gastos",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/congresso-promulga-emenda-constitucional-do-corte-de-gastos",
+    "data": "2024-12-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso conclui votação do pacote de corte de gastos",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/congresso-conclui-votacao-do-pacote-de-corte-de-gastos",
+    "data": "2024-12-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Novas regras sobre reajuste do salário mínimo e acesso ao BPC vão à sanção",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/novas-regras-sobre-reajuste-do-salario-minimo-e-acesso-ao-bpc-vao-a-sancao",
+    "data": "2024-12-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Aprovada PEC que corta gastos e restringe abono do PIS/Pasep",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/aprovada-pec-que-corta-gastos-e-restringe-abono-do-pis-pasep",
+    "data": "2024-12-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Câmara aprova em segundo turno a PEC do corte de gastos do governo",
+    "url": "https://www.camara.leg.br/noticias/1123392-CAMARA-APROVA-EM-SEGUNDO-TURNO-A-PEC-DO-CORTE-DE-GASTOS-DO-GOVERNO",
+    "fonte": "Agência Câmara",
+    "data": "2024-12-19"
+   },
+   {
+    "titulo": "Líderes do governo e da oposição fazem balanço das votações",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/12/lideres-do-governo-e-da-oposicao-fazem-balanco-das-votacoes",
+    "data": "2024-12",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Senado aprova dois projetos do pacote de corte de gastos",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/12/senado-aprova-dois-projetos-do-pacote-de-corte-de-gastos",
+    "data": "2024-12",
+    "fonte": "Agência Senado"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Altera o Sistema Tributário Nacional, unifica a legislação do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação, dentre outras providências.",
+   "Senado": "Altera os arts. 37, 163, 165, 212, 212-A e 239 da Constituição Federal e o Ato das Disposições Constitucionais Transitórias (ADCT)."
+  }
+ },
+ "fiscal-plp": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PLP 210/2024)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2829571",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2473389",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166865",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (17/12/2024)",
+    "url": "https://www.youtube.com/watch?v=GSFWF6bBnIc",
+    "fonte": "TV Câmara",
+    "data": "2024-12-17",
+    "tipo": "sessao"
+   },
+   {
+    "titulo": "Senado Aprova: pacote de corte de gastos e restrição a celular nas escolas",
+    "url": "https://www12.senado.leg.br/noticias/videos/2024/12/senado-aprova-pacote-de-corte-de-gastos-e-restricao-a-celular-nas-escolas",
+    "data": "2024-12",
+    "fonte": "TV Senado",
+    "tipo": "reportagem"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Congresso possui 55 vetos para analisar no retorno das atividades legislativas",
+    "url": "https://www.camara.leg.br/noticias/1127357-CONGRESSO-POSSUI-55-VETOS-PARA-ANALISAR-NO-RETORNO-DAS-ATIVIDADES-LEGISLATIVAS",
+    "fonte": "Agência Câmara",
+    "data": "2025-01-20"
+   },
+   {
+    "titulo": "Congresso tem 55 vetos para analisar no retorno das atividades legislativas",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/01/20/congresso-tem-55-vetos-para-analisar-no-retorno-das-atividades-legislativas",
+    "data": "2025-01-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Lula veta trecho de lei que proíbe bloqueio de emendas impositivas",
+    "url": "https://www.camara.leg.br/noticias/1125350-LULA-VETA-TRECHO-DE-LEI-QUE-PROIBE-BLOQUEIO-DE-EMENDAS-IMPOSITIVAS",
+    "fonte": "Agência Câmara",
+    "data": "2025-01-02"
+   },
+   {
+    "titulo": "Sancionada lei que impede volta do DPVAT em 2025",
+    "url": "https://www.camara.leg.br/noticias/1125348-SANCIONADA-LEI-QUE-IMPEDE-VOLTA-DO-DPVAT-EM-2025",
+    "fonte": "Agência Câmara",
+    "data": "2025-01-02"
+   },
+   {
+    "titulo": "Sancionada lei que limita gastos públicos em caso de déficit primário",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/01/02/sancionada-lei-que-limita-gastos-publicos-em-caso-de-deficit-primario",
+    "data": "2025-01-02",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Senado votou 1.197 proposições em 2024",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/26/senado-votou-1-197-proposicoes-em-2024",
+    "data": "2024-12-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso promulga a Emenda Constitucional 135, do corte de gastos",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/congresso-promulga-emenda-constitucional-do-corte-de-gastos",
+    "data": "2024-12-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso conclui votação do pacote de corte de gastos",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/congresso-conclui-votacao-do-pacote-de-corte-de-gastos",
+    "data": "2024-12-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Senado aprova limite de gastos mais duro em caso de déficit; texto vai à sanção",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/19/senado-aprova-limite-de-gastos-mais-duro-em-caso-de-deficit-texto-vai-a-sancao",
+    "data": "2024-12-19",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Componentes nacionais poderão ser transferidos entre contratos de petróleo",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/19/aprovada-transferencia-de-excedentes-de-conteudo-local-em-contratos-de-petroleo",
+    "data": "2024-12-19",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Líderes do governo e da oposição fazem balanço das votações",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/12/lideres-do-governo-e-da-oposicao-fazem-balanco-das-votacoes",
+    "data": "2024-12",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Senado aprova dois projetos do pacote de corte de gastos",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/12/senado-aprova-dois-projetos-do-pacote-de-corte-de-gastos",
+    "data": "2024-12",
+    "fonte": "Agência Senado"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, que institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico, e dá outras providências.",
+   "Senado": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, que institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico; revoga a Lei Complementar nº 207, de 16 de maio de 2024; e dá outras providências."
+  }
+ },
+ "fiscal-pl": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PL 4614/2024)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2829575",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2473375",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166895",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (19/12/2024)",
+    "url": "https://www.youtube.com/watch?v=Y4gwqOamSTY",
+    "fonte": "TV Câmara",
+    "data": "2024-12-19",
+    "tipo": "sessao"
+   },
+   {
+    "titulo": "Senado Aprova: pacote de corte de gastos e restrição a celular nas escolas",
+    "url": "https://www12.senado.leg.br/noticias/videos/2024/12/senado-aprova-pacote-de-corte-de-gastos-e-restricao-a-celular-nas-escolas",
+    "data": "2024-12",
+    "fonte": "TV Senado",
+    "tipo": "reportagem"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Mantidos vetos a critérios de concessão do BPC e reingresso no Bolsa Família",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/04/mantidos-vetos-a-criterios-de-concessao-do-bpc-e-reingresso-no-bolsa-familia",
+    "data": "2025-12-04",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso inicia análise de cinco vetos presidenciais",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/04/congresso-inicia-analise-de-cinco-vetos-presidenciais",
+    "data": "2025-12-04",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso Nacional lista 60 vetos para análise nesta terça-feira",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/06/16/congresso-nacional-lista-60-vetos-para-analise-nesta-terca-feira",
+    "data": "2025-06-16",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Lei que endurece regras do BPC é sancionada com veto",
+    "url": "https://www.camara.leg.br/noticias/1125220-LEI-QUE-ENDURECE-REGRAS-DO-BPC-E-SANCIONADA-COM-VETO",
+    "fonte": "Agência Câmara",
+    "data": "2024-12-30"
+   },
+   {
+    "titulo": "Sancionada com veto lei que endurece regras do BPC",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/30/sancionada-com-veto-lei-que-endurece-regras-do-bpc",
+    "data": "2024-12-30",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Senado votou 1.197 proposições em 2024",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/26/senado-votou-1-197-proposicoes-em-2024",
+    "data": "2024-12-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso promulga emenda constitucional que corta gastos e restringe abono do PIS/Pasep",
+    "url": "https://www.camara.leg.br/noticias/1124157-CONGRESSO-PROMULGA-EMENDA-CONSTITUCIONAL-QUE-CORTA-GASTOS-E-RESTRINGE-ABONO-DO-PISPASEP",
+    "fonte": "Agência Câmara",
+    "data": "2024-12-20"
+   },
+   {
+    "titulo": "Congresso promulga a Emenda Constitucional 135, do corte de gastos",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/12/20/congresso-promulga-emenda-constitucional-do-corte-de-gastos",
+    "data": "2024-12-20",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Câmara aprova projeto que muda regras de aumento do salário mínimo e de acesso ao BPC",
+    "url": "https://www.camara.leg.br/noticias/1123798-CAMARA-APROVA-PROJETO-QUE-MUDA-REGRAS-DE-AUMENTO-DO-SALARIO-MINIMO-E-DE-ACESSO-AO-BPC",
+    "fonte": "Agência Câmara",
+    "data": "2024-12-19"
+   },
+   {
+    "titulo": "Senadoras aplaudem veto que mantém pessoas com autismo e Down no BPC",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/12/senadoras-aplaudem-veto-que-mantem-pessoas-com-autismo-e-down-no-bpc",
+    "data": "2024-12",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Líderes do governo e da oposição fazem balanço das votações",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/12/lideres-do-governo-e-da-oposicao-fazem-balanco-das-votacoes",
+    "data": "2024-12",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Plenário aprova projeto que limita reajuste do salário mínimo e acesso ao BPC",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/12/plenario-aprova-projeto-que-limita-reajuste-do-salario-minimo-e-acesso-ao-bpc",
+    "data": "2024-12",
+    "fonte": "Agência Senado"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Altera a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 8.742, de 7 de dezembro de 1993, a Lei nº 10.633, de 27 de dezembro de 2002, e a Lei nº 14.601, de 19 de junho de 2023, estabelece disposições para políticas públicas, e dá outras providências.",
+   "Senado": "Altera as Leis nºs 8.171, de 17 de janeiro de 1991, 8.742, de 7 de dezembro de 1993, 14.601, de 19 de junho de 2023, e 14.995, de 10 de outubro de 2024, para dispor sobre políticas públicas; e dá outras providências."
+  }
+ }
+}

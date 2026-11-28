@@ -1,0 +1,23 @@
+# CLAUDE.md
+
+Projeto: "Placar do Congresso" — site + app instalável (PWA) que mostra como cada parlamentar
+votou nas grandes pautas e explica o que estava em jogo. Leia `CONTEXTO.md` antes de mudar
+algo: ele explica as decisões (curadoria da votação decisiva, cadeiras fixas, ausente x fora do
+mandato, fontes de notícias) e lista os próximos passos.
+
+- Idioma do projeto e da interface: português do Brasil.
+- Rodar: `python -m http.server 8000 --directory web` e abrir `http://localhost:8000/`.
+- Dados: `config/` é a curadoria (pautas, rótulos, resumos); `data/` e `web/dados/dados.json`
+  são gerados por `python scripts/atualizar.py` (só stdlib). Não edite os gerados à mão.
+- Ao adicionar pauta: `scripts/00_encontrar_votacao.py`, regra PEC → 2º turno; PL/PLP →
+  texto-base; data = data da sessão na API; conferir o placar Sim/Não com o oficial; escrever o
+  resumo em `config/resumos.json`.
+- Site sem build: `web/app.js` (SPA com rotas em hash), `web/app.css` (tokens claro/escuro),
+  `web/sw.js` (offline, rede primeiro). Sem dependências externas.
+- Cores dos votos foram validadas para daltonismo (skill dataviz). Ao mudar `--sim/--nao/--outro`,
+  revalide nos dois temas.
+- Notícias: só fontes que permitem uso público (páginas oficiais da Câmara/Senado). Não usar o
+  RSS do Google Notícias (termos proíbem uso não pessoal).
+- Neutralidade: o painel mostra dados oficiais, sem juízo sobre partidos ou parlamentares;
+  resumos apresentam os dois lados, atribuídos.
+- Publicação: GitHub Pages via `.github/workflows/publicar.yml` (pasta `web/`).
