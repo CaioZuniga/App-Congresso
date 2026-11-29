@@ -81,6 +81,8 @@ No plano gratuito do GitHub o site do Pages é sempre público. Para testar em p
 Pages, deixe o repositório privado e pause o fluxo "Publicar site" (estado atual em 28/11/2026),
 testando localmente com `python -m http.server 8000 --bind 0.0.0.0 --directory web`.
 
+Endereço publicado: https://caiozuniga.github.io/App-Congresso/
+
 ## Estrutura
 
 ```
