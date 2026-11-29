@@ -2,8 +2,8 @@
  * - Arquivos do próprio site (HTML/CSS/JS/ícones/dados): rede primeiro, cai no cache se estiver offline.
  * - Fotos dos parlamentares: guardadas conforme são vistas.
  */
-const VERSAO = 'placar-v2';
-const CASCA = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icones/icone.svg', 'icones/icone-192.png', 'dados/dados.json', 'dados/educacao.json'];
+const VERSAO = 'placar-v3';
+const CASCA = ['./', 'index.html', 'app.css?v=5', 'app.js?v=5', 'manifest.webmanifest', 'icones/icone.svg', 'icones/icone-192.png', 'dados/dados.json', 'dados/educacao.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSAO).then((c) => c.addAll(CASCA)).then(() => self.skipWaiting()));

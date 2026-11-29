@@ -25,3 +25,4 @@ mandato, fontes de notícias) e lista os próximos passos.
   "Publicar site" pausado. Não republique sem o usuário pedir.
 - `01_baixar_votos.py` confere o placar com o oficial e sai com erro se divergir; não contorne
   isso — corrija a votação escolhida em `config/pautas.json`.
+- Ao mudar `web/app.js` ou `web/app.css`, suba o número `?v=` em `web/index.html` e em `CASCA`/`VERSAO` de `web/sw.js`; sem isso, navegadores continuam com o arquivo antigo em cache.

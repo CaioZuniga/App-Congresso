@@ -150,7 +150,7 @@ for pauta in pautas_ord:
     cont_p = conteudo.get(pauta, {})
     saida_pautas.append({
         "id": pauta, "tema": linhas[0]["tema"], "curto": ex.get("curto", pauta), "grupo": ex.get("grupo", ""),
-        "emoji": ex.get("emoji", ""), "area": ex.get("area", ""),
+        "emoji": ex.get("emoji", ""), "area": ex.get("area", ""), "aviso": ex.get("aviso", ""),
         "notas": ex.get("notas", {}), "votacoes": vts, "resumo": resumos.get(pauta),
         "linha_tempo": sorted(linhas_tempo.get(pauta, []), key=lambda e: e.get("data", "")),
         "ementa": cont_p.get("ementa", {}),

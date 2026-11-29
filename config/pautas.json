@@ -238,5 +238,65 @@
     "materia": "PEC 18/2025",
     "descricao": "Aprovação em 2º turno",
     "link": ""
+  },
+  {
+    "pauta": "licenciamento",
+    "tema": "Licenciamento ambiental",
+    "casa": "Câmara",
+    "votacao_id": "257161-337",
+    "data": "2021-05-12",
+    "materia": "PL 3729/2004 (PL 2159/2021 no Senado)",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/257161"
+  },
+  {
+    "pauta": "licenciamento",
+    "tema": "Licenciamento ambiental",
+    "casa": "Senado",
+    "votacao_id": "6935",
+    "data": "2025-05-21",
+    "materia": "PL 2159/2021",
+    "descricao": "Aprovação do projeto",
+    "link": ""
+  },
+  {
+    "pauta": "taxa-blusinhas",
+    "tema": "Programa Mover (e a taxa das blusinhas)",
+    "casa": "Câmara",
+    "votacao_id": "2422697-129",
+    "data": "2024-06-11",
+    "materia": "PL 914/2024 (Programa Mover)",
+    "descricao": "Aprovação das emendas do Senado (votação final do projeto)",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2422697"
+  },
+  {
+    "pauta": "taxa-blusinhas",
+    "tema": "Programa Mover (e a taxa das blusinhas)",
+    "casa": "Senado",
+    "votacao_id": "6836",
+    "data": "2024-06-05",
+    "materia": "PL 914/2024 (Programa Mover)",
+    "descricao": "Aprovação do texto-base (sem a taxa, que voltou depois em votação simbólica)",
+    "link": ""
+  },
+  {
+    "pauta": "pec-drogas",
+    "tema": "PEC das drogas",
+    "casa": "Senado",
+    "votacao_id": "6825",
+    "data": "2024-04-16",
+    "materia": "PEC 45/2023",
+    "descricao": "Aprovação em 2º turno",
+    "link": ""
+  },
+  {
+    "pauta": "desoneracao",
+    "tema": "Desoneração da folha",
+    "casa": "Câmara",
+    "votacao_id": "2454704-53",
+    "data": "2024-09-11",
+    "materia": "PL 1847/2024",
+    "descricao": "Aprovação do projeto",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2454704"
   }
 ]

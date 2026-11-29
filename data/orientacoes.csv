@@ -284,3 +284,97 @@ seguranca-publica,Senado,Oposição,oposicao,Sim,
 seguranca-publica,Senado,Republicanos,partido,Sim,REPUBLICANOS
 seguranca-publica,Senado,MDB,partido,Sim,MDB
 seguranca-publica,Senado,PL,partido,Sim,PL
+licenciamento,Câmara,PSC,partido,Sim,PSC
+licenciamento,Câmara,DEM,partido,Sim,DEM
+licenciamento,Câmara,PSDB,partido,Sim,PSDB
+licenciamento,Câmara,PT,partido,Não,PT
+licenciamento,Câmara,SOLIDARIEDADE,partido,Sim,SOLIDARIEDADE
+licenciamento,Câmara,Maioria,maioria,Sim,
+licenciamento,Câmara,Oposição,oposicao,Não,
+licenciamento,Câmara,PROS,partido,Sim,PROS
+licenciamento,Câmara,REDE,partido,Não,REDE
+licenciamento,Câmara,PSB,partido,Não,PSB
+licenciamento,Câmara,PODE,partido,Sim,PODE
+licenciamento,Câmara,PP,partido,Sim,PP
+licenciamento,Câmara,PSL,partido,Sim,PSL
+licenciamento,Câmara,PL,partido,Sim,PL
+licenciamento,Câmara,PSD,partido,Sim,PSD
+licenciamento,Câmara,PTB,partido,Sim,PTB
+licenciamento,Câmara,Governo,governo,Sim,
+licenciamento,Câmara,PCdoB,partido,Não,PCdoB
+licenciamento,Câmara,PV,partido,Não,PV
+licenciamento,Câmara,REPUBLICANOS,partido,Sim,REPUBLICANOS
+licenciamento,Câmara,CIDADANIA,partido,Sim,CIDADANIA
+licenciamento,Câmara,MDB,partido,Sim,MDB
+licenciamento,Câmara,PSOL,partido,Não,PSOL
+licenciamento,Câmara,NOVO,partido,Sim,NOVO
+licenciamento,Câmara,PDT,partido,Não,PDT
+licenciamento,Senado,Maioria,maioria,Sim,
+licenciamento,Senado,Minoria,minoria,Sim,
+licenciamento,Senado,UNIÃO,partido,Sim,UNIÃO
+licenciamento,Senado,Oposição,oposicao,Sim,
+licenciamento,Senado,PL,partido,Sim,PL
+licenciamento,Senado,NOVO,partido,Sim,NOVO
+licenciamento,Senado,MDB,partido,Sim,MDB
+licenciamento,Senado,Banc Fem,bloco,Liberado,
+licenciamento,Senado,PT,partido,Não,PT
+licenciamento,Senado,PSB,partido,Liberado,PSB
+licenciamento,Senado,Republica,bloco,Sim,
+licenciamento,Senado,Podemos,partido,Sim,PODE
+licenciamento,Senado,Governo,governo,Liberado,
+licenciamento,Senado,PSD,partido,Sim,PSD
+licenciamento,Senado,PDT,partido,Liberado,PDT
+licenciamento,Senado,PSDB,partido,Sim,PSDB
+licenciamento,Senado,PP,partido,Sim,PP
+taxa-blusinhas,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+taxa-blusinhas,Câmara,Minoria,minoria,Sim,
+taxa-blusinhas,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+taxa-blusinhas,Câmara,Governo,governo,Sim,
+taxa-blusinhas,Câmara,NOVO,partido,Sim,NOVO
+taxa-blusinhas,Câmara,Oposição,oposicao,Sim,
+taxa-blusinhas,Câmara,Maioria,maioria,,
+taxa-blusinhas,Câmara,PL,partido,Sim,PL
+taxa-blusinhas,Câmara,PSB,partido,Sim,PSB
+taxa-blusinhas,Câmara,Fdr PSOL-REDE,bloco,Sim,PSOL|REDE
+taxa-blusinhas,Câmara,Bl MdbPsdRepPode,bloco,Sim,MDB|PODE|PSD|REPUBLICANOS
+taxa-blusinhas,Senado,UNIÃO,partido,Sim,UNIÃO
+taxa-blusinhas,Senado,PP,partido,Sim,PP
+taxa-blusinhas,Senado,PL,partido,Sim,PL
+taxa-blusinhas,Senado,Banc Fem,bloco,Sim,
+taxa-blusinhas,Senado,NOVO,partido,Sim,NOVO
+taxa-blusinhas,Senado,PDT,partido,Sim,PDT
+taxa-blusinhas,Senado,PSB,partido,Sim,PSB
+taxa-blusinhas,Senado,Podemos,partido,Sim,PODE
+taxa-blusinhas,Senado,PT,partido,Sim,PT
+taxa-blusinhas,Senado,Governo,governo,Sim,
+taxa-blusinhas,Senado,PSD,partido,Sim,PSD
+taxa-blusinhas,Senado,Republica,bloco,Sim,
+taxa-blusinhas,Senado,MDB,partido,Sim,MDB
+taxa-blusinhas,Senado,Oposição,oposicao,Sim,
+pec-drogas,Senado,NOVO,partido,Sim,NOVO
+pec-drogas,Senado,PSDB,partido,Sim,PSDB
+pec-drogas,Senado,MDB,partido,Liberado,MDB
+pec-drogas,Senado,PP,partido,Sim,PP
+pec-drogas,Senado,Banc Fem,bloco,Liberado,
+pec-drogas,Senado,Maioria,maioria,Liberado,
+pec-drogas,Senado,UNIÃO,partido,Sim,UNIÃO
+pec-drogas,Senado,Republica,bloco,Sim,
+pec-drogas,Senado,Podemos,partido,Sim,PODE
+pec-drogas,Senado,PDT,partido,Sim,PDT
+pec-drogas,Senado,Oposição,oposicao,Sim,
+pec-drogas,Senado,PT,partido,Não,PT
+pec-drogas,Senado,PL,partido,Sim,PL
+pec-drogas,Senado,PSD,partido,Sim,PSD
+pec-drogas,Senado,PSB,partido,Sim,PSB
+pec-drogas,Senado,Minoria,minoria,Sim,
+desoneracao,Câmara,Minoria,minoria,,
+desoneracao,Câmara,Fdr PSOL-REDE,bloco,Sim,PSOL|REDE
+desoneracao,Câmara,Bl UniPpFdrPsdbCid...,bloco,,CIDADANIA|PP|PSDB|UNIÃO
+desoneracao,Câmara,NOVO,partido,Obstrução,NOVO
+desoneracao,Câmara,Governo,governo,Sim,
+desoneracao,Câmara,PL,partido,Obstrução,PL
+desoneracao,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+desoneracao,Câmara,Oposição,oposicao,,
+desoneracao,Câmara,Maioria,maioria,Sim,
+desoneracao,Câmara,PSB,partido,,PSB
+desoneracao,Câmara,Bl MdbPsdRepPode,bloco,,MDB|PODE|PSD|REPUBLICANOS
