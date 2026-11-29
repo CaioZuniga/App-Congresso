@@ -1,0 +1,323 @@
+{
+  "fonte": {
+    "citacao": "BOLOGNESI, Bruno; RIBEIRO, Ednaldo; CODATO, Adriano; SILVA, Bruno Fernando da. O desaparecimento do centro ideológico no sistema partidário brasileiro: a classificação mais atualizada dos experts. Opinião Pública, Campinas, v. 31, p. 1-28, e31120, 2025. DOI: 10.1590/1807-0191202531120.",
+    "url": "https://doi.org/10.1590/1807-0191202531120",
+    "metodo": "Em julho de 2022, cientistas políticos cadastrados na Associação Brasileira de Ciência Política posicionaram cada partido registrado no TSE numa escala ideológica de 0 a 10. A 'nota' é a média ponderada pelos autores (média de 2022 ajustada pela posição do partido na rodada de 2018) e a 'categoria' é a classificação que eles atribuem com base em faixas fixas da escala.",
+    "escala": "0 = extrema esquerda, 10 = extrema direita",
+    "faixas": "0-1,5 extrema esquerda; 1,51-3 esquerda; 3,01-4,49 centro-esquerda; 4,5-5,5 centro; 5,51-7 centro-direita; 7,01-8,5 direita; 8,51-10 extrema direita (definidas pelos autores)",
+    "campo_nota": "nota = 'Média ponderada' da Tabela 1 (2025), a coluna que corresponde à 'Ideologia categórica'; media_2022_simples = média de 2022 sem ponderação; dados_2023 = rodada de 2018 publicada na Dados.",
+    "fonte_anterior": {
+      "citacao": "BOLOGNESI, Bruno; RIBEIRO, Ednaldo; CODATO, Adriano. A new ideological classification of Brazilian political parties. Dados: Revista de Ciências Sociais, Rio de Janeiro, v. 66, n. 2, e20210164, p. 1-29, 2023. DOI: 10.1590/dados.2023.66.2.303x.",
+      "url": "https://www.scielo.br/j/dados/a/zzyM3gzHD4P45WWdytXjZWg/?lang=en",
+      "metodo": "Em julho de 2018, 519 cientistas políticos da Associação Brasileira de Ciência Política posicionaram 35 partidos numa escala de 0 a 10; a nota é a média simples das respostas."
+    },
+    "curta": "Bolognesi, Ribeiro, Codato e Silva (2025)"
+  },
+  "partidos": {
+    "PL": {
+      "nota": 9.068,
+      "categoria": "extrema direita",
+      "nome_no_estudo": "PL",
+      "media_2022_simples": 8.8,
+      "media_2018_na_tabela": 7.78,
+      "dados_2023": {
+        "nome_no_estudo": "PR",
+        "nota": 7.78,
+        "categoria": "direita"
+      },
+      "obs": "Em 2018 (Dados 2023) aparece como PR (Partido da República), nome anterior do PL."
+    },
+    "PT": {
+      "nota": 2.761,
+      "categoria": "esquerda",
+      "nome_no_estudo": "PT",
+      "media_2022_simples": 2.68,
+      "media_2018_na_tabela": 2.97,
+      "dados_2023": {
+        "nome_no_estudo": "PT",
+        "nota": 2.97,
+        "categoria": "esquerda"
+      },
+      "obs": ""
+    },
+    "UNIÃO": {
+      "nota": 8.749,
+      "categoria": "extrema direita",
+      "nome_no_estudo": "UNIAO",
+      "media_2022_simples": 8.49,
+      "media_2018_na_tabela": 8.34,
+      "dados_2023": {
+        "nome_no_estudo": "DEM + PSL",
+        "nota": null,
+        "categoria": null,
+        "derivado": true,
+        "componentes": {
+          "DEM": {
+            "nota": 8.57,
+            "categoria": "extrema direita"
+          },
+          "PSL": {
+            "nota": 8.11,
+            "categoria": "direita"
+          }
+        }
+      },
+      "obs": "No estudo de 2025 aparece como UNIAO; o valor de 2018 é a média aritmética de DEM e PSL calculada pelos autores. No artigo da Dados (2023): DEM 8,57 (extrema direita) e PSL 8,11 (direita)."
+    },
+    "PSD": {
+      "nota": 7.151,
+      "categoria": "direita",
+      "nome_no_estudo": "PSD",
+      "media_2022_simples": 6.94,
+      "media_2018_na_tabela": 7.09,
+      "dados_2023": {
+        "nome_no_estudo": "PSD",
+        "nota": 7.09,
+        "categoria": "direita"
+      },
+      "obs": ""
+    },
+    "PP": {
+      "nota": 8.398,
+      "categoria": "direita",
+      "nome_no_estudo": "PROGRE",
+      "media_2022_simples": 8.15,
+      "media_2018_na_tabela": 8.2,
+      "dados_2023": {
+        "nome_no_estudo": "Progressistas",
+        "nota": 8.2,
+        "categoria": "direita"
+      },
+      "obs": "Aparece como PROGRE (Progressistas)."
+    },
+    "REPUBLICANOS": {
+      "nota": 8.584,
+      "categoria": "extrema direita",
+      "nome_no_estudo": "REP",
+      "media_2022_simples": 8.33,
+      "media_2018_na_tabela": 7.78,
+      "dados_2023": {
+        "nome_no_estudo": "PRB",
+        "nota": 7.78,
+        "categoria": "direita"
+      },
+      "obs": "Aparece como REP; em 2018 (Dados 2023) como PRB, nome anterior do Republicanos."
+    },
+    "MDB": {
+      "nota": 6.698,
+      "categoria": "centro-direita",
+      "nome_no_estudo": "MDB",
+      "media_2022_simples": 6.5,
+      "media_2018_na_tabela": 7.02,
+      "dados_2023": {
+        "nome_no_estudo": "MDB",
+        "nota": 7.01,
+        "categoria": "direita"
+      },
+      "obs": "A Dados 2023 traz 7,01 para 2018; a tabela de 2025 traz 7,02 na coluna 2018."
+    },
+    "PODE": {
+      "nota": 7.666,
+      "categoria": "direita",
+      "nome_no_estudo": "PODE",
+      "media_2022_simples": 7.44,
+      "media_2018_na_tabela": 7.1,
+      "dados_2023": {
+        "nome_no_estudo": "Podemos",
+        "nota": 7.24,
+        "categoria": "direita"
+      },
+      "obs": "A Dados 2023 traz 7,24 para 2018; a tabela de 2025 traz 7,10 na coluna 2018."
+    },
+    "PSB": {
+      "nota": 3.699,
+      "categoria": "centro-esquerda",
+      "nome_no_estudo": "PSB",
+      "media_2022_simples": 3.59,
+      "media_2018_na_tabela": 4.05,
+      "dados_2023": {
+        "nome_no_estudo": "PSB",
+        "nota": 4.05,
+        "categoria": "centro-esquerda"
+      },
+      "obs": ""
+    },
+    "PSDB": {
+      "nota": 6.966,
+      "categoria": "centro-direita",
+      "nome_no_estudo": "PSDB",
+      "media_2022_simples": 6.76,
+      "media_2018_na_tabela": 7.11,
+      "dados_2023": {
+        "nome_no_estudo": "PSDB",
+        "nota": 7.11,
+        "categoria": "direita"
+      },
+      "obs": ""
+    },
+    "PDT": {
+      "nota": 3.977,
+      "categoria": "centro-esquerda",
+      "nome_no_estudo": "PDT",
+      "media_2022_simples": 3.86,
+      "media_2018_na_tabela": 3.93,
+      "dados_2023": {
+        "nome_no_estudo": "PDT",
+        "nota": 3.92,
+        "categoria": "centro-esquerda"
+      },
+      "obs": "A Dados 2023 traz 3,92 para 2018; a tabela de 2025 traz 3,93 na coluna 2018."
+    },
+    "PSOL": {
+      "nota": 1.453,
+      "categoria": "extrema esquerda",
+      "nome_no_estudo": "PSOL",
+      "media_2022_simples": 1.41,
+      "media_2018_na_tabela": 1.28,
+      "dados_2023": {
+        "nome_no_estudo": "PSOL",
+        "nota": 1.28,
+        "categoria": "extrema esquerda"
+      },
+      "obs": "Os autores esclarecem que 'extrema' é só uma faixa da escala (0 a 1,5), sem juízo sobre atuação antissistema. Na Dados 2023 a categoria vem da faixa definida pelos autores; no texto, eles citam nominalmente como extrema esquerda apenas PSTU, PCO e PCB."
+    },
+    "PCdoB": {
+      "nota": 1.834,
+      "categoria": "esquerda",
+      "nome_no_estudo": "PCdoB",
+      "media_2022_simples": 1.78,
+      "media_2018_na_tabela": 4.6,
+      "dados_2023": {
+        "nome_no_estudo": "PCdoB",
+        "nota": 1.92,
+        "categoria": "esquerda"
+      },
+      "obs": "A coluna 2018 da tabela de 2025 traz 4.60, divergente do 1,92 publicado na Dados 2023 (provável erro de digitação no artigo de 2025)."
+    },
+    "AVANTE": {
+      "nota": 6.667,
+      "categoria": "centro-direita",
+      "nome_no_estudo": "AVANTE",
+      "media_2022_simples": 6.47,
+      "media_2018_na_tabela": 6.32,
+      "dados_2023": {
+        "nome_no_estudo": "Avante",
+        "nota": 6.32,
+        "categoria": "centro-direita"
+      },
+      "obs": ""
+    },
+    "NOVO": {
+      "nota": 8.934,
+      "categoria": "extrema direita",
+      "nome_no_estudo": "NOVO",
+      "media_2022_simples": 8.67,
+      "media_2018_na_tabela": 8.13,
+      "dados_2023": {
+        "nome_no_estudo": "Novo",
+        "nota": 8.13,
+        "categoria": "direita"
+      },
+      "obs": ""
+    },
+    "PV": {
+      "nota": 4.245,
+      "categoria": "centro-esquerda",
+      "nome_no_estudo": "PV",
+      "media_2022_simples": 4.12,
+      "media_2018_na_tabela": 5.29,
+      "dados_2023": {
+        "nome_no_estudo": "PV",
+        "nota": 5.29,
+        "categoria": "centro"
+      },
+      "obs": ""
+    },
+    "SOLIDARIEDADE": {
+      "nota": 6.193,
+      "categoria": "centro-direita",
+      "nome_no_estudo": "SDD",
+      "media_2022_simples": 6.01,
+      "media_2018_na_tabela": 6.5,
+      "dados_2023": {
+        "nome_no_estudo": "SDD",
+        "nota": 6.5,
+        "categoria": "centro-direita"
+      },
+      "obs": "Aparece como SDD. O PROS, incorporado ao Solidariedade em 2023, aparece separado no estudo de 2025 (7,677; direita); a nota aqui é só a do SDD."
+    },
+    "PRD": {
+      "nota": null,
+      "categoria": null,
+      "nome_no_estudo": "PTB + PATRI",
+      "derivado": true,
+      "componentes": {
+        "PTB": {
+          "nota": 7.955,
+          "media_2022_simples": 7.72,
+          "categoria": "direita"
+        },
+        "PATRI": {
+          "nota": 8.862,
+          "media_2022_simples": 8.6,
+          "categoria": "extrema direita"
+        }
+      },
+      "dados_2023": {
+        "nome_no_estudo": "PTB + Patriota",
+        "nota": null,
+        "categoria": null,
+        "derivado": true,
+        "componentes": {
+          "PTB": {
+            "nota": 6.1,
+            "categoria": "centro-direita"
+          },
+          "Patriota": {
+            "nota": 8.55,
+            "categoria": "extrema direita"
+          }
+        }
+      },
+      "obs": "PRD (fusão de PTB e Patriota, 2023/2024) é posterior às duas rodadas. Os autores não publicaram nota para o PRD; ficam registrados os dois componentes, sem calcular média."
+    },
+    "CIDADANIA": {
+      "nota": 6.358,
+      "categoria": "centro-direita",
+      "nome_no_estudo": "CDD",
+      "media_2022_simples": 6.17,
+      "media_2018_na_tabela": 4.93,
+      "dados_2023": {
+        "nome_no_estudo": "PPS",
+        "nota": 4.92,
+        "categoria": "centro"
+      },
+      "obs": "Aparece como CDD; em 2018 (Dados 2023) como PPS, nome anterior do Cidadania."
+    },
+    "REDE": {
+      "nota": 3.802,
+      "categoria": "centro-esquerda",
+      "nome_no_estudo": "REDE",
+      "media_2022_simples": 3.69,
+      "media_2018_na_tabela": 4.77,
+      "dados_2023": {
+        "nome_no_estudo": "Rede",
+        "nota": 4.77,
+        "categoria": "centro"
+      },
+      "obs": ""
+    },
+    "MISSÃO": {
+      "nota": null,
+      "categoria": null,
+      "nome_no_estudo": null,
+      "obs": "criado após o estudo; sem classificação no estudo"
+    },
+    "S/Partido": {
+      "nota": null,
+      "categoria": null,
+      "nome_no_estudo": null,
+      "obs": "não é partido; não se aplica"
+    }
+  }
+}

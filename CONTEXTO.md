@@ -51,6 +51,25 @@ fim da escala 6x1. Não precisa ser ao vivo.
      19/12/2024; a Agência Senado noticia em 20/12).
    - Publicação: GitHub Pages + atualização semanal automática (GitHub Actions).
 
+8. **v4 — identidade e novas funções (28/11/2026).**
+   - Identidade "amigável e educativa" escolhida pelo usuário: lilás claro, cantos arredondados,
+     fonte Nunito, emojis com moderação. Cores da marca neutras (violeta), sem cor de partido.
+     O usuário preferiu **manter Sim azul × Não vermelho**.
+   - Capa nova (votação mais recente, atalhos, filtro por tema, meia-lua em cada card), aba
+     **Linha do tempo** (`config/linhas_tempo.json`), **mapa de calor** partidos × pautas
+     (`#/partidos`), **quiz** com quem vota mais parecido e mais diferente (respostas só no
+     aparelho), **comparar** dois parlamentares, **compartilhar** (link e imagem 1080×1350) e
+     seção **Aprenda** (`config/educacao.json`, 8 tópicos + glossário; termos do glossário viram
+     botões nos textos).
+   - **Classificação ideológica** (`config/ideologia.json`): Bolognesi, Ribeiro, Codato e Silva
+     (2025), *Opinião Pública* v. 31 — atualização dos autores do artigo da *Dados* (2023). Nota =
+     média ponderada usada pelos autores para a categoria. PRD e MISSÃO ficam sem classificação.
+     A interface descreve posição, nunca avalia ("nenhuma posição é melhor ou pior").
+   - 4 pautas novas: IR até R$ 5 mil (sem votação nominal no Senado), Antifacção, regulamentação
+     da reforma tributária (PLP 68/2024) e PEC da Segurança Pública (PEC 18/2025).
+   - Pendências de verificação apontadas na pesquisa: turno único de PLP no Senado, prazo de
+     análise de veto e alguns detalhes de CPI/federação foram escritos sem fonte aberta.
+
 ## Pautas e votações escolhidas
 
 | pauta | Casa | votação | matéria | etapa | Sim x Não |

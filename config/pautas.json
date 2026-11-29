@@ -168,5 +168,75 @@
     "materia": "PL 2903/2023",
     "descricao": "Aprovação do projeto",
     "link": ""
+  },
+  {
+    "pauta": "ir-5mil",
+    "tema": "Isenção do IR até R$ 5 mil",
+    "casa": "Câmara",
+    "votacao_id": "2487436-169",
+    "data": "2025-10-01",
+    "materia": "PL 1087/2025",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2487436"
+  },
+  {
+    "pauta": "antifaccao",
+    "tema": "PL Antifacção",
+    "casa": "Câmara",
+    "votacao_id": "2579832-62",
+    "data": "2025-11-18",
+    "materia": "PL 5582/2025",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2579832"
+  },
+  {
+    "pauta": "antifaccao",
+    "tema": "PL Antifacção",
+    "casa": "Senado",
+    "votacao_id": "7037",
+    "data": "2025-12-10",
+    "materia": "PL 5582/2025",
+    "descricao": "Aprovação do substitutivo",
+    "link": ""
+  },
+  {
+    "pauta": "reg-tributaria",
+    "tema": "Regulamentação da reforma tributária",
+    "casa": "Câmara",
+    "votacao_id": "2430143-72",
+    "data": "2024-07-10",
+    "materia": "PLP 68/2024",
+    "descricao": "Aprovação do texto-base",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2430143"
+  },
+  {
+    "pauta": "reg-tributaria",
+    "tema": "Regulamentação da reforma tributária",
+    "casa": "Senado",
+    "votacao_id": "6899",
+    "data": "2024-12-12",
+    "materia": "PLP 68/2024",
+    "descricao": "Aprovação do substitutivo",
+    "link": ""
+  },
+  {
+    "pauta": "seguranca-publica",
+    "tema": "PEC da Segurança Pública",
+    "casa": "Câmara",
+    "votacao_id": "2500080-330",
+    "data": "2026-03-04",
+    "materia": "PEC 18/2025",
+    "descricao": "Aprovação em 2º turno",
+    "link": "https://www.camara.leg.br/propostas-legislativas/2500080"
+  },
+  {
+    "pauta": "seguranca-publica",
+    "tema": "PEC da Segurança Pública",
+    "casa": "Senado",
+    "votacao_id": "7112",
+    "data": "2026-11-03",
+    "materia": "PEC 18/2025",
+    "descricao": "Aprovação em 2º turno",
+    "link": ""
   }
 ]

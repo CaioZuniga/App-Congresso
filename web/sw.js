@@ -2,8 +2,8 @@
  * - Arquivos do próprio site (HTML/CSS/JS/ícones/dados): rede primeiro, cai no cache se estiver offline.
  * - Fotos dos parlamentares: guardadas conforme são vistas.
  */
-const VERSAO = 'placar-v1';
-const CASCA = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icones/icone.svg', 'icones/icone-192.png', 'dados/dados.json'];
+const VERSAO = 'placar-v2';
+const CASCA = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icones/icone.svg', 'icones/icone-192.png', 'dados/dados.json', 'dados/educacao.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSAO).then((c) => c.addAll(CASCA)).then(() => self.skipWaiting()));
@@ -26,7 +26,7 @@ self.addEventListener('fetch', (e) => {
     }).catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match('index.html'))));
     return;
   }
-  if (req.destination === 'image' && /camara\.leg\.br|senado\.leg\.br|ytimg\.com/.test(url.hostname)) {
+  if ((req.destination === 'image' || req.destination === 'font' || req.destination === 'style') && /camara\.leg\.br|senado\.leg\.br|ytimg\.com|fonts\.gstatic\.com|fonts\.googleapis\.com/.test(url.hostname)) {
     e.respondWith(caches.open('placar-fotos').then(async (c) => {
       const hit = await c.match(req);
       if (hit) return hit;
