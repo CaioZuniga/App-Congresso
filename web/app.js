@@ -147,7 +147,8 @@
       h('a.voltar', { href: '#/' }, '← Todas as pautas'),
       p.grupo ? h('div.eyebrow', p.grupo) : null,
       h('h1.h1', p.tema),
-      p.resumo && p.resumo.titulo_simples ? h('p.lead', p.resumo.titulo_simples) : null);
+      p.resumo && p.resumo.titulo_simples ? h('p.lead', p.resumo.titulo_simples) : null,
+      p.aviso ? h('p.aviso.aviso-forte', { role: 'note' }, h('b', '⚠️ Atenção: '), p.aviso) : null);
     const abas = h('nav.abas', { 'aria-label': 'Seções da pauta' }, ABAS.map(([k, l]) => h('a', { href: `#/pauta/${id}/${k}`, 'aria-current': k === aba ? 'true' : null }, l)));
     const corpo = { entenda: abaEntenda, tempo: abaTempo, placar: abaPlacar, partidos: abaPartidos, estados: abaEstados, lista: abaLista, saiba: abaSaiba }[aba](p);
     render(topo, abas, corpo, rodape());
@@ -169,7 +170,7 @@
       h('div.muted.small', v.materia, ' · ', v.descricao),
       h('div.resultado', h('div', h('span.lbl', h('i.sw.sw-Sim'), ' A favor'), h('b', v.sim)), h('div', h('span.lbl', h('i.sw.sw-Nao'), ' Contra'), h('b', v.nao)), v.outros ? h('div', h('span.lbl', h('i.sw.sw-Outro'), ' Outros'), h('b', v.outros)) : null),
       barra([['Sim', v.sim], ['Nao', v.nao], ['Outro', v.outros]], 0, `${v.sim} a favor, ${v.nao} contra`),
-      v.orientacao && v.orientacao.governo ? h('div.row.small', { style: { marginTop: '10px' } }, h('span.muted', 'Orientação do Governo:'), chipOri(v.orientacao.governo)) : null,
+      v.orientacao && v.orientacao.governo ? h('div.row.small', { style: { marginTop: '10px' } }, h('span.muted', 'Orientação do Governo:'), chipOri(v.orientacao.governo)) : '',
     );
     return card;
   }

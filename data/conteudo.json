@@ -1318,5 +1318,352 @@
    "Câmara": "Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.",
    "Senado": "Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à Constituição Federal e os arts. 139, 140 e 141 ao Ato das Disposições Constitucionais Transitórias; e dá outras providências."
   }
+ },
+ "licenciamento": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PL 2159/2021)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=225810",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/257161",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/148785",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (12/05/2021)",
+    "url": "https://www.youtube.com/watch?v=xUsW3MBBr08",
+    "fonte": "TV Câmara",
+    "data": "2021-05-12",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Relatório da Presidência: Senado aprovou 448 proposições legislativas em 2025",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/03/04/relatorio-da-presidencia-senado-aprovou-448-proposicoes-legislativas-em-2025",
+    "data": "2026-03-04",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Debate sobre veto a PL da Dosimetria marca retorno do Legislativo",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/02/02/debate-sobre-veto-a-pl-da-dosimetria-marca-retorno-do-legislativo",
+    "data": "2026-02-02",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso pode votar vetos a projeto da dosimetria e lei do licenciamento",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/01/30/congresso-pode-votar-vetos-a-projeto-da-dosimetria-e-lei-do-licenciamento",
+    "data": "2026-01-30",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Meio ambiente: licenciamento ambiental e COP 30 marcam atividade no Senado",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/01/15/meio-ambiente-licenciamento-ambiental-e-cop-30-marcam-atividade-no-senado",
+    "data": "2026-01-15",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Retrospectiva 2025: Câmara aprovou proposta que altera licenciamento ambiental",
+    "url": "https://www.camara.leg.br/noticias/1234935-RETROSPECTIVA-2025:-CAMARA-APROVOU-PROPOSTA-QUE-ALTERA-LICENCIAMENTO-AMBIENTAL",
+    "fonte": "Agência Câmara",
+    "data": "2025-12-22"
+   },
+   {
+    "titulo": "Plenário do Senado aprova quase 800 matérias em 2025",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/22/plenario-do-senado-aprova-quase-800-materias-em-2025",
+    "data": "2025-12-22",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "CRE propõe estratégia integrada para ampliar presença global do Brasil",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/04/cre-propoe-estrategia-integrada-para-ampliar-presenca-global-do-brasil",
+    "data": "2025-12-04",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Senado aprova criação da licença ambiental especial; texto vai à sanção",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/03/senado-aprova-criacao-da-licenca-ambiental-especial-texto-vai-a-sancao",
+    "data": "2025-12-03",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Comissão pode votar nesta terça a MP que regulamenta a licença ambiental especial",
+    "url": "https://www.camara.leg.br/noticias/1228568-COMISSAO-PODE-VOTAR-NESTA-TERCA-A-MP-QUE-REGULAMENTA-A-LICENCA-AMBIENTAL-ESPECIAL",
+    "fonte": "Agência Câmara",
+    "data": "2025-12-02"
+   },
+   {
+    "titulo": "Plínio elogia decisão do Congresso que derrubou vetos à Lei Ambiental",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/02/plinio-elogia-decisao-do-congresso-que-derrubou-vetos-a-lei-ambiental",
+    "data": "2025-12-02",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso derruba vetos de Lula ao licenciamento ambiental",
+    "url": "https://www.camara.leg.br/noticias/1227650-CONGRESSO-DERRUBA-VETOS-DE-LULA-AO-LICENCIAMENTO-AMBIENTAL",
+    "fonte": "Agência Câmara",
+    "data": "2025-11-27"
+   },
+   {
+    "titulo": "Congresso derruba 52 itens de veto à Lei Geral do Licenciamento Ambiental",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/11/27/congresso-derruba-52-itens-de-veto-a-lei-geral-do-licenciamento-ambiental",
+    "data": "2025-11-27",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Congresso vota LDO e veto parcial à Lei Geral do Licenciamento Ambiental",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/10/13/congresso-vota-ldo-e-veto-parcial-a-lei-geral-do-licenciamento-ambiental",
+    "data": "2025-10-13",
+    "fonte": "Agência Senado"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Dispõe sobre o licenciamento ambiental, regulamenta o inciso IV do § 1º do art. 225 da Constituição Federal, e dá outras providências.\r\n\r\nNOVA EMENTA: Dispõe sobre o licenciamento ambiental; regulamenta o inciso IV do § 1º do art. 225 da Constituição Federal; altera as Leis nºs 9.605, de 12 de fevereiro de 1998, e 9.985, de 18 de julho de 2000; revoga dispositivo da Lei nº 7.661, de 16 de maio de 1988; e dá outras providências.",
+   "Senado": "Dispõe sobre o licenciamento ambiental; regulamenta o inciso IV do § 1º do art. 225 da Constituição Federal; altera as Leis nºs 9.605, de 12 de fevereiro de 1998, e 9.985, de 18 de julho de 2000; revoga dispositivo da Lei nº 7.661, de 16 de maio de 1988; e dá outras providências."
+  }
+ },
+ "taxa-blusinhas": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PL 914/2024)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2398197",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2422697",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/163889",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (11/06/2024)",
+    "url": "https://www.youtube.com/watch?v=oY-4YggdNlg",
+    "fonte": "TV Câmara",
+    "data": "2024-06-11",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Congresso restaura incentivo a postos de gás natural no Programa Mover",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/06/17/congresso-restaura-incentivo-a-postos-de-gas-natural-no-programa-mover",
+    "data": "2025-06-17",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Reforma tributária, isenções fiscais e jogos eletrônicos foram destaques nas votações da Câmara na área econômica",
+    "url": "https://www.camara.leg.br/noticias/1085029-REFORMA-TRIBUTARIA,-ISENCOES-FISCAIS-E-JOGOS-ELETRONICOS-FORAM-DESTAQUES-NAS-VOTACOES-DA-CAMARA-NA-AREA-ECONOMICA",
+    "fonte": "Agência Câmara",
+    "data": "2024-07-31"
+   },
+   {
+    "titulo": "Congresso retoma os trabalhos em agosto com 15 vetos pendentes de votação",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/26/congresso-retoma-os-trabalhos-em-agosto-com-15-vetos-pendentes-de-votacao",
+    "data": "2024-07-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Assistência estudantil, 'taxa das blusinhas' e adaptação ao clima marcam o semestre",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/18/assistencia-estudantil-taxa-das-blusinhas-e-adaptacao-ao-clima-marcam-o-semestre",
+    "data": "2024-07-18",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Líder do governo considera positivo o primeiro semestre de votações no Senado",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/07/lider-do-governo-considera-positivo-o-primeiro-semestre-de-votacoes-no-senado",
+    "data": "2024-07",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Taxação de compras de até US$ 50 começa em agosto, determina MP",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/28/taxacao-de-compras-de-ate-us-50-comeca-em-agosto-determina-mp",
+    "data": "2024-06-28",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Lula sanciona taxação de compra internacional e criação do Programa Mover",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/28/lula-sanciona-taxacao-de-compra-internacional-e-criacao-do-programa-mover",
+    "data": "2024-06-28",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Cleitinho repudia declaração de Lula sobre bebê fruto de estupro ser 'monstro'",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/19/cleitinho-repudia-declaracao-de-lula-sobre-bebe-fruto-de-estupro-ser-monstro",
+    "data": "2024-06-19",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Rogério Marinho critica declarações de Lula sobre 'taxação das blusinhas'",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/18/rogerio-marinho-critica-declaracoes-de-lula-sobre-taxacao-das-blusinhas",
+    "data": "2024-06-18",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Líderes e Pacheco decidem por novo projeto para compensar desoneração",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/13/lideres-e-pacheco-decidem-por-novo-projeto-para-compensar-desoneracao",
+    "data": "2024-06-13",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Oriovisto critica medidas econômicas do governo federal",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/12/oriovisto-critica-medidas-economicas-do-governo-federal",
+    "data": "2024-06-12",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Critérios de eficiência energética do Programa Mover serão detalhados em regulamento",
+    "url": "https://www.camara.leg.br/noticias/1071635-CRITERIOS-DE-EFICIENCIA-ENERGETICA-DO-PROGRAMA-MOVER-SERAO-DETALHADOS-EM-REGULAMENTO",
+    "fonte": "Agência Câmara",
+    "data": "2024-06-11"
+   },
+   {
+    "titulo": "Saiba como serão calculados os créditos do Programa Mover",
+    "url": "https://www.camara.leg.br/noticias/1071673-SAIBA-COMO-SERAO-CALCULADOS-OS-CREDITOS-DO-PROGRAMA-MOVER",
+    "fonte": "Agência Câmara",
+    "data": "2024-06-11"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Institui o Programa Mobilidade Verde e Inovação - Programa Mover.\r\n\r\nNOVA EMENTA: Institui o Programa Mobilidade Verde e Inovação (Programa Mover); altera o Decreto-Lei nº 1.804, de 3 de setembro de 1980; e revoga dispositivos da Lei nº 13.755, de 10 de dezembro de 2018.",
+   "Senado": "Institui o Programa Mobilidade Verde e Inovação (Programa Mover); estabelece a política de conteúdo local; altera o Decreto-Lei nº 1.804, de 3 de setembro de 1980; e revoga dispositivos da Lei nº 13.755, de 10 de dezembro de 2018."
+  }
+ },
+ "pec-drogas": {
+  "oficial": [
+   {
+    "titulo": "Tramitação no Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160011",
+    "fonte": "Senado Federal"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Drogas: Pacheco reitera discordância de decisão do STF, mas repudia ataques a ministros",
+    "url": "https://www12.senado.leg.br/noticias/videos/2024/06/drogas-pacheco-reitera-discordancia-de-decisao-do-stf-mas-repudia-ataques-a-ministros",
+    "data": "2024-06",
+    "fonte": "TV Senado",
+    "tipo": "reportagem"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Kajuru defende intensificar atuação federal no combate ao crime organizado",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/04/01/kajuru-defende-intensificar-atuacao-federal-no-combate-ao-crime-organizado",
+    "data": "2025-04-01",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Assistência estudantil, 'taxa das blusinhas' e adaptação ao clima marcam o semestre",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/18/assistencia-estudantil-taxa-das-blusinhas-e-adaptacao-ao-clima-marcam-o-semestre",
+    "data": "2024-07-18",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Girão convoca para ato em SP pela anistia a 'presos políticos' e impeachment de Moraes",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/10/girao-convoca-para-ato-em-sp-pela-anistia-a-presos-politicos-e-impeachment-de-moraes",
+    "data": "2024-07-10",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Girão alerta Pacheco sobre reações nos EUA a 'aventura ditatorial' no Brasil",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/27/girao-alerta-pacheco-sobre-reacoes-nos-eua-a-aventura-ditatorial-no-brasil",
+    "data": "2024-06-27",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Cleitinho critica decisão do STF de descriminalizar porte de maconha",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/26/cleitinho-critica-decisao-do-stf-de-descriminalizar-porte-de-maconha",
+    "data": "2024-06-26",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Girão classifica de 'desaforo' decisão do STF sobre drogas: 'Pra quê Congresso?'",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/25/girao-classifica-de-desaforo-decisao-do-stf-sobre-drogas-pra-que-congresso",
+    "data": "2024-06-25",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Julgamento no STF desrespeita Congresso, que avança na PEC antidrogas, diz Girão",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/21/julgamento-no-stf-desrespeita-congresso-que-avanca-na-pec-antidrogas-diz-girao",
+    "data": "2024-06-21",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Pacheco: decisão sobre descriminalizar porte de maconha é competência do Congresso",
+    "url": "https://www12.senado.leg.br/noticias/audios/2024/06/pacheco-decisao-sobre-descriminalizar-porte-de-maconha-e-competencia-do-congresso",
+    "data": "2024-06",
+    "fonte": "Agência Senado"
+   },
+   {
+    "titulo": "Sergio Moro aplaude aprovação da PEC sobre drogas",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/04/24/sergio-moro-aplaude-aprovacao-de-pec-sobre-drogas",
+    "data": "2024-04-24",
+    "fonte": "Agência Senado"
+   }
+  ],
+  "ementa": {
+   "Senado": "Altera o art. 5º da Constituição Federal, para prever como mandado de criminalização a posse e o porte de entorpecentes e drogas afins sem autorização ou em desacordo com determinação legal ou regulamentar."
+  }
+ },
+ "desoneracao": {
+  "oficial": [
+   {
+    "titulo": "Texto original (PL 1847/2024)",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468612",
+    "fonte": "Câmara dos Deputados"
+   },
+   {
+    "titulo": "Tramitação na Câmara",
+    "url": "https://www.camara.leg.br/propostas-legislativas/2454704",
+    "fonte": "Câmara dos Deputados"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Sessão da Câmara que votou a pauta (11/09/2024)",
+    "url": "https://www.youtube.com/watch?v=JABT1Jy8y0U",
+    "fonte": "TV Câmara",
+    "data": "2024-09-11",
+    "tipo": "sessao"
+   }
+  ],
+  "noticias": [
+   {
+    "titulo": "Sancionada lei que mantém desoneração da folha em 2024",
+    "url": "https://www.camara.leg.br/noticias/1097176-SANCIONADA-LEI-QUE-MANTEM-DESONERACAO-DA-FOLHA-EM-2024",
+    "fonte": "Agência Câmara",
+    "data": "2024-09-17"
+   },
+   {
+    "titulo": "Texto aprovado pela Câmara prevê medidas de combate a irregularidades em benefícios sociais e previdenciários",
+    "url": "https://www.camara.leg.br/noticias/1096371-TEXTO-APROVADO-PELA-CAMARA-PREVE-MEDIDAS-DE-COMBATE-A-IRREGULARIDADES-EM-BENEFICIOS-SOCIAIS-E-PREVIDENCIARIOS",
+    "fonte": "Agência Câmara",
+    "data": "2024-09-12"
+   },
+   {
+    "titulo": "Câmara dos Deputados aprova fim gradual da desoneração da folha de pagamento",
+    "url": "https://www.camara.leg.br/noticias/1096348-CAMARA-DOS-DEPUTADOS-APROVA-FIM-GRADUAL-DA-DESONERACAO-DA-FOLHA-DE-PAGAMENTO",
+    "fonte": "Agência Câmara",
+    "data": "2024-09-12"
+   }
+  ],
+  "ementa": {
+   "Câmara": "Estabelece regime de transição para a contribuição substitutiva prevista nos arts. 7º e 8º da Lei nº 12.546, de 14 de dezembro de 2011, e para o adicional sobre a Cofins-Importação previsto no § 21 do art. 8º da Lei nº 10.865, de 30 de abril de 2004; altera as Leis nºs 8.212, de 24 de julho de 1991, 8.742, de 7 de dezembro de 1993, 10.522, de 19 de julho de 2002, 10.779, de 25 de novembro de 2003, 10.865, de 30 de abril de 2004, 12.546, de 14 de dezembro de 2011, e 13.988, de 14 de abril de 2020; e revoga dispositivos dos Decretos-Lei             nºs 1.737, de 20 de dezembro de 1979, e 2.323, de 26 de fevereiro de 1987, e das Leis nºs 9.703, de 17 de novembro de 1998, e 11.343, de 23 de agosto de 2006, e a Lei nº 12.099, de 27 de novembro de 2009."
+  }
  }
 }

@@ -1,100 +1,706 @@
 {
   "6x1": [
-    {"data": "2019-12-11", "fase": "apresentacao", "titulo": "PEC 221/2019 é apresentada na Câmara", "detalhe": "Autor: deputado Reginaldo Lopes (PT-MG); texto original previa jornada de 36 horas.", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2233802"},
-    {"data": "2026-05-27", "fase": "camara", "titulo": "Câmara aprova a PEC em dois turnos", "detalhe": "1º turno: 472 a 22; 2º turno: 461 a 19. Relator: Leo Prates (Republicanos-BA).", "fonte": "https://www.camara.leg.br/noticias/1277141-camara-aprova-em-dois-turnos-fim-da-escala-6x1-com-jornada-maxima-de-40-horas-semanais"},
-    {"data": "2026-10-14", "fase": "senado", "titulo": "Senado aprova a PEC em dois turnos", "detalhe": "75 votos a 1 nos dois turnos.", "fonte": "https://www12.senado.leg.br/noticias/materias/2026/10/14/senado-aprova-fim-da-escala-6x1-1"},
-    {"data": "2026-10-16", "fase": "promulgacao", "titulo": "Congresso promulga a Emenda Constitucional 141", "detalhe": "Transição: jornada máxima de 42 horas e dois dias de descanso 60 dias após a publicação; 40 horas 14 meses após a publicação.", "fonte": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude"}
+    {
+      "data": "2019-12-11",
+      "fase": "apresentacao",
+      "titulo": "PEC 221/2019 é apresentada na Câmara",
+      "detalhe": "Autor: deputado Reginaldo Lopes (PT-MG); texto original previa jornada de 36 horas.",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2233802"
+    },
+    {
+      "data": "2026-05-27",
+      "fase": "camara",
+      "titulo": "Câmara aprova a PEC em dois turnos",
+      "detalhe": "1º turno: 472 a 22; 2º turno: 461 a 19. Relator: Leo Prates (Republicanos-BA).",
+      "fonte": "https://www.camara.leg.br/noticias/1277141-camara-aprova-em-dois-turnos-fim-da-escala-6x1-com-jornada-maxima-de-40-horas-semanais"
+    },
+    {
+      "data": "2026-10-14",
+      "fase": "senado",
+      "titulo": "Senado aprova a PEC em dois turnos",
+      "detalhe": "75 votos a 1 nos dois turnos.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2026/10/14/senado-aprova-fim-da-escala-6x1-1"
+    },
+    {
+      "data": "2026-10-16",
+      "fase": "promulgacao",
+      "titulo": "Congresso promulga a Emenda Constitucional 141",
+      "detalhe": "Transição: jornada máxima de 42 horas e dois dias de descanso 60 dias após a publicação; 40 horas 14 meses após a publicação.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude"
+    }
   ],
   "blindagem": [
-    {"data": "2021-02-24", "fase": "apresentacao", "titulo": "PEC 3/2021 é apresentada na Câmara", "detalhe": "Autor: deputado Celso Sabino (PSDB-PA) e outros; trata de prerrogativas e imunidade parlamentar.", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270800"},
-    {"data": "2025-09-16", "fase": "camara", "titulo": "Câmara aprova a PEC em dois turnos", "detalhe": "1º turno: 353 a 134, com 1 abstenção; 2º turno: 344 a 133.", "fonte": "https://www.camara.leg.br/noticias/1200769-camara-aprova-em-2-turno-o-texto-base-da-pec-das-prerrogativas"},
-    {"data": "2025-09-24", "fase": "senado", "titulo": "CCJ do Senado rejeita a PEC por unanimidade", "detalhe": "Parecer do relator Alessandro Vieira (MDB-SE) pela inconstitucionalidade.", "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170519"},
-    {"data": "2025-09-24", "fase": "outro", "titulo": "Presidente do Senado determina o arquivamento", "detalhe": "Davi Alcolumbre arquivou a proposta sem votação em Plenário, com base no regimento.", "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170519"}
+    {
+      "data": "2021-02-24",
+      "fase": "apresentacao",
+      "titulo": "PEC 3/2021 é apresentada na Câmara",
+      "detalhe": "Autor: deputado Celso Sabino (PSDB-PA) e outros; trata de prerrogativas e imunidade parlamentar.",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270800"
+    },
+    {
+      "data": "2025-09-16",
+      "fase": "camara",
+      "titulo": "Câmara aprova a PEC em dois turnos",
+      "detalhe": "1º turno: 353 a 134, com 1 abstenção; 2º turno: 344 a 133.",
+      "fonte": "https://www.camara.leg.br/noticias/1200769-camara-aprova-em-2-turno-o-texto-base-da-pec-das-prerrogativas"
+    },
+    {
+      "data": "2025-09-24",
+      "fase": "senado",
+      "titulo": "CCJ do Senado rejeita a PEC por unanimidade",
+      "detalhe": "Parecer do relator Alessandro Vieira (MDB-SE) pela inconstitucionalidade.",
+      "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170519"
+    },
+    {
+      "data": "2025-09-24",
+      "fase": "outro",
+      "titulo": "Presidente do Senado determina o arquivamento",
+      "detalhe": "Davi Alcolumbre arquivou a proposta sem votação em Plenário, com base no regimento.",
+      "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170519"
+    }
   ],
   "dosimetria": [
-    {"data": "2023-04-26", "fase": "apresentacao", "titulo": "PL 2162/2023 é apresentado na Câmara", "detalhe": "Texto original tratava de anistia; foi substituído por proposta de redução de penas.", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358548"},
-    {"data": "2025-12-10", "fase": "camara", "titulo": "Câmara aprova o projeto da dosimetria", "detalhe": "291 votos a 148. Relator: Paulinho da Força (Solidariedade-SP).", "fonte": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2025-12/na-madrugada-camara-aprova-pl-da-dosimetria-que-beneficia-bolsonaro"},
-    {"data": "2025-12-17", "fase": "senado", "titulo": "Senado aprova o projeto e envia à sanção", "detalhe": "48 votos a 25, com 1 abstenção. Relator: Esperidião Amin (PP-SC).", "fonte": "https://www12.senado.leg.br/noticias/materias/2025/12/17/pl-da-dosimetria-segue-para-sancao"},
-    {"data": "2026-01-08", "fase": "veto", "titulo": "Presidente veta o projeto integralmente", "detalhe": "Justificativa: inconstitucionalidade e contrariedade ao interesse público.", "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-01/lula-veta-integralmente-pl-da-dosimetria"},
-    {"data": "2026-04-30", "fase": "veto", "titulo": "Congresso derruba o veto", "detalhe": "Câmara: 318 a 144, com 5 abstenções; Senado: 49 a 24. Trechos em conflito com a Lei Antifacção foram declarados prejudicados.", "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-04/camara-vota-para-derrubar-veto-ao-pl-da-dosimetria-falta-o-senado"},
-    {"data": "2026-05-08", "fase": "promulgacao", "titulo": "Lei 15.402/2026 é promulgada pelo presidente do Congresso", "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-primeiras-acoes-contra-lei-da-dosimetria/"},
-    {"data": "2026-05-08", "fase": "stf", "titulo": "Lei é questionada no STF por ações diretas de inconstitucionalidade", "detalhe": "ADIs 7966 (ABI) e 7967 (federação PSOL-Rede), entre outras.", "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-primeiras-acoes-contra-lei-da-dosimetria/"},
-    {"data": "2026-05-09", "fase": "stf", "titulo": "Relator suspende aplicação da lei às execuções penais do 8 de janeiro", "detalhe": "Decisão do ministro Alexandre de Moraes vale até o julgamento das ações pelo Plenário.", "fonte": "https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/"}
+    {
+      "data": "2023-04-26",
+      "fase": "apresentacao",
+      "titulo": "PL 2162/2023 é apresentado na Câmara",
+      "detalhe": "Texto original tratava de anistia; foi substituído por proposta de redução de penas.",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358548"
+    },
+    {
+      "data": "2025-12-10",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto da dosimetria",
+      "detalhe": "291 votos a 148. Relator: Paulinho da Força (Solidariedade-SP).",
+      "fonte": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2025-12/na-madrugada-camara-aprova-pl-da-dosimetria-que-beneficia-bolsonaro"
+    },
+    {
+      "data": "2025-12-17",
+      "fase": "senado",
+      "titulo": "Senado aprova o projeto e envia à sanção",
+      "detalhe": "48 votos a 25, com 1 abstenção. Relator: Esperidião Amin (PP-SC).",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2025/12/17/pl-da-dosimetria-segue-para-sancao"
+    },
+    {
+      "data": "2026-01-08",
+      "fase": "veto",
+      "titulo": "Presidente veta o projeto integralmente",
+      "detalhe": "Justificativa: inconstitucionalidade e contrariedade ao interesse público.",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-01/lula-veta-integralmente-pl-da-dosimetria"
+    },
+    {
+      "data": "2026-04-30",
+      "fase": "veto",
+      "titulo": "Congresso derruba o veto",
+      "detalhe": "Câmara: 318 a 144, com 5 abstenções; Senado: 49 a 24. Trechos em conflito com a Lei Antifacção foram declarados prejudicados.",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-04/camara-vota-para-derrubar-veto-ao-pl-da-dosimetria-falta-o-senado"
+    },
+    {
+      "data": "2026-05-08",
+      "fase": "promulgacao",
+      "titulo": "Lei 15.402/2026 é promulgada pelo presidente do Congresso",
+      "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-primeiras-acoes-contra-lei-da-dosimetria/"
+    },
+    {
+      "data": "2026-05-08",
+      "fase": "stf",
+      "titulo": "Lei é questionada no STF por ações diretas de inconstitucionalidade",
+      "detalhe": "ADIs 7966 (ABI) e 7967 (federação PSOL-Rede), entre outras.",
+      "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-primeiras-acoes-contra-lei-da-dosimetria/"
+    },
+    {
+      "data": "2026-05-09",
+      "fase": "stf",
+      "titulo": "Relator suspende aplicação da lei às execuções penais do 8 de janeiro",
+      "detalhe": "Decisão do ministro Alexandre de Moraes vale até o julgamento das ações pelo Plenário.",
+      "fonte": "https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/"
+    }
   ],
   "fiscal-pec": [
-    {"data": "2024-12-03", "fase": "apresentacao", "titulo": "Governo apresenta a PEC 45/2024 de corte de gastos", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474283"},
-    {"data": "2024-12-18", "fase": "outro", "titulo": "PEC é apensada à PEC 31/2007 para acelerar a tramitação", "detalhe": "Com isso, a proposta foi direto ao Plenário da Câmara.", "fonte": "https://www.camara.leg.br/noticias/1123392-camara-aprova-em-segundo-turno-a-pec-do-corte-de-gastos-do-governo/"},
-    {"data": "2024-12-19", "fase": "camara", "titulo": "Câmara aprova a PEC em dois turnos", "detalhe": "1º turno: 344 a 154; 2º turno: 348 a 146.", "fonte": "https://www.camara.leg.br/noticias/1123392-camara-aprova-em-segundo-turno-a-pec-do-corte-de-gastos-do-governo/"},
-    {"data": "2024-12-19", "fase": "senado", "titulo": "Senado aprova a PEC em dois turnos", "detalhe": "1º turno: 53 a 21; 2º turno: 55 a 18. No Senado, tramitou como PEC 54/2024.", "fonte": "https://www12.senado.leg.br/noticias/materias/2024/12/20/aprovada-pec-que-corta-gastos-e-restringe-abono-do-pis-pasep"},
-    {"data": "2024-12-20", "fase": "promulgacao", "titulo": "Congresso promulga a Emenda Constitucional 135", "fonte": "https://www12.senado.leg.br/noticias/materias/2024/12/20/congresso-promulga-emenda-constitucional-do-corte-de-gastos"}
+    {
+      "data": "2024-12-03",
+      "fase": "apresentacao",
+      "titulo": "Governo apresenta a PEC 45/2024 de corte de gastos",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474283"
+    },
+    {
+      "data": "2024-12-18",
+      "fase": "outro",
+      "titulo": "PEC é apensada à PEC 31/2007 para acelerar a tramitação",
+      "detalhe": "Com isso, a proposta foi direto ao Plenário da Câmara.",
+      "fonte": "https://www.camara.leg.br/noticias/1123392-camara-aprova-em-segundo-turno-a-pec-do-corte-de-gastos-do-governo/"
+    },
+    {
+      "data": "2024-12-19",
+      "fase": "camara",
+      "titulo": "Câmara aprova a PEC em dois turnos",
+      "detalhe": "1º turno: 344 a 154; 2º turno: 348 a 146.",
+      "fonte": "https://www.camara.leg.br/noticias/1123392-camara-aprova-em-segundo-turno-a-pec-do-corte-de-gastos-do-governo/"
+    },
+    {
+      "data": "2024-12-19",
+      "fase": "senado",
+      "titulo": "Senado aprova a PEC em dois turnos",
+      "detalhe": "1º turno: 53 a 21; 2º turno: 55 a 18. No Senado, tramitou como PEC 54/2024.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2024/12/20/aprovada-pec-que-corta-gastos-e-restringe-abono-do-pis-pasep"
+    },
+    {
+      "data": "2024-12-20",
+      "fase": "promulgacao",
+      "titulo": "Congresso promulga a Emenda Constitucional 135",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2024/12/20/congresso-promulga-emenda-constitucional-do-corte-de-gastos"
+    }
   ],
   "fiscal-plp": [
-    {"data": "2024-11-29", "fase": "apresentacao", "titulo": "PLP 210/2024 é apresentado na Câmara", "detalhe": "Autor: deputado José Guimarães (PT-CE) e outros.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-210-2024"},
-    {"data": "2024-12-17", "fase": "camara", "titulo": "Câmara aprova o projeto", "detalhe": "318 votos a 149.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-210-2024"},
-    {"data": "2024-12-19", "fase": "senado", "titulo": "Senado aprova o projeto", "detalhe": "72 votos a 1.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-210-2024"},
-    {"data": "2024-12-30", "fase": "sancao", "titulo": "Sancionada com veto parcial a Lei Complementar 211/2024", "detalhe": "Publicada no Diário Oficial da União em 31/12/2024.", "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp211.htm"}
+    {
+      "data": "2024-11-29",
+      "fase": "apresentacao",
+      "titulo": "PLP 210/2024 é apresentado na Câmara",
+      "detalhe": "Autor: deputado José Guimarães (PT-CE) e outros.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-210-2024"
+    },
+    {
+      "data": "2024-12-17",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto",
+      "detalhe": "318 votos a 149.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-210-2024"
+    },
+    {
+      "data": "2024-12-19",
+      "fase": "senado",
+      "titulo": "Senado aprova o projeto",
+      "detalhe": "72 votos a 1.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-210-2024"
+    },
+    {
+      "data": "2024-12-30",
+      "fase": "sancao",
+      "titulo": "Sancionada com veto parcial a Lei Complementar 211/2024",
+      "detalhe": "Publicada no Diário Oficial da União em 31/12/2024.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp211.htm"
+    }
   ],
   "fiscal-pl": [
-    {"data": "2024-11-29", "fase": "apresentacao", "titulo": "PL 4614/2024 é apresentado na Câmara", "detalhe": "Autor: deputado José Guimarães (PT-CE) e outros; trata de salário mínimo e BPC.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"},
-    {"data": "2024-12-19", "fase": "camara", "titulo": "Câmara aprova o projeto", "detalhe": "264 votos a 209. Relator: Isnaldo Bulhões Jr. (MDB-AL).", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"},
-    {"data": "2024-12-19", "fase": "senado", "titulo": "Senado aprova o projeto", "detalhe": "42 votos a 31, em sessão iniciada em 19/12 e concluída em 20/12/2024.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"},
-    {"data": "2024-12-27", "fase": "sancao", "titulo": "Sancionada com veto parcial a Lei 15.077/2024", "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15077.htm"},
-    {"data": "2025-12-04", "fase": "veto", "titulo": "Congresso mantém os vetos à lei", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"}
+    {
+      "data": "2024-11-29",
+      "fase": "apresentacao",
+      "titulo": "PL 4614/2024 é apresentado na Câmara",
+      "detalhe": "Autor: deputado José Guimarães (PT-CE) e outros; trata de salário mínimo e BPC.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"
+    },
+    {
+      "data": "2024-12-19",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto",
+      "detalhe": "264 votos a 209. Relator: Isnaldo Bulhões Jr. (MDB-AL).",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"
+    },
+    {
+      "data": "2024-12-19",
+      "fase": "senado",
+      "titulo": "Senado aprova o projeto",
+      "detalhe": "42 votos a 31, em sessão iniciada em 19/12 e concluída em 20/12/2024.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"
+    },
+    {
+      "data": "2024-12-27",
+      "fase": "sancao",
+      "titulo": "Sancionada com veto parcial a Lei 15.077/2024",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15077.htm"
+    },
+    {
+      "data": "2025-12-04",
+      "fase": "veto",
+      "titulo": "Congresso mantém os vetos à lei",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4614-2024"
+    }
   ],
   "reforma-tributaria": [
-    {"data": "2019-04-03", "fase": "apresentacao", "titulo": "PEC 45/2019 é apresentada na Câmara", "detalhe": "Autor: deputado Baleia Rossi (MDB-SP).", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pec-45-2019"},
-    {"data": "2023-07-07", "fase": "camara", "titulo": "Câmara aprova a PEC em dois turnos", "detalhe": "1º turno: 382 a 118; 2º turno: 375 a 113.", "fonte": "https://www.camara.leg.br/noticias/978334-camara-aprova-reforma-tributaria-em-dois-turnos-texto-vai-ao-senado/"},
-    {"data": "2023-11-08", "fase": "senado", "titulo": "Senado aprova a PEC com mudanças", "detalhe": "53 a 24 nos dois turnos; texto volta à Câmara.", "fonte": "https://www.cnnbrasil.com.br/economia/com-criticas-da-oposicao-e-debate-de-mais-de-cinco-horas-reforma-tributaria-e-aprovada-no-senado/"},
-    {"data": "2023-12-15", "fase": "camara", "titulo": "Câmara conclui a votação da PEC", "detalhe": "1º turno: 371 a 121; 2º turno: 365 a 118.", "fonte": "https://www.camara.leg.br/noticias/1027154-camara-conclui-votacao-da-reforma-tributaria-em-segundo-turno/"},
-    {"data": "2023-12-20", "fase": "promulgacao", "titulo": "Congresso promulga a Emenda Constitucional 132", "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"},
-    {"data": "2025-01-16", "fase": "outro", "titulo": "Sancionada a primeira lei de regulamentação (LC 214/2025)", "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"}
+    {
+      "data": "2019-04-03",
+      "fase": "apresentacao",
+      "titulo": "PEC 45/2019 é apresentada na Câmara",
+      "detalhe": "Autor: deputado Baleia Rossi (MDB-SP).",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pec-45-2019"
+    },
+    {
+      "data": "2023-07-07",
+      "fase": "camara",
+      "titulo": "Câmara aprova a PEC em dois turnos",
+      "detalhe": "1º turno: 382 a 118; 2º turno: 375 a 113.",
+      "fonte": "https://www.camara.leg.br/noticias/978334-camara-aprova-reforma-tributaria-em-dois-turnos-texto-vai-ao-senado/"
+    },
+    {
+      "data": "2023-11-08",
+      "fase": "senado",
+      "titulo": "Senado aprova a PEC com mudanças",
+      "detalhe": "53 a 24 nos dois turnos; texto volta à Câmara.",
+      "fonte": "https://www.cnnbrasil.com.br/economia/com-criticas-da-oposicao-e-debate-de-mais-de-cinco-horas-reforma-tributaria-e-aprovada-no-senado/"
+    },
+    {
+      "data": "2023-12-15",
+      "fase": "camara",
+      "titulo": "Câmara conclui a votação da PEC",
+      "detalhe": "1º turno: 371 a 121; 2º turno: 365 a 118.",
+      "fonte": "https://www.camara.leg.br/noticias/1027154-camara-conclui-votacao-da-reforma-tributaria-em-segundo-turno/"
+    },
+    {
+      "data": "2023-12-20",
+      "fase": "promulgacao",
+      "titulo": "Congresso promulga a Emenda Constitucional 132",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+    },
+    {
+      "data": "2025-01-16",
+      "fase": "outro",
+      "titulo": "Sancionada a primeira lei de regulamentação (LC 214/2025)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+    }
   ],
   "arcabouco": [
-    {"data": "2023-04-18", "fase": "apresentacao", "titulo": "Executivo apresenta o PLP 93/2023", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"},
-    {"data": "2023-05-23", "fase": "camara", "titulo": "Câmara aprova o texto-base", "detalhe": "372 votos a 108, com 1 abstenção; votação concluída em 24/05/2023.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"},
-    {"data": "2023-06-21", "fase": "senado", "titulo": "Senado aprova o projeto com emendas", "detalhe": "57 votos a 17; texto volta à Câmara.", "fonte": "https://www12.senado.leg.br/noticias/materias/2023/06/21/senado-aprova-o-novo-marco-fiscal-e-devolve-a-camara"},
-    {"data": "2023-08-22", "fase": "camara", "titulo": "Câmara conclui a votação das emendas do Senado", "detalhe": "Parte das emendas aprovada por 379 a 64; as demais rejeitadas.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"},
-    {"data": "2023-08-30", "fase": "sancao", "titulo": "Sancionada com vetos a Lei Complementar 200/2023", "detalhe": "Publicada no Diário Oficial da União em 31/08/2023.", "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"},
-    {"data": "2023-12-14", "fase": "veto", "titulo": "Congresso mantém um veto e derruba outro", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"}
+    {
+      "data": "2023-04-18",
+      "fase": "apresentacao",
+      "titulo": "Executivo apresenta o PLP 93/2023",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"
+    },
+    {
+      "data": "2023-05-23",
+      "fase": "camara",
+      "titulo": "Câmara aprova o texto-base",
+      "detalhe": "372 votos a 108, com 1 abstenção; votação concluída em 24/05/2023.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"
+    },
+    {
+      "data": "2023-06-21",
+      "fase": "senado",
+      "titulo": "Senado aprova o projeto com emendas",
+      "detalhe": "57 votos a 17; texto volta à Câmara.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2023/06/21/senado-aprova-o-novo-marco-fiscal-e-devolve-a-camara"
+    },
+    {
+      "data": "2023-08-22",
+      "fase": "camara",
+      "titulo": "Câmara conclui a votação das emendas do Senado",
+      "detalhe": "Parte das emendas aprovada por 379 a 64; as demais rejeitadas.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"
+    },
+    {
+      "data": "2023-08-30",
+      "fase": "sancao",
+      "titulo": "Sancionada com vetos a Lei Complementar 200/2023",
+      "detalhe": "Publicada no Diário Oficial da União em 31/08/2023.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+    },
+    {
+      "data": "2023-12-14",
+      "fase": "veto",
+      "titulo": "Congresso mantém um veto e derruba outro",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023"
+    }
   ],
   "marco-temporal": [
-    {"data": "2007-03-20", "fase": "apresentacao", "titulo": "PL 490/2007 é apresentado na Câmara", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=345311"},
-    {"data": "2023-05-30", "fase": "camara", "titulo": "Câmara aprova o projeto do marco temporal", "detalhe": "283 votos a 155. Relator: Arthur Oliveira Maia (União-BA).", "fonte": "https://www.infomoney.com.br/?p=2148495"},
-    {"data": "2023-09-21", "fase": "stf", "titulo": "STF rejeita a tese do marco temporal", "detalhe": "Julgamento do RE 1017365 (Tema 1.031), por 9 votos a 2.", "fonte": "https://www12.senado.leg.br/noticias/materias/2024/01/02/em-2023-marco-temporal-colocou-a-prova-harmonia-entre-os-poderes"},
-    {"data": "2023-09-27", "fase": "senado", "titulo": "Senado aprova o PL 2903/2023", "detalhe": "43 votos a 21.", "fonte": "https://www12.senado.leg.br/noticias/materias/2023/12/14/congresso-derruba-veto-ao-marco-temporal-para-terras-indigenas"},
-    {"data": "2023-10-20", "fase": "sancao", "titulo": "Sancionada com vetos a Lei 14.701/2023", "detalhe": "Os principais pontos, incluindo o marco temporal, foram vetados.", "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14701.htm"},
-    {"data": "2023-12-14", "fase": "veto", "titulo": "Congresso derruba a maior parte dos vetos", "detalhe": "Câmara: 321 a 137; Senado: 53 a 19.", "fonte": "https://www12.senado.leg.br/noticias/materias/2023/12/14/congresso-derruba-veto-ao-marco-temporal-para-terras-indigenas"},
-    {"data": "2025-12-19", "fase": "stf", "titulo": "STF declara inconstitucional o marco temporal da Lei 14.701", "detalhe": "Julgamento das ADIs 7582, 7583 e 7586 e da ADC 87; outros trechos da lei foram mantidos.", "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-considera-inconstitucional-trecho-de-lei-que-institui-marco-temporal-para-terras-indigenas/"}
+    {
+      "data": "2007-03-20",
+      "fase": "apresentacao",
+      "titulo": "PL 490/2007 é apresentado na Câmara",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=345311"
+    },
+    {
+      "data": "2023-05-30",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto do marco temporal",
+      "detalhe": "283 votos a 155. Relator: Arthur Oliveira Maia (União-BA).",
+      "fonte": "https://www.infomoney.com.br/?p=2148495"
+    },
+    {
+      "data": "2023-09-21",
+      "fase": "stf",
+      "titulo": "STF rejeita a tese do marco temporal",
+      "detalhe": "Julgamento do RE 1017365 (Tema 1.031), por 9 votos a 2.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2024/01/02/em-2023-marco-temporal-colocou-a-prova-harmonia-entre-os-poderes"
+    },
+    {
+      "data": "2023-09-27",
+      "fase": "senado",
+      "titulo": "Senado aprova o PL 2903/2023",
+      "detalhe": "43 votos a 21.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2023/12/14/congresso-derruba-veto-ao-marco-temporal-para-terras-indigenas"
+    },
+    {
+      "data": "2023-10-20",
+      "fase": "sancao",
+      "titulo": "Sancionada com vetos a Lei 14.701/2023",
+      "detalhe": "Os principais pontos, incluindo o marco temporal, foram vetados.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14701.htm"
+    },
+    {
+      "data": "2023-12-14",
+      "fase": "veto",
+      "titulo": "Congresso derruba a maior parte dos vetos",
+      "detalhe": "Câmara: 321 a 137; Senado: 53 a 19.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2023/12/14/congresso-derruba-veto-ao-marco-temporal-para-terras-indigenas"
+    },
+    {
+      "data": "2025-12-19",
+      "fase": "stf",
+      "titulo": "STF declara inconstitucional o marco temporal da Lei 14.701",
+      "detalhe": "Julgamento das ADIs 7582, 7583 e 7586 e da ADC 87; outros trechos da lei foram mantidos.",
+      "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-considera-inconstitucional-trecho-de-lei-que-institui-marco-temporal-para-terras-indigenas/"
+    }
   ],
   "ir-5mil": [
-    {"data": "2025-03-18", "fase": "apresentacao", "titulo": "Executivo apresenta o PL 1087/2025", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487436"},
-    {"data": "2025-10-01", "fase": "camara", "titulo": "Câmara aprova o projeto por unanimidade", "detalhe": "493 votos a 0. Relator: Arthur Lira (PP-AL).", "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-10/camara-aprova-isencao-do-ir-para-quem-ganha-ate-r-5-mil"},
-    {"data": "2025-11-05", "fase": "senado", "titulo": "Senado aprova o projeto por unanimidade", "detalhe": "Relator: Renan Calheiros (MDB-AL).", "fonte": "https://www12.senado.leg.br/radio/1/noticia/2025/11/05/em-votacao-unanime-plenario-isenta-do-ir-quem-ganha-ate-r-5-mil"},
-    {"data": "2025-11-26", "fase": "sancao", "titulo": "Sancionada a Lei 15.270/2025", "detalhe": "Publicada no Diário Oficial da União em 27/11/2025.", "fonte": "https://www12.senado.leg.br/noticias/materias/2025/11/27/sancionada-isencao-do-imposto-de-renda-para-quem-ganha-ate-r-5-mil-por-mes"},
-    {"data": "2026-01-01", "fase": "vigor", "titulo": "Isenção até R$ 5 mil passa a valer", "fonte": "https://www12.senado.leg.br/noticias/materias/2025/11/27/sancionada-isencao-do-imposto-de-renda-para-quem-ganha-ate-r-5-mil-por-mes"}
+    {
+      "data": "2025-03-18",
+      "fase": "apresentacao",
+      "titulo": "Executivo apresenta o PL 1087/2025",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487436"
+    },
+    {
+      "data": "2025-10-01",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto por unanimidade",
+      "detalhe": "493 votos a 0. Relator: Arthur Lira (PP-AL).",
+      "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-10/camara-aprova-isencao-do-ir-para-quem-ganha-ate-r-5-mil"
+    },
+    {
+      "data": "2025-11-05",
+      "fase": "senado",
+      "titulo": "Senado aprova o projeto por unanimidade",
+      "detalhe": "Relator: Renan Calheiros (MDB-AL).",
+      "fonte": "https://www12.senado.leg.br/radio/1/noticia/2025/11/05/em-votacao-unanime-plenario-isenta-do-ir-quem-ganha-ate-r-5-mil"
+    },
+    {
+      "data": "2025-11-26",
+      "fase": "sancao",
+      "titulo": "Sancionada a Lei 15.270/2025",
+      "detalhe": "Publicada no Diário Oficial da União em 27/11/2025.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2025/11/27/sancionada-isencao-do-imposto-de-renda-para-quem-ganha-ate-r-5-mil-por-mes"
+    },
+    {
+      "data": "2026-01-01",
+      "fase": "vigor",
+      "titulo": "Isenção até R$ 5 mil passa a valer",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2025/11/27/sancionada-isencao-do-imposto-de-renda-para-quem-ganha-ate-r-5-mil-por-mes"
+    }
   ],
   "antifaccao": [
-    {"data": "2025-11-01", "fase": "apresentacao", "titulo": "Projeto do Executivo é apresentado na Câmara", "detalhe": "Enviado pelo governo na noite de 31/10/2025, com pedido de urgência constitucional.", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579832"},
-    {"data": "2025-11-18", "fase": "camara", "titulo": "Câmara aprova o projeto", "detalhe": "370 votos a 110, com 3 abstenções. Relator: Guilherme Derrite (PP-SP).", "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2025-11/camara-aprova-texto-base-do-projeto-de-lei-antifaccao"},
-    {"data": "2025-12-10", "fase": "senado", "titulo": "Senado aprova o projeto com mudanças", "detalhe": "Relator: Alessandro Vieira (MDB-SE); texto volta à Câmara.", "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171725"},
-    {"data": "2026-02-24", "fase": "camara", "titulo": "Câmara conclui a votação e envia à sanção", "detalhe": "Mantida a maior parte da versão da Câmara.", "fonte": "https://www.camara.leg.br/noticias/1247267-camara-conclui-votacao-do-projeto-de-lei-antifaccao-texto-segue-para-sancao"},
-    {"data": "2026-03-24", "fase": "sancao", "titulo": "Sancionada com dois vetos a Lei 15.358/2026", "fonte": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15358.htm"},
-    {"data": "2026-03-25", "fase": "vigor", "titulo": "Lei Antifacção entra em vigor", "detalhe": "Vigência a partir da publicação no Diário Oficial da União.", "fonte": "https://www12.senado.leg.br/noticias/materias/2026/03/25/lei-antifaccao-de-combate-ao-crime-organizado-entra-em-vigor"}
+    {
+      "data": "2025-11-01",
+      "fase": "apresentacao",
+      "titulo": "Projeto do Executivo é apresentado na Câmara",
+      "detalhe": "Enviado pelo governo na noite de 31/10/2025, com pedido de urgência constitucional.",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579832"
+    },
+    {
+      "data": "2025-11-18",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto",
+      "detalhe": "370 votos a 110, com 3 abstenções. Relator: Guilherme Derrite (PP-SP).",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2025-11/camara-aprova-texto-base-do-projeto-de-lei-antifaccao"
+    },
+    {
+      "data": "2025-12-10",
+      "fase": "senado",
+      "titulo": "Senado aprova o projeto com mudanças",
+      "detalhe": "Relator: Alessandro Vieira (MDB-SE); texto volta à Câmara.",
+      "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171725"
+    },
+    {
+      "data": "2026-02-24",
+      "fase": "camara",
+      "titulo": "Câmara conclui a votação e envia à sanção",
+      "detalhe": "Mantida a maior parte da versão da Câmara.",
+      "fonte": "https://www.camara.leg.br/noticias/1247267-camara-conclui-votacao-do-projeto-de-lei-antifaccao-texto-segue-para-sancao"
+    },
+    {
+      "data": "2026-03-24",
+      "fase": "sancao",
+      "titulo": "Sancionada com dois vetos a Lei 15.358/2026",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15358.htm"
+    },
+    {
+      "data": "2026-03-25",
+      "fase": "vigor",
+      "titulo": "Lei Antifacção entra em vigor",
+      "detalhe": "Vigência a partir da publicação no Diário Oficial da União.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2026/03/25/lei-antifaccao-de-combate-ao-crime-organizado-entra-em-vigor"
+    }
   ],
   "reg-tributaria": [
-    {"data": "2024-04-25", "fase": "apresentacao", "titulo": "Executivo apresenta o PLP 68/2024", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-68-2024"},
-    {"data": "2024-07-10", "fase": "camara", "titulo": "Câmara aprova o projeto", "detalhe": "336 votos a 142, com 2 abstenções.", "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-68-2024"},
-    {"data": "2024-12-12", "fase": "senado", "titulo": "Senado aprova o projeto com mudanças", "detalhe": "Texto-base aprovado por 49 votos a 19; relator Eduardo Braga (MDB-AM).", "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-12/senado-aprova-texto-base-da-reforma-tributaria/"},
-    {"data": "2024-12-17", "fase": "camara", "titulo": "Câmara conclui a votação e envia à sanção", "detalhe": "324 votos a 123, com 3 abstenções.", "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-12/camara-rejeita-mudancas-do-senado-e-aprova-reforma-tributaria/"},
-    {"data": "2025-01-16", "fase": "sancao", "titulo": "Sancionada com vetos a Lei Complementar 214/2025", "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"},
-    {"data": "2026-01-01", "fase": "vigor", "titulo": "Começa a fase de teste da CBS e do IBS", "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"}
+    {
+      "data": "2024-04-25",
+      "fase": "apresentacao",
+      "titulo": "Executivo apresenta o PLP 68/2024",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-68-2024"
+    },
+    {
+      "data": "2024-07-10",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto",
+      "detalhe": "336 votos a 142, com 2 abstenções.",
+      "fonte": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-68-2024"
+    },
+    {
+      "data": "2024-12-12",
+      "fase": "senado",
+      "titulo": "Senado aprova o projeto com mudanças",
+      "detalhe": "Texto-base aprovado por 49 votos a 19; relator Eduardo Braga (MDB-AM).",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-12/senado-aprova-texto-base-da-reforma-tributaria/"
+    },
+    {
+      "data": "2024-12-17",
+      "fase": "camara",
+      "titulo": "Câmara conclui a votação e envia à sanção",
+      "detalhe": "324 votos a 123, com 3 abstenções.",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-12/camara-rejeita-mudancas-do-senado-e-aprova-reforma-tributaria/"
+    },
+    {
+      "data": "2025-01-16",
+      "fase": "sancao",
+      "titulo": "Sancionada com vetos a Lei Complementar 214/2025",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+    },
+    {
+      "data": "2026-01-01",
+      "fase": "vigor",
+      "titulo": "Começa a fase de teste da CBS e do IBS",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+    }
   ],
   "seguranca-publica": [
-    {"data": "2025-04-24", "fase": "apresentacao", "titulo": "Executivo apresenta a PEC 18/2025 na Câmara", "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500080"},
-    {"data": "2025-07-15", "fase": "camara", "titulo": "CCJ da Câmara aprova a admissibilidade", "detalhe": "43 votos a 23. Relator: Mendonça Filho (União-PE).", "fonte": "https://www.cnnbrasil.com.br/politica/ccj-da-camara-aprova-pec-da-seguranca-publica/"},
-    {"data": "2026-03-04", "fase": "camara", "titulo": "Plenário da Câmara aprova a PEC em dois turnos", "detalhe": "1º turno: 487 a 15, com 1 abstenção; 2º turno: 461 a 14. Redução da maioridade penal ficou fora.", "fonte": "https://www.camara.leg.br/noticias/1250434-camara-aprova-pec-da-seguranca-publica-em-2o-turno/"},
-    {"data": "2026-09-02", "fase": "senado", "titulo": "CCJ do Senado aprova o relatório", "detalhe": "Repasse de parte da arrecadação das bets foi retirado; destaques ficaram pendentes.", "fonte": "https://www12.senado.leg.br/noticias/materias/2026/09/02/pec-da-seguranca-ccj-aprova-texto-base-com-retirada-de-regra-sobre-bets"},
-    {"data": "2026-10-14", "fase": "senado", "titulo": "CCJ do Senado conclui a votação", "fonte": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-10/ccj-do-senado-conclui-votacao-da-pec-da-seguranca-publica"},
-    {"data": "2026-11-03", "fase": "senado", "titulo": "Plenário do Senado aprova a PEC em dois turnos", "detalhe": "73 votos favoráveis no 1º turno e 75 no 2º, sem votos contrários; texto segue para promulgação.", "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/03/senado-aprova-pec-da-seguranca-publica-sem-reducao-da-maioridade-penal"}
+    {
+      "data": "2025-04-24",
+      "fase": "apresentacao",
+      "titulo": "Executivo apresenta a PEC 18/2025 na Câmara",
+      "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500080"
+    },
+    {
+      "data": "2025-07-15",
+      "fase": "camara",
+      "titulo": "CCJ da Câmara aprova a admissibilidade",
+      "detalhe": "43 votos a 23. Relator: Mendonça Filho (União-PE).",
+      "fonte": "https://www.cnnbrasil.com.br/politica/ccj-da-camara-aprova-pec-da-seguranca-publica/"
+    },
+    {
+      "data": "2026-03-04",
+      "fase": "camara",
+      "titulo": "Plenário da Câmara aprova a PEC em dois turnos",
+      "detalhe": "1º turno: 487 a 15, com 1 abstenção; 2º turno: 461 a 14. Redução da maioridade penal ficou fora.",
+      "fonte": "https://www.camara.leg.br/noticias/1250434-camara-aprova-pec-da-seguranca-publica-em-2o-turno/"
+    },
+    {
+      "data": "2026-09-02",
+      "fase": "senado",
+      "titulo": "CCJ do Senado aprova o relatório",
+      "detalhe": "Repasse de parte da arrecadação das bets foi retirado; destaques ficaram pendentes.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2026/09/02/pec-da-seguranca-ccj-aprova-texto-base-com-retirada-de-regra-sobre-bets"
+    },
+    {
+      "data": "2026-10-14",
+      "fase": "senado",
+      "titulo": "CCJ do Senado conclui a votação",
+      "fonte": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-10/ccj-do-senado-conclui-votacao-da-pec-da-seguranca-publica"
+    },
+    {
+      "data": "2026-11-03",
+      "fase": "senado",
+      "titulo": "Plenário do Senado aprova a PEC em dois turnos",
+      "detalhe": "73 votos favoráveis no 1º turno e 75 no 2º, sem votos contrários; texto segue para promulgação.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/03/senado-aprova-pec-da-seguranca-publica-sem-reducao-da-maioridade-penal"
+    }
+  ],
+  "licenciamento": [
+    {
+      "data": "2021-05-13",
+      "fase": "camara",
+      "titulo": "Câmara aprova o PL 3729/2004; texto-base teve 300 votos a 122 em 12/05",
+      "detalhe": "O texto do relator Neri Geller (PP-MT) seguiu para o Senado.",
+      "fonte": "https://www.camara.leg.br/noticias/758863-camara-aprova-novas-regras-para-o-licenciamento-ambiental/"
+    },
+    {
+      "data": "2025-05-21",
+      "fase": "senado",
+      "titulo": "Senado aprova o PL 2159/2021 por 54 votos a 13, com mudanças",
+      "detalhe": "Como o texto foi alterado, voltou para a Câmara.",
+      "fonte": "https://www12.senado.leg.br/radio/1/noticia/2025/05/21/senado-aprova-novo-marco-legal-do-licenciamento-ambiental"
+    },
+    {
+      "data": "2025-07-17",
+      "fase": "camara",
+      "titulo": "Câmara aprova emendas do Senado (267 a 116) e envia o texto à sanção",
+      "detalhe": "Votação concluída na madrugada de 17/07, em sessão iniciada em 16/07; relator Zé Vitor (PL-MG).",
+      "fonte": "https://www.camara.leg.br/noticias/1181164-camara-aprova-projeto-que-altera-regras-de-licenciamento-ambiental/"
+    },
+    {
+      "data": "2025-08-08",
+      "fase": "sancao",
+      "titulo": "Lei 15.190/2025 é sancionada com vetos",
+      "detalhe": "O governo anunciou medida provisória para dar vigência imediata à Licença Ambiental Especial.",
+      "fonte": "https://www.camara.leg.br/noticias/1186832-lula-sanciona-novo-licenciamento-ambiental-com-63-vetos"
+    },
+    {
+      "data": "2025-11-27",
+      "fase": "veto",
+      "titulo": "Congresso derruba 52 itens do veto à lei do licenciamento",
+      "detalhe": "Na votação dos 28 itens destacados, 295 deputados e 52 senadores votaram pela derrubada; 167 e 15, pela manutenção.",
+      "fonte": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17570"
+    },
+    {
+      "data": "2025-12-05",
+      "fase": "promulgacao",
+      "titulo": "Partes derrubadas do veto são promulgadas",
+      "detalhe": "Publicação no Diário Oficial da União em 08/12/2025.",
+      "fonte": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17570"
+    },
+    {
+      "data": "2025-12-22",
+      "fase": "outro",
+      "titulo": "Lei 15.300/2025 regula a Licença Ambiental Especial",
+      "detalhe": "Resulta da MP 1.308/2025; exige EIA/Rima e audiência pública e fixa prazo máximo de 12 meses de análise.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15300.htm"
+    },
+    {
+      "data": "2026-06-15",
+      "fase": "veto",
+      "titulo": "Itens do veto sobre a Licença Ambiental Especial são declarados prejudicados",
+      "detalhe": "Motivo: a matéria passou a ser tratada pela Lei 15.300/2025.",
+      "fonte": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17570"
+    }
+  ],
+  "taxa-blusinhas": [
+    {
+      "data": "2024-03-21",
+      "fase": "apresentacao",
+      "titulo": "Governo apresenta o PL 914/2024, que cria o Programa Mover",
+      "detalhe": "O texto original tratava de incentivos a veículos menos poluentes.",
+      "fonte": "https://www.camara.leg.br/propostas-legislativas/2422697"
+    },
+    {
+      "data": "2024-05-28",
+      "fase": "camara",
+      "titulo": "Câmara aprova o Mover com a taxa de 20% incluída pelo relator",
+      "detalhe": "A taxa estava no substitutivo de Átila Lira (PP-PI), aprovado sem contagem nominal de votos.",
+      "fonte": "https://www.camara.leg.br/noticias/1067125-camara-aprova-incentivo-para-descarbonizar-producao-de-veiculos-e-cria-taxa-para-produtos-importados-de-ate-50-dolares/"
+    },
+    {
+      "data": "2024-06-05",
+      "fase": "senado",
+      "titulo": "Senado aprova o Mover (67 a 0) e recoloca a taxa por destaque",
+      "detalhe": "O relator Rodrigo Cunha (Podemos-AL) havia retirado a taxa; o placar nominal refere-se ao texto-base, sem a taxa.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2024/06/05/senado-mantem-taxacao-para-compras-internacionais-menores-que-us-50"
+    },
+    {
+      "data": "2024-06-11",
+      "fase": "camara",
+      "titulo": "Câmara aprova emendas do Senado por 380 votos a 26",
+      "detalhe": "O texto, com a taxa, seguiu para sanção.",
+      "fonte": "https://www.camara.leg.br/noticias/1071607-camara-conclui-votacao-de-incentivo-para-veiculos-menos-poluentes-e-taxa-de-importados-ate-50-dolares-texto-vai-a-sancao/"
+    },
+    {
+      "data": "2024-06-27",
+      "fase": "sancao",
+      "titulo": "Lei 14.902/2024 é sancionada com imposto de 20% até US$ 50",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm"
+    },
+    {
+      "data": "2026-05-12",
+      "fase": "outro",
+      "titulo": "MP 1.357/2026 permite à Fazenda zerar o imposto até US$ 50",
+      "detalhe": "Portaria do Ministério da Fazenda zerou o imposto para compras no programa Remessa Conforme.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2026/05/13/medida-provisoria-zera-taxa-das-blusinhas-para-importacoes-de-ate-us-50"
+    },
+    {
+      "data": "2026-09-03",
+      "fase": "camara",
+      "titulo": "Câmara e Senado aprovam o texto da MP no mesmo dia",
+      "detalhe": "Relatora na comissão mista: senadora Leila Barros (PDT-DF).",
+      "fonte": "https://www.camara.leg.br/noticias/1302664-camara-aprova-mp-que-acaba-com-a-\"taxa-das-blusinhas\""
+    },
+    {
+      "data": "2026-09-10",
+      "fase": "sancao",
+      "titulo": "Lei 15.502/2026 é publicada e autoriza alíquota zero até US$ 50",
+      "detalhe": "Para compras de até US$ 3.000, a alíquota pode cair a 30%; o ICMS continua sendo cobrado.",
+      "fonte": "https://camara.leg.br/noticias/1304183-fim-da-taxa-das-blusinhas-para-compras-ate-us-50-agora-e-lei"
+    }
+  ],
+  "pec-drogas": [
+    {
+      "data": "2023-09-15",
+      "fase": "apresentacao",
+      "titulo": "Rodrigo Pacheco apresenta a PEC 45/2023 no Senado",
+      "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160011"
+    },
+    {
+      "data": "2024-04-16",
+      "fase": "senado",
+      "titulo": "Senado aprova a PEC em dois turnos: 53 a 9 e 52 a 9",
+      "detalhe": "A PEC foi enviada à Câmara em 18/04/2024.",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2024/04/16/senado-aprova-pec-sobre-drogas-que-segue-para-a-camara"
+    },
+    {
+      "data": "2024-06-12",
+      "fase": "camara",
+      "titulo": "CCJ da Câmara aprova a admissibilidade por 47 votos a 17",
+      "detalhe": "Relator na CCJ: deputado Ricardo Salles (PL-SP).",
+      "fonte": "https://www.camara.leg.br/propostas-legislativas/2428236"
+    },
+    {
+      "data": "2024-06-25",
+      "fase": "camara",
+      "titulo": "Mesa da Câmara cria comissão especial para analisar a PEC",
+      "fonte": "https://www.camara.leg.br/propostas-legislativas/2428236"
+    },
+    {
+      "data": "2024-06-26",
+      "fase": "stf",
+      "titulo": "STF conclui julgamento do RE 635659 sobre porte de maconha",
+      "detalhe": "Porte de até 40 g ou seis plantas fêmeas presume uso pessoal e passa a ser infração administrativa, sem efeito penal.",
+      "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-define-40-gramas-de-maconha-como-criterio-para-diferenciar-usuario-de-traficante/"
+    },
+    {
+      "data": "2025-02-12",
+      "fase": "camara",
+      "titulo": "Apresentado requerimento para instalar a comissão especial",
+      "detalhe": "É a última movimentação registrada; a PEC segue aguardando a instalação da comissão.",
+      "fonte": "https://www.camara.leg.br/propostas-legislativas/2428236"
+    }
+  ],
+  "desoneracao": [
+    {
+      "data": "2024-05-15",
+      "fase": "apresentacao",
+      "titulo": "Efraim Filho apresenta o PL 1847/2024 no Senado",
+      "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/163641"
+    },
+    {
+      "data": "2024-08-20",
+      "fase": "senado",
+      "titulo": "Senado aprova a transição em votação simbólica",
+      "detalhe": "Ficaram registrados os votos contrários de Flávio Bolsonaro e Magno Malta; relator Jaques Wagner (PT-BA).",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-08/senado-aprova-reoneracao-da-folha-de-pagamento-partir-de-2025"
+    },
+    {
+      "data": "2024-09-11",
+      "fase": "camara",
+      "titulo": "Câmara aprova o projeto por 253 votos a 67",
+      "detalhe": "A votação terminou em 12/09/2024 e o texto seguiu para sanção.",
+      "fonte": "https://www.camara.leg.br/propostas-legislativas/2454704"
+    },
+    {
+      "data": "2024-09-16",
+      "fase": "sancao",
+      "titulo": "Lei 14.973/2024 é sancionada com vetos parciais",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14973.htm"
+    },
+    {
+      "data": "2025-01-01",
+      "fase": "vigor",
+      "titulo": "Começa a transição: 80% sobre a receita e 25% sobre a folha",
+      "detalhe": "As etapas seguintes são 2026 (60% e 50%) e 2027 (40% e 75%).",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14973.htm"
+    }
   ]
 }

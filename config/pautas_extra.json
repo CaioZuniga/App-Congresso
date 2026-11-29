@@ -85,5 +85,36 @@
     "ordem": 13,
     "emoji": "🛡️",
     "area": "Segurança"
+  },
+  "licenciamento": {
+    "curto": "Licenciamento",
+    "ordem": 14,
+    "emoji": "🌱",
+    "area": "Terras e meio ambiente"
+  },
+  "taxa-blusinhas": {
+    "curto": "Mover / taxa",
+    "ordem": 15,
+    "emoji": "📦",
+    "area": "Economia",
+    "aviso": "A taxa das blusinhas (imposto sobre compras internacionais de até US$ 50) não teve votação nominal própria: na Câmara ela entrou no texto principal, aprovado de forma simbólica; no Senado voltou ao texto por um destaque também simbólico. Os placares abaixo são do projeto inteiro do Programa Mover, não da taxa isoladamente."
+  },
+  "pec-drogas": {
+    "curto": "PEC das drogas",
+    "ordem": 16,
+    "emoji": "⚖️",
+    "area": "Segurança",
+    "notas": {
+      "Câmara": "A PEC não foi votada no plenário da Câmara até a última atualização destes dados."
+    }
+  },
+  "desoneracao": {
+    "curto": "Desoneração",
+    "ordem": 17,
+    "emoji": "💼",
+    "area": "Economia",
+    "notas": {
+      "Senado": "O Senado aprovou o projeto sem votação nominal registrada nos dados abertos: não há o voto de cada senador para mostrar."
+    }
   }
 }

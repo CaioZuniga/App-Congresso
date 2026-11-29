@@ -544,5 +544,172 @@
         "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500080"
       }
     ]
+  },
+  "licenciamento": {
+    "titulo_simples": "Lei Geral do Licenciamento Ambiental: novas regras para licenças de obras e atividades",
+    "o_que_e": "É a lei que define regras nacionais para o licenciamento ambiental, a autorização exigida para obras e atividades que podem afetar o meio ambiente. O projeto tramitou na Câmara como PL 3729/2004 e no Senado como PL 2159/2021. Virou a Lei 15.190/2025, sancionada com vetos; depois, o Congresso derrubou a maior parte desses vetos.",
+    "o_que_muda": [
+      "Cria tipos de licença, entre eles a Licença por Adesão e Compromisso (LAC), emitida a partir de declaração do empreendedor para atividades definidas por cada estado ou município",
+      "Dispensa de licenciamento algumas atividades, como manutenção de estruturas já existentes e certas atividades agropecuárias",
+      "Dá a estados e municípios mais poder para definir porte, potencial poluidor e tipos de atividade sujeitos a cada licença",
+      "Torna apenas opinativa a manifestação de órgãos como Funai, Fundação Palmares e gestores de unidades de conservação, segundo a Agência Senado",
+      "Cria a Licença Ambiental Especial (LAE) para empreendimentos considerados estratégicos, hoje regulada pela Lei 15.300/2025, que exige EIA/Rima e prazo máximo de 12 meses de análise"
+    ],
+    "argumentos_a_favor": [
+      "A relatora no Senado, Tereza Cristina (PP-MS), afirmou que mais de 5 mil obras estavam paradas por falta de licença em 2020 e que a proposta não enfraquece o licenciamento",
+      "O relator na Câmara em 2025, Zé Vitor (PL-MG), disse que o texto estabelece regras claras e objetivas; em 2021, Zé Silva (Solidariedade-MG) afirmou que a proposta traria segurança jurídica e destravaria investimentos",
+      "Na derrubada dos vetos, Marcos Rogério (PL-RO) defendeu que a lei concilia preservação com desenvolvimento, e Davi Alcolumbre disse que a votação era necessária para destravar o licenciamento"
+    ],
+    "argumentos_contra": [
+      "A senadora Eliziane Gama (PSD-MA) afirmou que a flexibilização aumenta o risco de desastres como os de Mariana e Brumadinho",
+      "O deputado Nilto Tatto (PT-SP), coordenador da Frente Ambientalista, afirmou que o texto não resolve os gargalos do licenciamento",
+      "O líder do governo no Congresso, Randolfe Rodrigues (PT-AP), defendeu manter os vetos e disse que vários itens são inconstitucionais, como os que afetam a Mata Atlântica"
+    ],
+    "situacao": "A Lei 15.190/2025 foi sancionada em 08/08/2025 com vetos; em 27/11/2025 o Congresso derrubou 52 dos 59 itens do veto, promulgados em 05/12/2025. Os itens sobre a Licença Ambiental Especial foram declarados prejudicados em 15/06/2026, porque o tema passou a ser regulado pela Lei 15.300/2025.",
+    "fontes": [
+      {
+        "titulo": "Agência Câmara: Câmara aprova novas regras para o licenciamento ambiental (2021)",
+        "url": "https://www.camara.leg.br/noticias/758863-camara-aprova-novas-regras-para-o-licenciamento-ambiental/"
+      },
+      {
+        "titulo": "Rádio Senado: Senado aprova novo marco legal do licenciamento ambiental (21/05/2025)",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2025/05/21/senado-aprova-novo-marco-legal-do-licenciamento-ambiental"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara aprova projeto que altera regras de licenciamento ambiental (17/07/2025)",
+        "url": "https://www.camara.leg.br/noticias/1181164-camara-aprova-projeto-que-altera-regras-de-licenciamento-ambiental/"
+      },
+      {
+        "titulo": "Agência Câmara: Lula sanciona novo licenciamento ambiental com 63 vetos",
+        "url": "https://www.camara.leg.br/noticias/1186832-lula-sanciona-novo-licenciamento-ambiental-com-63-vetos"
+      },
+      {
+        "titulo": "Agência Senado: Congresso derruba 52 itens de veto à Lei Geral do Licenciamento Ambiental",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/11/27/congresso-derruba-52-itens-de-veto-a-lei-geral-do-licenciamento-ambiental"
+      }
+    ]
+  },
+  "taxa-blusinhas": {
+    "titulo_simples": "\"Taxa das blusinhas\": imposto de 20% sobre compras internacionais de até US$ 50",
+    "o_que_e": "O PL 914/2024 criou o Programa Mover, de incentivo à produção de veículos menos poluentes. Na Câmara, o relator Átila Lira (PP-PI) incluiu no seu substitutivo um tema diferente: imposto de importação de 20% sobre compras internacionais de até US$ 50, apelidado de \"taxa das blusinhas\". O texto virou a Lei 14.902/2024; em 2026, a Lei 15.502/2026 autorizou o governo a zerar essa alíquota.",
+    "o_que_muda": [
+      "A Lei 14.902/2024 fixou imposto de importação de 20% para compras de até US$ 50 e de 60% (com dedução de US$ 20) para compras de US$ 50,01 a US$ 3.000",
+      "No Senado, o relator Rodrigo Cunha (Podemos-AL) retirou a taxa; o texto-base foi aprovado sem ela (67 x 0) e a taxa voltou ao texto pela aprovação de um destaque",
+      "A Câmara aceitou as mudanças do Senado em 11/06/2024 (380 x 26) e a taxa entrou na lei sancionada em 27/06/2024",
+      "A Lei 15.502/2026 permite ao ministro da Fazenda reduzir a alíquota a zero até US$ 50 e a 30% até US$ 3.000; o ICMS estadual continua sendo cobrado",
+      "A lei de 2026 também zera o imposto de importação de medicamentos sem similar nacional para doenças raras e cria obrigações antifraude para plataformas"
+    ],
+    "argumentos_a_favor": [
+      "Em 2024, o líder do governo no Senado, Jaques Wagner (PT-BA), defendeu a taxa como forma de proteger a indústria nacional e o comércio local",
+      "Na Câmara, Gervásio Maia (PSB-PB) afirmou que a alíquota de 20% reduz os danos à indústria nacional diante dos preços de produtos chineses",
+      "Em 2026, Gilson Marques (Novo-SC) criticou o fim da cobrança, argumentando que empreendedores brasileiros pagam impostos altos e concorrem com importados sem tributação"
+    ],
+    "argumentos_contra": [
+      "O relator no Senado, Rodrigo Cunha (Podemos-AL), afirmou que 20% não tornaria o produto nacional mais barato que o chinês e que o tema era estranho ao projeto do Mover",
+      "Em 2026, Rodrigo Rollemberg (PSB-DF) defendeu o fim da taxa, dizendo que a medida permite comprar produtos mais baratos e que a carga tributária é alta",
+      "Também em 2026, Reginaldo Lopes (PT-MG) afirmou que zerar a taxa é importante para pessoas de menor renda"
+    ],
+    "situacao": "A taxa de 20% vigorou pela Lei 14.902/2024. A Lei 15.502, de 10/09/2026, resultado da MP 1.357/2026, autoriza o ministro da Fazenda a zerar o imposto para compras de até US$ 50.",
+    "fontes": [
+      {
+        "titulo": "Agência Câmara: Câmara aprova incentivo para descarbonizar produção de veículos e cria taxa para importados de até 50 dólares",
+        "url": "https://www.camara.leg.br/noticias/1067125-camara-aprova-incentivo-para-descarbonizar-producao-de-veiculos-e-cria-taxa-para-produtos-importados-de-ate-50-dolares/"
+      },
+      {
+        "titulo": "Agência Senado: Senado mantém taxação para compras internacionais menores que US$ 50",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/06/05/senado-mantem-taxacao-para-compras-internacionais-menores-que-us-50"
+      },
+      {
+        "titulo": "Planalto: Lei nº 14.902, de 27 de junho de 2024 (Programa Mover)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara aprova MP que acaba com a \"taxa das blusinhas\"",
+        "url": "https://www.camara.leg.br/noticias/1302664-camara-aprova-mp-que-acaba-com-a-\"taxa-das-blusinhas\""
+      },
+      {
+        "titulo": "Agência Câmara: Fim da \"taxa das blusinhas\" para compras até US$ 50 agora é lei",
+        "url": "https://camara.leg.br/noticias/1304183-fim-da-taxa-das-blusinhas-para-compras-ate-us-50-agora-e-lei"
+      }
+    ]
+  },
+  "pec-drogas": {
+    "titulo_simples": "PEC 45/2023: põe na Constituição o crime de porte e posse de drogas em qualquer quantidade",
+    "o_que_e": "É uma proposta de emenda à Constituição apresentada pelo senador Rodrigo Pacheco (PSD-MG). Ela acrescenta ao artigo 5º que é crime a posse ou o porte de qualquer quantidade de droga sem autorização legal. O Senado aprovou a PEC em abril de 2024, e ela aguarda análise na Câmara.",
+    "o_que_muda": [
+      "Coloca na Constituição a previsão de crime para posse ou porte de droga em qualquer quantidade, sem autorização legal",
+      "Determina que a distinção entre usuário e traficante considere todas as circunstâncias do caso concreto",
+      "Prevê para o usuário penas alternativas à prisão e tratamento contra a dependência",
+      "Não altera diretamente a Lei de Drogas (Lei 11.343/2006), que já diferencia usuário e traficante, segundo a Agência Senado"
+    ],
+    "argumentos_a_favor": [
+      "Senadores como Magno Malta, Alessandro Vieira, Flávio Bolsonaro, Ciro Nogueira e Damares Alves defenderam que cabe ao Congresso, e não ao STF, definir a política sobre drogas",
+      "Defensores da PEC citaram o aumento de consumo e tráfico em países que descriminalizaram a maconha, segundo a Agência Senado",
+      "O autor, Rodrigo Pacheco, afirmou que o usuário não poderá ser preso por porte para uso próprio, já que a PEC prevê penas alternativas"
+    ],
+    "argumentos_contra": [
+      "Senadores como Humberto Costa, Rogério Carvalho, Renan Calheiros, Jaques Wagner e Zenaide Maia afirmaram que a proposta não inova a legislação",
+      "O mesmo grupo argumentou que a PEC agravaria a prisão de pessoas pobres e negras flagradas com pequenas quantidades",
+      "Opositores da PEC também defenderam que o STF pode interpretar leis e disseram que a medida não mudará consumo nem tráfico"
+    ],
+    "situacao": "O Senado aprovou a PEC em 16/04/2024. Na Câmara, a CCJ aprovou a admissibilidade em 12/06/2024 e a comissão especial foi criada em 25/06/2024; até a última movimentação registrada (12/02/2025), a comissão aguardava instalação e não há votação no Plenário.",
+    "fontes": [
+      {
+        "titulo": "Agência Senado: Senado aprova PEC sobre drogas, que segue para a Câmara",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/04/16/senado-aprova-pec-sobre-drogas-que-segue-para-a-camara"
+      },
+      {
+        "titulo": "Senado Federal: tramitação da PEC 45/2023",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160011"
+      },
+      {
+        "titulo": "Câmara dos Deputados: tramitação da PEC 45/2023",
+        "url": "https://www.camara.leg.br/propostas-legislativas/2428236"
+      },
+      {
+        "titulo": "STF: STF define 40 gramas de maconha como critério para diferenciar usuário de traficante",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-define-40-gramas-de-maconha-como-criterio-para-diferenciar-usuario-de-traficante/"
+      }
+    ]
+  },
+  "desoneracao": {
+    "titulo_simples": "Desoneração da folha: volta gradual da contribuição ao INSS entre 2025 e 2027",
+    "o_que_e": "A desoneração permite que empresas de 17 setores paguem a contribuição previdenciária sobre a receita bruta, e não sobre a folha de salários. O PL 1847/2024, do senador Efraim Filho (União-PB), manteve o benefício integral em 2024 e criou uma transição de volta à cobrança sobre a folha até 2027. O texto resultou de acordo entre governo e Congresso, depois que o STF deu prazo para uma solução, e virou a Lei 14.973/2024.",
+    "o_que_muda": [
+      "Empresas dos 17 setores pagam parte sobre a receita e parte sobre a folha: 80% e 25% em 2025, 60% e 50% em 2026, 40% e 75% em 2027",
+      "Municípios com coeficiente inferior a 4,0 no FPM pagam alíquota sobre a folha de 8% até 2024, 12% em 2025, 16% em 2026 e 20% a partir de 2027",
+      "O 13º salário fica fora da base de cálculo sobre a folha durante a transição",
+      "Empresas optantes devem manter, na média anual, pelo menos 75% dos empregados do ano anterior",
+      "Prevê medidas de compensação de receita, como atualização do valor de imóveis na Receita Federal e ações contra fraudes no INSS"
+    ],
+    "argumentos_a_favor": [
+      "O relator no Senado, Jaques Wagner (PT-BA), afirmou que o projeto é importante para o equilíbrio fiscal e concretiza o acordo entre Executivo e Legislativo",
+      "O então presidente do Senado, Rodrigo Pacheco (PSD-MG), disse que a desoneração tem viés social porque os 17 setores são os que mais geram empregos",
+      "O senador André Amaral (União-PB) afirmou que a transição é suave e preserva a geração de emprego"
+    ],
+    "argumentos_contra": [
+      "O senador Flávio Bolsonaro (PL-RJ), que votou contra, criticou o recurso do governo ao STF, que chamou de desrespeito ao Parlamento",
+      "O líder da oposição no Senado, Marcos Rogério (PL-RO), apontou pontos controversos nas medidas de compensação, como o aumento do IR sobre juros sobre capital próprio, depois retirado",
+      "O senador Omar Aziz (PSD-AM) questionou o benefício, afirmando que a desoneração não garantiu empregos e atende em grande parte a multinacionais"
+    ],
+    "situacao": "A Lei 14.973 foi sancionada com vetos parciais em 16/09/2024. A transição está em andamento: em 2026, as empresas pagam 60% da alíquota sobre a receita e 50% sobre a folha, e a última etapa é 2027.",
+    "fontes": [
+      {
+        "titulo": "Agência Senado: Transição para fim da desoneração da folha de pagamento segue para a Câmara",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/08/20/transicao-para-fim-da-desoneracao-da-folha-de-pagamento-segue-para-a-camara"
+      },
+      {
+        "titulo": "Senado Federal: tramitação do PL 1847/2024",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/163641"
+      },
+      {
+        "titulo": "Câmara dos Deputados: tramitação do PL 1847/2024",
+        "url": "https://www.camara.leg.br/propostas-legislativas/2454704"
+      },
+      {
+        "titulo": "Planalto: Lei nº 14.973, de 16 de setembro de 2024",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14973.htm"
+      }
+    ]
   }
 }

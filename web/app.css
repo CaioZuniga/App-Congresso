@@ -380,3 +380,5 @@ body { font-size: 16px; }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
 @media (min-width: 761px) { .termo-pop, .toast { bottom: 24px; } }
 @media (max-width: 760px) { .nav-bot a { font-size: 11px; } .barra-partido { grid-template-columns: 80px auto 1fr 44px; } }
+
+.aviso-forte { border-color: var(--outro); background: color-mix(in srgb, var(--outro) 12%, var(--panel)); color: var(--ink); margin-top: 8px; }
