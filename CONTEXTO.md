@@ -141,9 +141,9 @@ Feitos em 28/11/2026 (v3.1): reforma tributária, arcabouço fiscal e marco temp
 checagem automática do placar em `01_baixar_votos.py` (Câmara pela descrição "Sim: X; Não: Y";
 Senado por qtdVotosSim/qtdVotosNao das orientações) — se divergir, nada é gravado e o fluxo falha.
 
-Estado da publicação (28/11/2026): repositório CaioZuniga/App-Congresso **privado**, GitHub Pages
-**desligado** e fluxo "Publicar site" **pausado**, a pedido do usuário, durante os testes. Para
-republicar: repositório público, Pages com Source = GitHub Actions, reativar o fluxo.
+Estado da publicação: ficou privado de 28 a 29/11/2026 para testes; em 29/11/2026 foi republicado
+(repositório público, Pages com Source = GitHub Actions, fluxo "Publicar site" reativado) em
+https://caiozuniga.github.io/App-Congresso/.
 
 Pendentes:
 - Mais pautas (ex.: regulamentação da reforma tributária PLP 68/2024, PEC da segurança pública).

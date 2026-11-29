@@ -20,9 +20,10 @@ mandato, fontes de notícias) e lista os próximos passos.
   RSS do Google Notícias (termos proíbem uso não pessoal).
 - Neutralidade: o painel mostra dados oficiais, sem juízo sobre partidos ou parlamentares;
   resumos apresentam os dois lados, atribuídos.
-- Publicação: GitHub Pages via `.github/workflows/publicar.yml` (pasta `web/`). Em 28/11/2026 o
-  usuário pediu o site privado durante os testes: repositório privado, Pages desligado e
-  "Publicar site" pausado. Não republique sem o usuário pedir.
+- Publicação: GitHub Pages via `.github/workflows/publicar.yml` (pasta `web/`), em
+  https://caiozuniga.github.io/App-Congresso/. Ficou privado de 28 a 29/11/2026 durante testes e
+  foi republicado em 29/11/2026 a pedido do usuário (repositório público). Não mude a
+  visibilidade sem o usuário pedir.
 - `01_baixar_votos.py` confere o placar com o oficial e sai com erro se divergir; não contorne
   isso — corrija a votação escolhida em `config/pautas.json`.
 - Ao mudar `web/app.js` ou `web/app.css`, suba o número `?v=` em `web/index.html` e em `CASCA`/`VERSAO` de `web/sw.js`; sem isso, navegadores continuam com o arquivo antigo em cache.
