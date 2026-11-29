@@ -384,5 +384,165 @@
         "url": "https://www.migalhas.com.br/quentes/461936/stf-volta-a-julgar-recursos-sobre-marco-temporal"
       }
     ]
+  },
+  "ir-5mil": {
+    "titulo_simples": "Isenção do IR até R$ 5 mil e imposto mínimo para altas rendas",
+    "o_que_e": "Projeto do governo federal (PL 1087/2025) que amplia a faixa de isenção do Imposto de Renda da pessoa física para quem ganha até R$ 5 mil por mês. Para compensar a perda de arrecadação, cria uma tributação mínima para quem recebe mais de R$ 600 mil por ano. O projeto virou a Lei 15.270/2025.",
+    "o_que_muda": [
+      "Quem ganha até R$ 5 mil por mês deixa de pagar Imposto de Renda a partir de 2026.",
+      "Quem ganha entre R$ 5 mil e R$ 7.350 por mês tem desconto parcial e decrescente no imposto.",
+      "Rendas acima de R$ 600 mil por ano passam a ter uma alíquota mínima efetiva, que sobe gradualmente até 10%; quem já paga esse percentual não tem cobrança adicional.",
+      "Ficam fora do cálculo da tributação mínima itens como ganhos de capital, heranças, doações, poupança e aplicações isentas.",
+      "Há um limite para a soma do imposto pago pela empresa e pelo contribuinte; se ultrapassado, a diferença é devolvida na declaração anual."
+    ],
+    "argumentos_a_favor": [
+      "O governo federal afirmou que a medida beneficia mais de 15 milhões de contribuintes e é neutra para as contas públicas, porque a perda é compensada pela tributação de altas rendas.",
+      "O presidente do Senado, Davi Alcolumbre, e parlamentares favoráveis defenderam que a lei torna a cobrança mais proporcional à renda de cada contribuinte.",
+      "O relator na Câmara, Arthur Lira (PP-AL), e o relator no Senado, Renan Calheiros (MDB-AL), sustentaram a manutenção do texto para que a isenção pudesse valer já em janeiro de 2026."
+    ],
+    "argumentos_contra": [
+      "Parte de entidades empresariais e de parlamentares argumentou que a tributação de dividendos e de altas rendas pode desestimular investimentos e aumentar a carga sobre empresas.",
+      "Críticos questionaram se a arrecadação com a tributação mínima será suficiente para compensar a perda com a isenção, e propostas de compensação adicional foram separadas em outro projeto no Senado.",
+      "Especialistas e parlamentares apontaram que a nova regra aumenta a complexidade do sistema, com ajustes e restituições na declaração anual."
+    ],
+    "situacao": "Aprovado por unanimidade na Câmara em 01/10/2025 e no Senado em 05/11/2025, foi sancionado em 26/11/2025 como Lei 15.270/2025. As novas regras valem desde janeiro de 2026.",
+    "fontes": [
+      {
+        "titulo": "Agência Senado: Sancionada isenção do Imposto de Renda para quem ganha até R$ 5 mil por mês",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/11/27/sancionada-isencao-do-imposto-de-renda-para-quem-ganha-ate-r-5-mil-por-mes"
+      },
+      {
+        "titulo": "Agência Câmara: Ampliação da isenção de Imposto de Renda vira lei",
+        "url": "https://www.camara.leg.br/noticias/1226918-ampliacao-da-isencao-de-imposto-de-renda-vira-lei-e-autoridades-destacam-justica-tributaria/"
+      },
+      {
+        "titulo": "Senado Federal: tramitação do PL 1087/2025",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170775"
+      },
+      {
+        "titulo": "Agência Brasil: Câmara aprova isenção do IR para quem ganha até R$ 5 mil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-10/camara-aprova-isencao-do-ir-para-quem-ganha-ate-r-5-mil"
+      }
+    ]
+  },
+  "antifaccao": {
+    "titulo_simples": "Lei Antifacção: penas maiores e novas regras contra facções criminosas",
+    "o_que_e": "Projeto enviado pelo governo federal (PL 5582/2025) e modificado pelo relator na Câmara, Guilherme Derrite (PP-SP), e pelo relator no Senado, Alessandro Vieira (MDB-SE). Cria um marco legal de combate ao crime organizado, com novos crimes e penas mais altas para integrantes e líderes de facções. Virou a Lei 15.358/2026.",
+    "o_que_muda": [
+      "Cria o crime de domínio social estruturado, com pena de 20 a 40 anos de reclusão, e o de favorecimento a esse domínio, com pena de 12 a 20 anos.",
+      "Condenados por esses crimes ficam sem direito a anistia, graça, indulto, fiança e liberdade condicional.",
+      "Líderes ou integrantes do núcleo de comando de facções devem cumprir pena em presídio federal de segurança máxima, quando houver indícios concretos.",
+      "Dependentes de presos por esses crimes não recebem auxílio-reclusão.",
+      "Cria um banco nacional de dados sobre organizações criminosas e endurece as regras de progressão de pena."
+    ],
+    "argumentos_a_favor": [
+      "Parlamentares da oposição, como Cabo Gilberto Silva (PL-PB), defenderam o texto como resposta necessária ao avanço do crime organizado.",
+      "Deputados da base do governo, como Jonas Donizette (PSB-SP) e Maria do Rosário (PT-RS), apoiaram a versão final por reunir pontos da Câmara e do Senado após acordo entre o Executivo e o relator.",
+      "O relator no Senado, Alessandro Vieira, afirmou que o objetivo é dar ao Estado instrumentos para recuperar áreas sob controle de facções."
+    ],
+    "argumentos_contra": [
+      "O deputado Tarcísio Motta (PSOL-RJ) afirmou que trechos do texto podem atingir moradores de favelas e que o combate deveria priorizar a retirada do poder econômico das facções.",
+      "Deputados da base do governo, como Lindbergh Farias (PT-RJ), criticaram a retirada da taxação das apostas on-line (bets), que destinaria recursos à segurança pública.",
+      "O Planalto vetou o trecho que permitia enquadrar pessoas não integrantes de facções, por considerar que essas condutas já estão no Código Penal e que a regra seria inconstitucional."
+    ],
+    "situacao": "Aprovado na Câmara em 18/11/2025, alterado no Senado em 10/12/2025 e concluído na Câmara em 24/02/2026. Foi sancionado com dois vetos em 24/03/2026 como Lei 15.358/2026, em vigor desde a publicação, em 25/03/2026.",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 15.358, de 24 de março de 2026",
+        "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15358.htm"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara conclui votação do projeto de lei antifacção; texto segue para sanção",
+        "url": "https://www.camara.leg.br/noticias/1247267-camara-conclui-votacao-do-projeto-de-lei-antifaccao-texto-segue-para-sancao"
+      },
+      {
+        "titulo": "Agência Senado: Lei Antifacção, de combate ao crime organizado, entra em vigor",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/03/25/lei-antifaccao-de-combate-ao-crime-organizado-entra-em-vigor"
+      },
+      {
+        "titulo": "Senado Federal: tramitação do PL 5582/2025",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171725"
+      }
+    ]
+  },
+  "reg-tributaria": {
+    "titulo_simples": "Regulamentação da reforma tributária: regras do IBS, da CBS e do Imposto Seletivo",
+    "o_que_e": "Projeto do governo federal (PLP 68/2024) que detalha como funcionam os novos tributos sobre o consumo criados pela Emenda Constitucional 132/2023. Define alíquotas reduzidas, produtos isentos, devolução de imposto a famílias de baixa renda e o Imposto Seletivo. Virou a Lei Complementar 214/2025.",
+    "o_que_muda": [
+      "Regulamenta o IBS (de estados e municípios) e a CBS (federal), que substituirão gradualmente ICMS, ISS, PIS, Cofins e parte do IPI.",
+      "Cria a cesta básica nacional com alíquota zero para itens como carnes, ovos, pão francês e alguns queijos, e reduz em 60% a alíquota de outros alimentos.",
+      "Prevê devolução de parte do imposto (cashback) a famílias inscritas no CadÚnico com renda de até meio salário mínimo por pessoa.",
+      "Define o Imposto Seletivo sobre produtos como cigarros, bebidas alcoólicas e bebidas açucaradas; armas e munições ficaram de fora.",
+      "Estabelece a transição entre os sistemas, com início de testes em 2026 e substituição gradual dos tributos atuais."
+    ],
+    "argumentos_a_favor": [
+      "O relator na Câmara, Reginaldo Lopes (PT-MG), afirmou que o texto simplifica o sistema e reduz a carga tributária sobre a população.",
+      "O Ministério da Fazenda defendeu que o novo modelo acaba com a cobrança de imposto sobre imposto e dá mais transparência ao consumidor.",
+      "Apoiadores destacaram a cesta básica com alíquota zero e o cashback para famílias de baixa renda como formas de reduzir o peso do imposto sobre os mais pobres."
+    ],
+    "argumentos_contra": [
+      "Críticos, incluindo parte da oposição, argumentaram que a alíquota de referência estimada, em torno de 26,5%, está entre as mais altas do mundo para tributos sobre consumo.",
+      "Especialistas e parlamentares apontaram que o grande número de exceções e regimes diferenciados tende a elevar a alíquota paga pelos demais setores.",
+      "Representantes do setor de serviços manifestaram preocupação com possível aumento de carga para atividades que hoje pagam menos imposto."
+    ],
+    "situacao": "Aprovado na Câmara em 10/07/2024, alterado no Senado em 12/12/2024 e concluído na Câmara em 17/12/2024. Foi sancionado com vetos parciais em 16/01/2025 como Lei Complementar 214/2025; a transição para os novos tributos começou em 2026.",
+    "fontes": [
+      {
+        "titulo": "Congresso Nacional: tramitação do PLP 68/2024",
+        "url": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-68-2024"
+      },
+      {
+        "titulo": "Agência Senado: Regulamentação da reforma vai a sanção com parte das alterações do Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/12/18/regulamentacao-da-reforma-vai-a-sancao-com-parte-das-alteracoes-do-senado"
+      },
+      {
+        "titulo": "Planalto: Lei Complementar nº 214, de 16 de janeiro de 2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+      },
+      {
+        "titulo": "Agência Câmara: Câmara aprova projeto que regulamenta a reforma tributária",
+        "url": "https://www.camara.leg.br/noticias/1122530-camara-aprova-projeto-que-regulamenta-a-reforma-tributaria-acompanhe/"
+      }
+    ]
+  },
+  "seguranca-publica": {
+    "titulo_simples": "PEC da Segurança Pública: Susp na Constituição e novas regras para polícias",
+    "o_que_e": "Proposta de emenda à Constituição enviada pelo governo federal (PEC 18/2025) que reorganiza a atuação de União, estados e municípios na segurança pública. Coloca o Sistema Único de Segurança Pública (Susp) na Constituição e amplia atribuições de órgãos federais. A redução da maioridade penal foi retirada do texto e passou a tramitar como proposta separada.",
+    "o_que_muda": [
+      "Inclui o Sistema Único de Segurança Pública (Susp) na Constituição, com atuação dos órgãos em regime de cooperação federativa.",
+      "Permite a criação de polícias municipais de natureza civil, sujeitas a requisitos de formação, capacidade financeira e controle externo.",
+      "Prevê penas mais duras para integrantes de facções e milícias, com cumprimento em presídios de segurança máxima e restrição à progressão de regime para líderes.",
+      "Amplia as atribuições da Polícia Federal e da Polícia Rodoviária Federal, que passa a atuar também em ferrovias e hidrovias federais.",
+      "Protege recursos dos fundos nacionais de segurança e penitenciário contra bloqueios e destina parte do superávit do Fundo Social ao setor."
+    ],
+    "argumentos_a_favor": [
+      "O governo federal e o relator no Senado, Rogério Carvalho (PT-SE), defenderam que a integração entre União, estados e municípios fortalece o combate ao crime organizado.",
+      "O presidente da Câmara, Hugo Motta, e o relator na Câmara, Mendonça Filho (União-PE), afirmaram que o texto resultou de amplo diálogo e retirou pontos sem consenso.",
+      "A líder do governo no Senado, Teresa Leitão (PT-PE), defendeu aprovar a parte consensual e discutir a maioridade penal em proposta própria."
+    ],
+    "argumentos_contra": [
+      "Governadores como Ronaldo Caiado (GO) e Helder Barbalho (PA) manifestaram preocupação com perda de autonomia dos estados sobre a gestão da segurança.",
+      "Na CCJ da Câmara, parlamentares da oposição criticaram a ampliação das competências da União sobre a segurança pública.",
+      "No Senado, o líder da oposição, Rogerio Marinho (PL-RN), e senadores como Efraim Filho (PL-PB) e Carlos Portinho (PL-RJ) criticaram a separação das emendas sobre maioridade penal, que consideram parte do tema."
+    ],
+    "situacao": "Houve votação nominal decisiva nas duas Casas: a Câmara aprovou em 04/03/2026 (1º turno: 487 a 15, com 1 abstenção; 2º turno: 461 a 14) e o Senado aprovou em 03/11/2026 (73 votos favoráveis no 1º turno e 75 no 2º, sem votos contrários). O texto seguiu para promulgação pelo Congresso; até 28/11/2026 não foi localizada confirmação oficial da promulgação.",
+    "fontes": [
+      {
+        "titulo": "Agência Câmara: Câmara aprova PEC da Segurança Pública em 2º turno",
+        "url": "https://www.camara.leg.br/noticias/1250434-camara-aprova-pec-da-seguranca-publica-em-2o-turno/"
+      },
+      {
+        "titulo": "Agência Senado: Senado aprova PEC da Segurança Pública sem redução da maioridade penal",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/11/03/senado-aprova-pec-da-seguranca-publica-sem-reducao-da-maioridade-penal"
+      },
+      {
+        "titulo": "Agência Brasil: CCJ do Senado conclui votação da PEC da Segurança Pública",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-10/ccj-do-senado-conclui-votacao-da-pec-da-seguranca-publica"
+      },
+      {
+        "titulo": "Câmara dos Deputados: ficha de tramitação da PEC 18/2025",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500080"
+      }
+    ]
   }
 }

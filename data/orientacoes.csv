@@ -201,3 +201,86 @@ marco-temporal,Senado,Podemos,partido,Sim,PODE
 marco-temporal,Senado,Banc Fem,bloco,Liberado,
 marco-temporal,Senado,PSB,partido,Liberado,PSB
 marco-temporal,Senado,Maioria,maioria,Liberado,
+ir-5mil,Câmara,PSB,partido,Sim,PSB
+ir-5mil,Câmara,Governo,governo,Sim,
+ir-5mil,Câmara,Fdr PSOL-REDE,bloco,Sim,PSOL|REDE
+ir-5mil,Câmara,Minoria,minoria,Sim,
+ir-5mil,Câmara,Bl PlUniPpPsd...,bloco,Sim,PL|PP|PSD|UNIÃO
+ir-5mil,Câmara,NOVO,partido,Sim,NOVO
+ir-5mil,Câmara,Bl AvanSolidPrd...,bloco,Sim,AVANTE|PRD|SOLIDARIEDADE
+ir-5mil,Câmara,PDT,partido,Sim,PDT
+ir-5mil,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+ir-5mil,Câmara,Maioria,maioria,Sim,
+ir-5mil,Câmara,Oposição,oposicao,Sim,
+antifaccao,Câmara,PSB,partido,,PSB
+antifaccao,Câmara,PL,partido,Sim,PL
+antifaccao,Câmara,Minoria,minoria,Sim,
+antifaccao,Câmara,Fdr PT-PCdoB-PV,bloco,Não,PCdoB|PT|PV
+antifaccao,Câmara,Bl AvanSolidPrd...,bloco,,AVANTE|PRD|SOLIDARIEDADE
+antifaccao,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+antifaccao,Câmara,Bl UniPpPsd...,bloco,Sim,PP|PSD|UNIÃO
+antifaccao,Câmara,PDT,partido,,PDT
+antifaccao,Câmara,Governo,governo,Não,
+antifaccao,Câmara,NOVO,partido,Sim,NOVO
+antifaccao,Câmara,Oposição,oposicao,Sim,
+antifaccao,Câmara,Maioria,maioria,,
+antifaccao,Senado,MDB,partido,Sim,MDB
+antifaccao,Senado,PL,partido,Sim,PL
+antifaccao,Senado,Republica,bloco,Sim,
+antifaccao,Senado,Governo,governo,Sim,
+antifaccao,Senado,PSB,partido,Sim,PSB
+antifaccao,Senado,Banc Fem,bloco,Sim,
+antifaccao,Senado,PT,partido,Sim,PT
+antifaccao,Senado,UNIÃO,partido,Sim,UNIÃO
+antifaccao,Senado,Oposição,oposicao,Sim,
+antifaccao,Senado,NOVO,partido,Sim,NOVO
+antifaccao,Senado,Minoria,minoria,Sim,
+reg-tributaria,Câmara,Maioria,maioria,Sim,
+reg-tributaria,Câmara,PL,partido,Não,PL
+reg-tributaria,Câmara,Bl MdbPsdRepPode,bloco,Sim,MDB|PODE|PSD|REPUBLICANOS
+reg-tributaria,Câmara,Fdr PSOL-REDE,bloco,Sim,PSOL|REDE
+reg-tributaria,Câmara,Bl UniPpFdrPsdbCid...,bloco,Sim,CIDADANIA|PP|PSDB|UNIÃO
+reg-tributaria,Câmara,NOVO,partido,Não,NOVO
+reg-tributaria,Câmara,Oposição,oposicao,Não,
+reg-tributaria,Câmara,PSB,partido,Sim,PSB
+reg-tributaria,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+reg-tributaria,Câmara,Minoria,minoria,Não,
+reg-tributaria,Câmara,Governo,governo,Sim,
+reg-tributaria,Senado,Governo,governo,Sim,
+reg-tributaria,Senado,PP,partido,Sim,PP
+reg-tributaria,Senado,PDT,partido,Sim,PDT
+reg-tributaria,Senado,PSD,partido,Sim,PSD
+reg-tributaria,Senado,Oposição,oposicao,Liberado,
+reg-tributaria,Senado,Podemos,partido,Liberado,PODE
+reg-tributaria,Senado,PSB,partido,Sim,PSB
+reg-tributaria,Senado,MDB,partido,Sim,MDB
+reg-tributaria,Senado,PL,partido,Não,PL
+reg-tributaria,Senado,Minoria,minoria,Não,
+reg-tributaria,Senado,PT,partido,Sim,PT
+reg-tributaria,Senado,Banc Fem,bloco,Liberado,
+reg-tributaria,Senado,Republica,bloco,Liberado,
+seguranca-publica,Câmara,Fdr PSOL-REDE,bloco,Não,PSOL|REDE
+seguranca-publica,Câmara,Oposição,oposicao,Sim,
+seguranca-publica,Câmara,Governo,governo,Sim,
+seguranca-publica,Câmara,PL,partido,Sim,PL
+seguranca-publica,Câmara,NOVO,partido,Sim,NOVO
+seguranca-publica,Câmara,Fdr PT-PCdoB-PV,bloco,Sim,PCdoB|PT|PV
+seguranca-publica,Câmara,Minoria,minoria,Sim,
+seguranca-publica,Câmara,Maioria,maioria,Sim,
+seguranca-publica,Câmara,Bl UniPpPsd...,bloco,Sim,PP|PSD|UNIÃO
+seguranca-publica,Câmara,PSB,partido,Sim,PSB
+seguranca-publica,Câmara,Bl AvanSolidPrd...,bloco,Sim,AVANTE|PRD|SOLIDARIEDADE
+seguranca-publica,Câmara,PDT,partido,Sim,PDT
+seguranca-publica,Senado,PT,partido,Sim,PT
+seguranca-publica,Senado,PSB,partido,Sim,PSB
+seguranca-publica,Senado,PSDB,partido,Sim,PSDB
+seguranca-publica,Senado,Progressistas,partido,Sim,PP
+seguranca-publica,Senado,Podemos,partido,Sim,PODE
+seguranca-publica,Senado,PSD,partido,Sim,PSD
+seguranca-publica,Senado,UNIÃO,partido,Sim,UNIÃO
+seguranca-publica,Senado,PDT,partido,Sim,PDT
+seguranca-publica,Senado,Governo,governo,Sim,
+seguranca-publica,Senado,Oposição,oposicao,Sim,
+seguranca-publica,Senado,Republicanos,partido,Sim,REPUBLICANOS
+seguranca-publica,Senado,MDB,partido,Sim,MDB
+seguranca-publica,Senado,PL,partido,Sim,PL

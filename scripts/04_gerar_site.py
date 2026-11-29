@@ -42,6 +42,9 @@ fotos = ler_json(DATA / "fotos.json", {})
 conteudo = ler_json(DATA / "conteudo.json", {})
 extra = ler_json(CONFIG / "pautas_extra.json", {})
 resumos = ler_json(CONFIG / "resumos.json", {})
+linhas_tempo = ler_json(CONFIG / "linhas_tempo.json", {})
+ideologia = ler_json(CONFIG / "ideologia.json", {})
+educacao = ler_json(CONFIG / "educacao.json", None)
 
 SIMNAO = ("Sim", "Não")
 
@@ -147,15 +150,21 @@ for pauta in pautas_ord:
     cont_p = conteudo.get(pauta, {})
     saida_pautas.append({
         "id": pauta, "tema": linhas[0]["tema"], "curto": ex.get("curto", pauta), "grupo": ex.get("grupo", ""),
+        "emoji": ex.get("emoji", ""), "area": ex.get("area", ""),
         "notas": ex.get("notas", {}), "votacoes": vts, "resumo": resumos.get(pauta),
+        "linha_tempo": sorted(linhas_tempo.get(pauta, []), key=lambda e: e.get("data", "")),
         "ementa": cont_p.get("ementa", {}),
         "conteudo": {k: cont_p.get(k, []) for k in ("oficial", "videos", "noticias")},
         "data": max(v["data"] for v in linhas),
     })
 
-dados = {"gerado_em": dt.date.today().isoformat(), "pautas": saida_pautas, "parlamentares": saida_parl}
+dados = {"gerado_em": dt.date.today().isoformat(), "pautas": saida_pautas, "parlamentares": saida_parl,
+         "ideologia": ideologia}
 txt = json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
 (SAIDA / "dados.json").write_text(txt, encoding="utf-8")
+# conteúdo educativo vai num arquivo próprio (carregado só quando a pessoa abre "Aprenda")
+if educacao is not None:
+    (SAIDA / "educacao.json").write_text(json.dumps(educacao, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 c = collections.Counter(r[0] for p in saida_parl for r in p["votos"].values())
 print(f"{len(saida_pautas)} pautas, {len(saida_parl)} parlamentares, {len(txt)//1024} KB")

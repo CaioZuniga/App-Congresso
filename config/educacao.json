@@ -1,0 +1,448 @@
+{
+  "topicos": [
+    {
+      "id": "camara-senado",
+      "emoji": "🏛️",
+      "titulo": "Câmara, Senado e Congresso: quem é quem",
+      "resumo": "O Congresso Nacional tem duas Casas: a Câmara representa a população e o Senado representa os estados.",
+      "secoes": [
+        {
+          "subtitulo": "O que é o Congresso Nacional",
+          "texto": "O Congresso Nacional é o Poder Legislativo da União. Ele faz as leis federais, aprova o orçamento e fiscaliza o governo federal.\n\nEle é formado por duas Casas: a Câmara dos Deputados e o Senado Federal. Por isso se diz que o Brasil tem um sistema bicameral (bi = dois)."
+        },
+        {
+          "subtitulo": "Câmara dos Deputados: a voz da população",
+          "texto": "A Câmara tem 513 deputados federais. Eles representam o povo e são eleitos pelo sistema proporcional: estados com mais habitantes elegem mais deputados.\n\nMesmo assim, existe um piso e um teto. Nenhum estado tem menos de 8 nem mais de 70 deputados. O mandato dura 4 anos, e toda a Câmara é renovada em cada eleição.",
+          "itens": [
+            "513 deputados no total",
+            "Mínimo de 8 e máximo de 70 por estado (e pelo Distrito Federal)",
+            "Mandato de 4 anos",
+            "Eleição proporcional, ligada ao tamanho da população",
+            "Em 2025, uma lei que ampliaria a Câmara para 531 vagas foi vetada; o STF decidiu que a eleição de 2026 usaria o mesmo número e a mesma distribuição de 2022"
+          ]
+        },
+        {
+          "subtitulo": "Senado Federal: a voz dos estados",
+          "texto": "O Senado representa os estados e o Distrito Federal. Cada um elege 3 senadores, não importa o tamanho da população. São 27 unidades x 3 = 81 senadores.\n\nO mandato é de 8 anos. A renovação acontece a cada 4 anos, alternando: numa eleição troca 1/3 das vagas (1 por estado), na seguinte troca 2/3 (2 por estado). Cada senador é eleito junto com 2 suplentes.",
+          "itens": [
+            "81 senadores (3 por estado e 3 pelo DF)",
+            "Mandato de 8 anos",
+            "Renovação alternada de 1/3 e 2/3 a cada 4 anos",
+            "Eleição majoritária: vence quem tem mais votos"
+          ]
+        },
+        {
+          "subtitulo": "Casa iniciadora e Casa revisora",
+          "texto": "Quase toda lei precisa passar pelas duas Casas. A Casa onde o projeto começa é a iniciadora. A outra é a revisora.\n\nProjetos de deputados, do Presidente da República, do STF e dos tribunais superiores, e os de iniciativa popular começam na Câmara. Projetos de senadores começam no Senado.\n\nSe a revisora muda o texto, ele volta para a iniciadora, que dá a palavra final sobre as mudanças."
+        },
+        {
+          "subtitulo": "Sessão conjunta",
+          "texto": "Às vezes deputados e senadores se reúnem juntos, numa sessão conjunta do Congresso Nacional. Isso acontece, por exemplo, para analisar vetos do Presidente e votar as leis do orçamento.\n\nMesmo juntos, os votos costumam ser contados separadamente: primeiro na Câmara, depois no Senado. A sessão conjunta é conduzida pela Mesa do Congresso, presidida pelo Presidente do Senado."
+        }
+      ],
+      "fontes": [
+        {"titulo": "Constituição Federal, arts. 44 a 47, 57 e 64 (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"titulo": "Composição do Senado Federal (Senado)", "url": "https://www12.senado.leg.br/institucional/documentos/sobre-o-senado/atividade/composicao"},
+        {"titulo": "STF confirma manutenção de número de deputados federais para 2026 (STF)", "url": "https://noticias.stf.jus.br/?p=147451"},
+        {"titulo": "Glossário de Termos Legislativos (Congresso Nacional)", "url": "https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-legislativo"}
+      ]
+    },
+    {
+      "id": "como-nasce-lei",
+      "emoji": "📜",
+      "titulo": "Como nasce uma lei",
+      "resumo": "Do papel ao Diário Oficial: o caminho de um projeto de lei, passo a passo.",
+      "secoes": [
+        {
+          "subtitulo": "1. Alguém apresenta a ideia",
+          "texto": "Tudo começa com um projeto de lei. Podem apresentar projetos: deputados, senadores, comissões, o Presidente da República, o STF, os tribunais superiores, o Procurador-Geral da República e os próprios cidadãos.\n\nNo caso dos cidadãos, é a iniciativa popular: o projeto precisa da assinatura de pelo menos 1% do eleitorado nacional, distribuído por no mínimo 5 estados."
+        },
+        {
+          "subtitulo": "2. As comissões analisam",
+          "texto": "O projeto vai para comissões temáticas, que são grupos menores de parlamentares especializados em um assunto, como saúde, educação ou finanças. Um relator estuda o texto e dá um parecer, que é a opinião dele a favor ou contra.\n\nNa Câmara, um projeto pode ir para até três comissões de mérito. Se precisar de mais de quatro, cria-se uma comissão especial. No fim, a CCJ verifica se o texto respeita a Constituição.\n\nMuitos projetos podem ser decididos só nas comissões, sem ir ao Plenário. É o chamado poder conclusivo (na Câmara) ou terminativo (no Senado)."
+        },
+        {
+          "subtitulo": "3. O Plenário vota",
+          "texto": "Quando precisa ir ao Plenário, todos os parlamentares da Casa podem votar. Primeiro vota-se o texto principal (texto-base). Depois, os destaques, que são pedidos para votar um trecho em separado.\n\nPara um projeto de lei comum, basta a maioria dos votos, desde que a maioria absoluta da Casa esteja presente."
+        },
+        {
+          "subtitulo": "4. A outra Casa revisa",
+          "texto": "Aprovado em uma Casa, o projeto vai para a outra. Lá, ele passa de novo por comissões e, se for o caso, pelo Plenário, em um só turno.\n\nSe a Casa revisora aprovar sem mudanças, o projeto segue para sanção. Se mudar, volta para a Casa iniciadora, que decide se aceita ou não as alterações. Se rejeitar, o projeto é arquivado."
+        },
+        {
+          "subtitulo": "5. Sanção ou veto",
+          "texto": "O projeto aprovado vai para o Presidente da República, que tem 15 dias úteis para decidir. Ele pode sancionar (concordar) ou vetar (discordar), no todo ou só em partes.\n\nSe o Presidente ficar em silêncio nesse prazo, o projeto é considerado sancionado. É a sanção tácita."
+        },
+        {
+          "subtitulo": "6. O Congresso analisa o veto",
+          "texto": "O veto volta para o Congresso, em sessão conjunta. Para derrubar um veto, é preciso a maioria absoluta dos deputados (257) e dos senadores (41).\n\nSe o veto for derrubado, o trecho vetado volta a fazer parte da lei. Se for mantido, o trecho fica de fora."
+        },
+        {
+          "subtitulo": "7. Promulgação e publicação",
+          "texto": "Promulgar é declarar oficialmente que a lei existe. Normalmente quem promulga é o Presidente da República. Se ele não fizer isso em 48 horas nos casos de sanção tácita ou de veto derrubado, o Presidente do Senado promulga.\n\nDepois, a lei é publicada no Diário Oficial da União. A partir daí, todo mundo pode conhecê-la e conferir quando ela começa a valer."
+        }
+      ],
+      "passos": [
+        {"titulo": "Apresentação", "texto": "Um parlamentar, o Presidente, um tribunal ou um grupo de cidadãos apresenta o projeto."},
+        {"titulo": "Comissões", "texto": "Grupos temáticos estudam o texto, e um relator dá parecer a favor ou contra."},
+        {"titulo": "Plenário", "texto": "Todos os parlamentares da Casa votam o texto-base e depois os destaques."},
+        {"titulo": "Outra Casa", "texto": "A Casa revisora analisa o projeto e pode aprovar, mudar ou rejeitar."},
+        {"titulo": "Volta, se mudar", "texto": "Se houve mudança, a Casa iniciadora decide se aceita as alterações."},
+        {"titulo": "Sanção ou veto", "texto": "O Presidente tem 15 dias úteis para sancionar ou vetar, no todo ou em parte."},
+        {"titulo": "Análise do veto", "texto": "Em sessão conjunta, o Congresso pode manter ou derrubar o veto (maioria absoluta: 257 + 41)."},
+        {"titulo": "Promulgação", "texto": "A lei é declarada oficialmente existente."},
+        {"titulo": "Publicação", "texto": "A lei sai no Diário Oficial da União e passa a contar o prazo para valer."}
+      ],
+      "fontes": [
+        {"titulo": "Entenda o processo legislativo (Câmara dos Deputados)", "url": "https://www.camara.leg.br/entenda-o-processo-legislativo/"},
+        {"titulo": "Constituição Federal, arts. 61 a 69 (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"}
+      ]
+    },
+    {
+      "id": "quando-vale",
+      "emoji": "📅",
+      "titulo": "Quando uma lei começa a valer",
+      "resumo": "Aprovar e publicar não é o mesmo que valer: entenda a vacatio legis e outros prazos.",
+      "secoes": [
+        {
+          "subtitulo": "Publicar é o primeiro passo",
+          "texto": "Uma lei só pode valer depois de publicada no Diário Oficial. A publicação é o jeito oficial de avisar a todos que a regra existe.\n\nMas publicar não significa que a lei já está valendo naquele dia. Muitas vezes há um tempo de espera."
+        },
+        {
+          "subtitulo": "Vacatio legis: o tempo para se preparar",
+          "texto": "Vacatio legis é o período entre a publicação e o início da vigência. Serve para pessoas, empresas e governos se adaptarem.\n\nPense numa nova regra para a carteira de motorista: o Detran precisa de tempo para mudar sistemas e formulários. Por isso a lei pode dizer, por exemplo, “esta lei entra em vigor após decorridos 180 dias de sua publicação oficial”."
+        },
+        {
+          "subtitulo": "A regra dos 45 dias",
+          "texto": "E se a lei não disser nada sobre quando começa a valer? Aí vale a Lei de Introdução às Normas do Direito Brasileiro (LINDB): a lei passa a vigorar em todo o país 45 dias depois de publicada.\n\nNo exterior, quando a lei brasileira se aplica lá, o prazo é de 3 meses."
+        },
+        {
+          "subtitulo": "“Entra em vigor na data da publicação”",
+          "texto": "Muitas leis trazem essa frase no final. Nesse caso, ela vale no mesmo dia em que sai no Diário Oficial.\n\nA Lei Complementar 95/1998 diz que essa fórmula deve ser reservada para leis de pequena repercussão. Para as demais, a lei deve prever um prazo razoável para que as pessoas tomem conhecimento."
+        },
+        {
+          "subtitulo": "Como se conta o prazo",
+          "texto": "Quando há vacatio legis, contam-se o dia da publicação e o último dia do prazo. A lei entra em vigor no dia seguinte ao fim desse período.\n\nSe o texto for publicado de novo para corrigir erros antes de começar a valer, o prazo recomeça a partir da nova publicação."
+        },
+        {
+          "subtitulo": "Prazos diferentes para partes diferentes",
+          "texto": "Uma mesma lei pode ter prazos diferentes para cada trecho. Por exemplo: uma parte vale na data da publicação, e outra só depois de um ano.\n\nPor isso, vale ler o artigo final da lei, que costuma trazer a cláusula de vigência."
+        },
+        {
+          "subtitulo": "E as emendas à Constituição?",
+          "texto": "Uma emenda constitucional não passa por sanção do Presidente. Depois de aprovada nas duas Casas, ela é promulgada pelas Mesas da Câmara e do Senado e publicada.\n\nO próprio texto da emenda diz quando ela começa a valer. Muitas vezes é na data da publicação, mas pode haver prazos diferentes para trechos específicos."
+        },
+        {
+          "subtitulo": "Tributos: o caso especial da anterioridade",
+          "texto": "Para criar ou aumentar tributos, a Constituição exige uma espera extra, para ninguém ser pego de surpresa. Em regra, valem duas travas ao mesmo tempo:",
+          "itens": [
+            "Anterioridade anual: o tributo não pode ser cobrado no mesmo ano em que a lei foi publicada.",
+            "Anterioridade de 90 dias (noventena): também precisa esperar 90 dias depois da publicação.",
+            "Exemplo: uma lei publicada em dezembro que aumenta um imposto, em regra, só pode ser cobrada a partir de março do ano seguinte, quando completam 90 dias.",
+            "Há exceções previstas na Constituição para alguns tributos, que podem ter regras diferentes."
+          ]
+        }
+      ],
+      "fontes": [
+        {"titulo": "Lei Complementar nº 95/1998, art. 8º (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"},
+        {"titulo": "Decreto-Lei nº 4.657/1942 (LINDB), art. 1º (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"},
+        {"titulo": "Constituição Federal, arts. 60 e 150 (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"}
+      ]
+    },
+    {
+      "id": "tipos-proposta",
+      "emoji": "🗂️",
+      "titulo": "PEC, PL, MP e cia.: os tipos de proposta",
+      "resumo": "Cada tipo de proposta tem quem pode apresentar, quantos votos precisa e se passa ou não pelo Presidente.",
+      "secoes": [
+        {
+          "subtitulo": "Antes de tudo: maioria simples, absoluta e 3/5",
+          "texto": "Esses termos aparecem o tempo todo. Vale entender bem:",
+          "itens": [
+            "Maioria simples: mais votos Sim do que Não entre os presentes. Mas é preciso ter quórum: pelo menos a maioria absoluta da Casa presente (257 na Câmara, 41 no Senado).",
+            "Maioria absoluta: mais da metade de todos os membros da Casa, presentes ou não. São 257 deputados e 41 senadores.",
+            "Três quintos (3/5): 308 deputados e 49 senadores. É o exigido para mudar a Constituição."
+          ]
+        },
+        {
+          "subtitulo": "PEC – Proposta de Emenda à Constituição",
+          "texto": "Muda o texto da Constituição. Pode ser apresentada por 1/3 dos deputados (171) ou 1/3 dos senadores (27), pelo Presidente da República ou por mais da metade das Assembleias Legislativas dos estados.\n\nPrecisa de 3/5 dos votos em cada Casa, em dois turnos de votação em cada uma. Não vai para sanção: é promulgada pelas Mesas da Câmara e do Senado.\n\nAlguns temas não podem ser abolidos nem por PEC. São as cláusulas pétreas: a forma federativa, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais."
+        },
+        {
+          "subtitulo": "PL – Projeto de Lei (ordinária)",
+          "texto": "É o tipo mais comum. Cria, muda ou revoga leis do dia a dia, como regras de trânsito ou de consumo.\n\nPodem propor: parlamentares, comissões, o Presidente, o STF, os tribunais superiores, o Procurador-Geral da República e os cidadãos (iniciativa popular). Aprovação por maioria simples, em turno único. Vai para sanção ou veto."
+        },
+        {
+          "subtitulo": "PLP – Projeto de Lei Complementar",
+          "texto": "Serve para temas em que a própria Constituição exige uma lei complementar, como regras gerais de finanças públicas.\n\nQuem pode propor é o mesmo grupo do PL. Precisa de maioria absoluta: 257 deputados e 41 senadores votando Sim. Na Câmara, o Regimento prevê dois turnos. Vai para sanção ou veto."
+        },
+        {
+          "subtitulo": "MP – Medida Provisória",
+          "texto": "Só o Presidente da República pode editar, em caso de relevância e urgência. A MP já vale como lei desde o dia em que é publicada, mas precisa ser confirmada pelo Congresso.\n\nO prazo é de 60 dias, prorrogável uma vez por mais 60 (total de 120 dias, sem contar o recesso). Se não for votada em 45 dias, ela tranca a pauta: a Casa onde estiver fica impedida de votar outros assuntos até decidir sobre a MP (salvo exceções).\n\nA votação começa na Câmara e precisa de maioria simples. Se o Congresso mudar o texto, ele vira um Projeto de Lei de Conversão (PLV) e vai para sanção. MP não pode tratar de alguns temas, como direito penal."
+        },
+        {
+          "subtitulo": "PDL – Projeto de Decreto Legislativo",
+          "texto": "Trata de assuntos que são exclusivos do Congresso. Exemplos: aprovar tratados internacionais e sustar atos do Executivo que ultrapassem o poder de regulamentar.\n\nÉ apresentado por parlamentares ou comissões, aprovado por maioria simples e não passa por sanção. Depois de aprovado, é promulgado pelo Congresso."
+        },
+        {
+          "subtitulo": "PRC e PRS – Projetos de Resolução",
+          "texto": "PRC é Projeto de Resolução da Câmara. PRS é Projeto de Resolução do Senado. Tratam de assuntos internos de cada Casa, como mudanças no Regimento, ou de temas que a Constituição dá só ao Senado.\n\nSão votados apenas na própria Casa, por maioria simples, e não passam por sanção."
+        }
+      ],
+      "tabela": [
+        {"tipo": "PEC", "nome": "Proposta de Emenda à Constituição", "quorum_camara": "3/5 = 308 votos", "quorum_senado": "3/5 = 49 votos", "turnos": "2 turnos em cada Casa", "sancao": "Não (promulgada pelas Mesas)"},
+        {"tipo": "PLP", "nome": "Projeto de Lei Complementar", "quorum_camara": "Maioria absoluta = 257 votos", "quorum_senado": "Maioria absoluta = 41 votos", "turnos": "Câmara: 2 turnos (Regimento); Senado: turno único", "sancao": "Sim"},
+        {"tipo": "PL", "nome": "Projeto de Lei (ordinária)", "quorum_camara": "Maioria simples, com 257 presentes", "quorum_senado": "Maioria simples, com 41 presentes", "turnos": "Turno único", "sancao": "Sim"},
+        {"tipo": "MP", "nome": "Medida Provisória", "quorum_camara": "Maioria simples, com 257 presentes", "quorum_senado": "Maioria simples, com 41 presentes", "turnos": "Turno único", "sancao": "Só se o texto for alterado (vira PLV)"},
+        {"tipo": "PDL", "nome": "Projeto de Decreto Legislativo", "quorum_camara": "Maioria simples, com 257 presentes", "quorum_senado": "Maioria simples, com 41 presentes", "turnos": "Turno único", "sancao": "Não"},
+        {"tipo": "PRC/PRS", "nome": "Projeto de Resolução (Câmara/Senado)", "quorum_camara": "Maioria simples (só PRC)", "quorum_senado": "Maioria simples (só PRS)", "turnos": "Turno único, só na própria Casa", "sancao": "Não"},
+        {"tipo": "VET", "nome": "Veto presidencial (para derrubar)", "quorum_camara": "Maioria absoluta = 257 votos", "quorum_senado": "Maioria absoluta = 41 votos", "turnos": "Votação única em sessão conjunta", "sancao": "Não se aplica"}
+      ],
+      "fontes": [
+        {"titulo": "Constituição Federal, arts. 59 a 69 (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"titulo": "Entenda o processo legislativo (Câmara dos Deputados)", "url": "https://www.camara.leg.br/entenda-o-processo-legislativo/"},
+        {"titulo": "Guia para jornalistas: votação (Câmara dos Deputados)", "url": "https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/votacao"}
+      ]
+    },
+    {
+      "id": "lei-decreto-judiciario",
+      "emoji": "⚖️",
+      "titulo": "Lei, decreto, MP e decisão judicial: qual a diferença?",
+      "resumo": "Quem cria a regra, quem detalha e quem confere se ela respeita a Constituição.",
+      "secoes": [
+        {
+          "subtitulo": "Lei: a regra criada pelo Legislativo",
+          "texto": "A lei é aprovada pelo Congresso (ou por assembleias e câmaras municipais, no caso de leis estaduais e municipais). Ela pode criar direitos e obrigações novos.\n\nPela Constituição, ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei."
+        },
+        {
+          "subtitulo": "Decreto: o detalhe, feito pelo Executivo",
+          "texto": "O decreto é assinado pelo chefe do Executivo (Presidente, governador ou prefeito). Na maioria das vezes, ele regulamenta uma lei: explica como ela vai ser aplicada na prática.\n\nExemplo: a lei cria um benefício; o decreto define documentos, prazos e formulários. O decreto regulamentar não pode criar obrigações que a lei não prevê nem contrariar a lei. Se ultrapassar esse limite, o Congresso pode sustá-lo por decreto legislativo."
+        },
+        {
+          "subtitulo": "Decreto legislativo: outro bicho",
+          "texto": "Apesar do nome parecido, o decreto legislativo é feito pelo Congresso, não pelo Presidente. Ele trata de assuntos exclusivos do Congresso, como aprovar tratados internacionais ou sustar atos do Executivo. Não passa por sanção."
+        },
+        {
+          "subtitulo": "Medida provisória: vale já, mas é provisória",
+          "texto": "A MP é editada pelo Presidente em caso de relevância e urgência e tem força de lei desde a publicação.\n\nMas ela é temporária: o Congresso tem até 120 dias para transformá-la em lei. Se não fizer isso, ou se rejeitar, a MP perde a validade desde o início, e o Congresso define como ficam as situações ocorridas enquanto ela valeu."
+        },
+        {
+          "subtitulo": "Judiciário: aplica e confere as leis",
+          "texto": "O Judiciário não cria leis. Seu papel é aplicar as leis aos casos concretos e verificar se elas estão de acordo com a Constituição. Isso se chama controle de constitucionalidade.\n\nO Supremo Tribunal Federal (STF), com 11 ministros, é o guardião da Constituição. Ele pode declarar que uma lei, ou parte dela, é inconstitucional. Nesse caso, a norma deixa de ser aplicada."
+        },
+        {
+          "subtitulo": "Efeito para todos ou só para as partes",
+          "texto": "Há dois caminhos principais:",
+          "itens": [
+            "Controle concentrado: ações como a ADI (Ação Direta de Inconstitucionalidade) e a ADC (Ação Declaratória de Constitucionalidade) discutem a lei “em tese”, direto no STF. A decisão de mérito vale para todos e vincula o restante do Judiciário e a administração pública.",
+            "Controle difuso: qualquer juiz pode, ao julgar um caso concreto, deixar de aplicar uma lei que considere inconstitucional. Em regra, essa decisão vale só para as partes daquele processo.",
+            "Quem pode propor ADI ou ADC é uma lista definida na Constituição, como o Presidente da República, as Mesas do Congresso, governadores, o Procurador-Geral da República, partidos com representação no Congresso e entidades de classe de âmbito nacional."
+          ]
+        },
+        {
+          "subtitulo": "Súmula vinculante",
+          "texto": "Depois de decidir várias vezes do mesmo jeito sobre um tema constitucional, o STF pode aprovar uma súmula vinculante. É preciso o voto de 2/3 dos ministros (8 de 11).\n\nA partir da publicação, todos os juízes e a administração pública precisam seguir aquele entendimento."
+        },
+        {
+          "subtitulo": "Resumo rápido",
+          "texto": "Lei: criada pelo Legislativo, pode inovar.\n\nDecreto: feito pelo Executivo, detalha a lei.\n\nMP: feita pelo Presidente, vale na hora, mas depende do Congresso.\n\nDecisão do STF: não cria lei, mas pode declarar que uma lei não vale por contrariar a Constituição."
+        }
+      ],
+      "fontes": [
+        {"titulo": "Constituição Federal, arts. 5º, 49, 62, 84, 102, 103 e 103-A (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"titulo": "Entenda o processo legislativo (Câmara dos Deputados)", "url": "https://www.camara.leg.br/entenda-o-processo-legislativo/"},
+        {"titulo": "Glossário de Termos Legislativos (Congresso Nacional)", "url": "https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-legislativo"}
+      ]
+    },
+    {
+      "id": "como-ler-votacao",
+      "emoji": "📊",
+      "titulo": "Como ler o placar de uma votação",
+      "resumo": "Sim, Não, abstenção, obstrução e outros termos que aparecem no placar deste site.",
+      "secoes": [
+        {
+          "subtitulo": "Os votos possíveis",
+          "texto": "Em cada votação nominal (aquela em que o voto de cada parlamentar fica registrado), você vai ver estas opções:",
+          "itens": [
+            "Sim: a favor do que está sendo votado.",
+            "Não: contra o que está sendo votado.",
+            "Abstenção: o parlamentar está presente, mas não escolhe Sim nem Não. Conta para o quórum de presença, mas não entra na soma de Sim ou Não.",
+            "Obstrução: o partido ou bloco orienta seus membros a não serem contados para o quórum, como forma de tentar adiar ou impedir a votação. Na prática, funciona como uma ausência combinada naquela votação.",
+            "Presidente da sessão: quem conduz a sessão em regra não vota. Na Câmara, o presidente só vota para desempatar ou em votação secreta (no painel, isso aparece como “Art. 17”, artigo do Regimento).",
+            "Ausente: o parlamentar não registrou voto naquela votação. Pode estar em outra atividade, de licença ou em missão oficial; o placar não diz o motivo."
+          ]
+        },
+        {
+          "subtitulo": "Atenção: Sim nem sempre quer dizer “a favor do projeto”",
+          "texto": "O Sim e o Não se referem à pergunta que está em votação naquele momento. Às vezes a pergunta é “aprovar o projeto?”. Outras vezes é “manter este trecho?” ou “aprovar este requerimento?”.\n\nPor isso, sempre mostramos qual era a pergunta da votação. Leia essa linha antes de interpretar o placar."
+        },
+        {
+          "subtitulo": "Orientação de bancada",
+          "texto": "Antes de votar, os líderes dos partidos e blocos dizem como recomendam que seus membros votem. Isso é a orientação de bancada. O governo e a oposição também costumam orientar.\n\nO parlamentar pode seguir a orientação ou votar diferente. Mostramos a orientação ao lado do voto apenas como informação."
+        },
+        {
+          "subtitulo": "Texto-base x destaques",
+          "texto": "Primeiro, o Plenário vota o texto-base: o texto principal, normalmente o parecer do relator. Depois, vota os destaques, que são pedidos para analisar trechos em separado, para retirar, manter ou alterar algo.\n\nEntão um projeto pode ter o texto-base aprovado e, minutos depois, perder ou ganhar um trecho por causa de um destaque."
+        },
+        {
+          "subtitulo": "Votação simbólica",
+          "texto": "Muitas votações são simbólicas: o presidente pede que quem é a favor permaneça como está e anuncia o resultado. Nesse caso, não há registro do voto de cada um, e o placar individual não existe.\n\nQualquer dúvida pode ser resolvida com uma verificação, que transforma a votação em nominal."
+        },
+        {
+          "subtitulo": "Por que mostramos só a votação decisiva",
+          "texto": "Uma mesma proposta pode ter dezenas de votações: requerimentos, adiamentos, texto-base, vários destaques e, no caso de PEC, dois turnos.\n\nPara facilitar a leitura, destacamos a votação que definiu o resultado principal da proposta naquela Casa (por exemplo, o texto-base ou o segundo turno de uma PEC). As demais votações podem ser consultadas nos sites oficiais da Câmara e do Senado, que registram todas."
+        }
+      ],
+      "fontes": [
+        {"titulo": "Guia para jornalistas: votação (Câmara dos Deputados)", "url": "https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/votacao"},
+        {"titulo": "Glossário de Termos Legislativos (Congresso Nacional)", "url": "https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-legislativo"},
+        {"titulo": "Entenda o processo legislativo (Câmara dos Deputados)", "url": "https://www.camara.leg.br/entenda-o-processo-legislativo/"}
+      ]
+    },
+    {
+      "id": "acompanhar",
+      "emoji": "📣",
+      "titulo": "Como acompanhar e falar com seu parlamentar",
+      "resumo": "Canais oficiais para seguir votações, mandar sua opinião e até sugerir uma lei.",
+      "secoes": [
+        {
+          "subtitulo": "Acompanhe pelos sites oficiais",
+          "texto": "Os portais da Câmara (camara.leg.br) e do Senado (senado.leg.br) mostram a agenda do dia, as proposições em tramitação, os resultados das votações e a página de cada parlamentar.\n\nNa página de cada proposta, dá para ver o texto, quem é o relator, por quais comissões ela passou e em que etapa está."
+        },
+        {
+          "subtitulo": "Fale com seu deputado ou senador",
+          "texto": "A página oficial de cada parlamentar traz o e-mail e o telefone do gabinete. É o caminho mais direto para mandar sua opinião.\n\nDica: seja breve, diga de onde você é e cite o número da proposta (por exemplo, PL 1234/2026)."
+        },
+        {
+          "subtitulo": "Fale Conosco da Câmara",
+          "texto": "A Câmara tem um sistema de formulários para pedir informações, dar sugestões, elogiar ou relatar problemas nos serviços. Também atende pelos canais abaixo:",
+          "itens": [
+            "Disque-Câmara: 0800-0-619-619 (das 8h às 20h)",
+            "WhatsApp: (61) 3216-0000 (das 8h às 19h)",
+            "Atendimento presencial em Brasília, das 9h às 19h"
+          ]
+        },
+        {
+          "subtitulo": "e-Cidadania do Senado",
+          "texto": "O portal e-Cidadania permite participar de três formas:",
+          "itens": [
+            "Consulta Pública: dar sua opinião (Sim ou Não) sobre projetos em tramitação no Senado.",
+            "Evento Interativo: assistir a audiências públicas e sabatinas ao vivo e enviar perguntas e comentários.",
+            "Ideia Legislativa: propor uma ideia de lei ou apoiar a de outra pessoa."
+          ]
+        },
+        {
+          "subtitulo": "Sua ideia pode virar projeto",
+          "texto": "Uma Ideia Legislativa que recebe 20 mil apoios em até 4 meses vira uma Sugestão Legislativa e é enviada à Comissão de Direitos Humanos e Legislação Participativa (CDH) do Senado, que dá um parecer.\n\nSe a comissão aprovar, a sugestão passa a tramitar como proposta de autoria da comissão. Qualquer ideia também pode ser adotada por um parlamentar a qualquer momento."
+        },
+        {
+          "subtitulo": "Enquetes e audiências públicas",
+          "texto": "O site da Câmara costuma ter enquetes nas páginas das proposições, em que você diz se concorda ou não com o texto. As enquetes não são votações oficiais: servem como termômetro de opinião.\n\nAs comissões das duas Casas realizam audiências públicas para ouvir especialistas e a sociedade. Muitas são transmitidas ao vivo e aceitam perguntas pela internet."
+        }
+      ],
+      "fontes": [
+        {"titulo": "Fale Conosco (Câmara dos Deputados)", "url": "https://www.camara.leg.br/fale-conosco"},
+        {"titulo": "Sobre o Portal e-Cidadania (Senado Federal)", "url": "https://www12.senado.leg.br/ecidadania/sobre"}
+      ]
+    },
+    {
+      "id": "orcamento",
+      "emoji": "💰",
+      "titulo": "Orçamento e emendas parlamentares",
+      "resumo": "Como o dinheiro público é planejado e como os parlamentares indicam parte dos recursos.",
+      "secoes": [
+        {
+          "subtitulo": "Três leis para planejar o dinheiro",
+          "texto": "O orçamento federal é organizado por três leis, todas propostas pelo Poder Executivo e votadas pelo Congresso:",
+          "itens": [
+            "PPA (Plano Plurianual): o planejamento de médio prazo, para 4 anos.",
+            "LDO (Lei de Diretrizes Orçamentárias): define metas e prioridades do ano seguinte e orienta a montagem do orçamento.",
+            "LOA (Lei Orçamentária Anual): o orçamento propriamente dito, com a previsão de receitas e a fixação de despesas do ano."
+          ]
+        },
+        {
+          "subtitulo": "Quem analisa: a Comissão Mista de Orçamento",
+          "texto": "Os projetos do PPA, da LDO e da LOA são analisados primeiro pela Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), formada por deputados e senadores. Depois, são votados em sessão conjunta do Congresso."
+        },
+        {
+          "subtitulo": "O que são emendas parlamentares",
+          "texto": "Ao analisar a LOA, os parlamentares podem propor emendas para indicar onde parte do dinheiro será usada, como a reforma de um hospital ou a compra de equipamentos para uma cidade.\n\nOs principais tipos são:",
+          "itens": [
+            "Emendas individuais: cada deputado e senador apresenta as suas. Somadas, têm limite de 2% da receita corrente líquida, e metade desse valor deve ir para a saúde.",
+            "Emendas de bancada: apresentadas em conjunto pelos parlamentares de cada estado ou do DF, com limite de 1% da receita corrente líquida.",
+            "Emendas de comissão: apresentadas pelas comissões da Câmara, do Senado ou do Congresso."
+          ]
+        },
+        {
+          "subtitulo": "Emendas impositivas",
+          "texto": "Impositiva quer dizer de execução obrigatória. Pela Constituição, o governo é obrigado a executar as emendas individuais e as de bancada estadual, dentro dos limites previstos, salvo impedimentos de ordem técnica.\n\nAs emendas de comissão não têm essa garantia constitucional."
+        },
+        {
+          "subtitulo": "O fim das emendas de relator (RP9)",
+          "texto": "As emendas do relator-geral do orçamento eram identificadas pelo código RP9. Em 19 de dezembro de 2022, o STF, por 6 votos a 5, considerou inconstitucional a forma como elas vinham sendo usadas, nas ADPFs 850, 851, 854 e 1014.\n\nCom a decisão, as emendas de relator passaram a servir apenas para corrigir erros e omissões. O STF também determinou a publicação de dados sobre quem pediu e quem recebeu os recursos de 2020 a 2022."
+        },
+        {
+          "subtitulo": "Transferências especiais (as “emendas Pix”)",
+          "texto": "Desde uma emenda constitucional de 2019, as emendas individuais podem enviar recursos a estados e municípios por transferência especial. Nela, o dinheiro vai direto para o ente beneficiado, sem necessidade de convênio. Por ser rápida, ficou conhecida como “emenda Pix”.\n\nEm agosto de 2024, o ministro Flávio Dino, do STF, determinou regras de transparência e rastreabilidade para essas transferências (ADIs 7688 e 7695), como conta bancária específica, registro de plano de trabalho e fiscalização do TCU e da CGU. Também ficou definido que o parlamentar só pode destinar esses recursos ao próprio estado ou a municípios dele."
+        },
+        {
+          "subtitulo": "O que veio depois",
+          "texto": "Em novembro de 2024 foi aprovada a Lei Complementar 210/2024, com regras sobre a execução de emendas. Em dezembro de 2024, o STF liberou o pagamento das emendas de comissão (RP8), dos valores restantes de RP9 e das emendas Pix, com condições, como apresentação prévia de plano de trabalho e identificação do parlamentar que pediu cada recurso. O Plenário confirmou essa decisão por unanimidade.\n\nO acompanhamento seguiu no STF em 2025 e 2026, nas ações sobre o tema. Para saber a situação mais recente, consulte o portal do STF."
+        }
+      ],
+      "fontes": [
+        {"titulo": "Constituição Federal, arts. 165, 166 e 166-A (Planalto)", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"titulo": "STF julga orçamento secreto inconstitucional (STF, 19/12/2022)", "url": "https://noticias.stf.jus.br/?p=57091"},
+        {"titulo": "STF reafirma que emendas Pix têm de ser transparentes e rastreáveis (STF, 08/08/2024)", "url": "https://noticias.stf.jus.br/postsnoticias/stf-reafirma-que-emendas-pix-sejam-transparentes-e-rastreaveis/"},
+        {"titulo": "Relator mantém decisões que liberaram emendas com ressalvas (STF, dez/2024)", "url": "https://noticias.stf.jus.br/?p=95498"}
+      ]
+    }
+  ],
+  "glossario": [
+    {"termo": "Apensação", "definicao": "Quando um projeto passa a tramitar junto com outro que trata do mesmo assunto. Os dois são analisados em conjunto."},
+    {"termo": "Abstenção", "definicao": "Quando o parlamentar presente não vota Sim nem Não. Conta para o quórum de presença, mas não entra na soma dos votos."},
+    {"termo": "ADI", "definicao": "Ação Direta de Inconstitucionalidade. Ação no STF que pede para declarar que uma lei ou ato normativo contraria a Constituição; a decisão de mérito vale para todos."},
+    {"termo": "ADC", "definicao": "Ação Declaratória de Constitucionalidade. Ação no STF que pede para confirmar que uma lei federal está de acordo com a Constituição."},
+    {"termo": "Arquivamento", "definicao": "Encerramento da tramitação de uma proposta, que deixa de ser analisada. Pode ocorrer por rejeição ou, em certos casos, no fim da legislatura."},
+    {"termo": "Bloco parlamentar", "definicao": "União de dois ou mais partidos dentro de uma Casa para atuar em conjunto, com um líder comum. Vale só naquela Casa."},
+    {"termo": "CCJ", "definicao": "Comissão de Constituição e Justiça. Verifica se as propostas respeitam a Constituição e as leis. Na Câmara se chama CCJC; no Senado, CCJ."},
+    {"termo": "Comissão especial", "definicao": "Comissão temporária criada para analisar um tema específico, como uma PEC ou um projeto que envolveria muitas comissões."},
+    {"termo": "CPI", "definicao": "Comissão Parlamentar de Inquérito. Investiga um fato determinado, por prazo certo, com poderes de investigação próprios das autoridades judiciais. É criada a pedido de 1/3 dos membros da Casa."},
+    {"termo": "Decreto", "definicao": "Ato do chefe do Executivo que, em geral, regulamenta uma lei, detalhando como aplicá-la. Não pode criar obrigações que a lei não prevê."},
+    {"termo": "Decreto legislativo", "definicao": "Norma aprovada pelo Congresso sobre assuntos exclusivos dele, como aprovar tratados. Não passa por sanção."},
+    {"termo": "Destaque", "definicao": "Pedido para votar um trecho da proposta em separado, depois do texto-base. Serve para retirar, manter ou alterar aquele trecho."},
+    {"termo": "Emenda", "definicao": "Proposta de mudança no texto de um projeto. Pode acrescentar, retirar ou modificar trechos."},
+    {"termo": "Emenda aglutinativa", "definicao": "Emenda que junta o conteúdo de outras emendas, ou de emendas com o texto original, em um texto só."},
+    {"termo": "Federação partidária", "definicao": "União de partidos que atuam juntos nas eleições e no Parlamento, como se fossem um só, por pelo menos 4 anos."},
+    {"termo": "Interstício", "definicao": "Intervalo mínimo exigido entre duas etapas da tramitação, como entre os dois turnos de votação de uma PEC."},
+    {"termo": "Quebra de interstício", "definicao": "Dispensa do intervalo mínimo entre etapas, aprovada pelo Plenário, para acelerar a votação."},
+    {"termo": "Legislatura", "definicao": "Período de 4 anos de trabalho do Congresso, que coincide com o mandato dos deputados. A legislatura eleita em 2026 vai de 2027 a 2031."},
+    {"termo": "Líder", "definicao": "Parlamentar escolhido por um partido ou bloco para falar em nome do grupo e orientar os votos da bancada."},
+    {"termo": "Maioria absoluta", "definicao": "Mais da metade de todos os membros da Casa: 257 deputados ou 41 senadores, estejam presentes ou não."},
+    {"termo": "Maioria simples", "definicao": "Mais votos Sim do que Não entre os presentes, desde que haja quórum mínimo de presença."},
+    {"termo": "Medida provisória (MP)", "definicao": "Norma editada pelo Presidente em caso de relevância e urgência, com força de lei imediata. Perde a validade se não for aprovada pelo Congresso em até 120 dias."},
+    {"termo": "Mesa Diretora", "definicao": "Grupo de parlamentares que dirige os trabalhos e a administração de uma Casa, chefiado pelo seu presidente."},
+    {"termo": "Obstrução", "definicao": "Uso de recursos do Regimento para adiar ou impedir uma votação. Em sentido estrito, é quando o líder anuncia que os membros do partido não serão contados para o quórum."},
+    {"termo": "Orientação de bancada", "definicao": "Recomendação do líder sobre como os membros do partido ou bloco devem votar. O parlamentar pode segui-la ou não."},
+    {"termo": "Parecer", "definicao": "Opinião formal, favorável ou contrária, sobre uma proposta. Normalmente é elaborado pelo relator e votado na comissão."},
+    {"termo": "PEC", "definicao": "Proposta de Emenda à Constituição. Precisa de 3/5 dos votos em dois turnos em cada Casa e é promulgada pelas Mesas, sem sanção."},
+    {"termo": "PLP", "definicao": "Projeto de Lei Complementar. Trata de temas que a Constituição reserva a esse tipo de lei e precisa de maioria absoluta para ser aprovado."},
+    {"termo": "Plenário", "definicao": "Reunião de todos os membros de uma Casa para discutir e votar. Também é o nome do salão onde isso acontece."},
+    {"termo": "Promulgação", "definicao": "Ato que declara oficialmente a existência de uma lei ou emenda constitucional."},
+    {"termo": "Quórum", "definicao": "Número mínimo de parlamentares exigido para abrir uma sessão ou aprovar uma proposta."},
+    {"termo": "Regime de tramitação", "definicao": "Ritmo em que uma proposta anda: ordinário (prazos normais), prioridade ou urgência (prazos mais curtos)."},
+    {"termo": "Relator", "definicao": "Parlamentar encarregado de estudar uma proposta e apresentar parecer, podendo sugerir mudanças no texto."},
+    {"termo": "Sanção", "definicao": "Concordância do Presidente da República com um projeto aprovado pelo Congresso. Se ele não se manifestar em 15 dias úteis, a sanção é tácita."},
+    {"termo": "Sessão conjunta", "definicao": "Reunião de deputados e senadores juntos, por exemplo para analisar vetos e o orçamento."},
+    {"termo": "Sessão deliberativa", "definicao": "Sessão em que há votação de propostas. Na sessão não deliberativa, há apenas debates e discursos."},
+    {"termo": "Súmula vinculante", "definicao": "Entendimento aprovado por 2/3 dos ministros do STF sobre tema constitucional, que deve ser seguido por todo o Judiciário e pela administração pública."},
+    {"termo": "Substitutivo", "definicao": "Texto novo, apresentado geralmente pelo relator, que substitui por inteiro o projeto original."},
+    {"termo": "Suplente", "definicao": "Pessoa que assume a vaga quando o titular se afasta. Cada senador tem dois suplentes; na Câmara, assumem os mais votados não eleitos do partido ou federação."},
+    {"termo": "Texto-base", "definicao": "Texto principal votado primeiro no Plenário, normalmente o parecer do relator. Depois vêm os destaques."},
+    {"termo": "Tramitação", "definicao": "O caminho que uma proposta percorre, da apresentação até a decisão final."},
+    {"termo": "Turno", "definicao": "Cada rodada de discussão e votação de uma proposta. A PEC exige dois turnos em cada Casa."},
+    {"termo": "Urgência", "definicao": "Regime que acelera a tramitação, encurtando prazos e permitindo que a proposta vá direto ao Plenário."},
+    {"termo": "Vacatio legis", "definicao": "Período entre a publicação de uma lei e o início da sua vigência. Se a lei não disser nada, são 45 dias."},
+    {"termo": "Veto", "definicao": "Discordância do Presidente da República com um projeto aprovado, total ou parcial. O Congresso pode derrubá-lo com maioria absoluta nas duas Casas."}
+  ]
+}

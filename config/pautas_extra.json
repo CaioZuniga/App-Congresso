@@ -1,44 +1,89 @@
 {
   "6x1": {
     "curto": "Fim da 6x1",
-    "ordem": 1
+    "ordem": 1,
+    "emoji": "🗓️",
+    "area": "Trabalho"
   },
   "blindagem": {
     "curto": "Blindagem",
     "ordem": 2,
     "notas": {
       "Senado": "Não houve votação no plenário do Senado: a PEC foi rejeitada na CCJ do Senado em setembro de 2025 e arquivada."
-    }
+    },
+    "emoji": "⚖️",
+    "area": "Política e Justiça"
   },
   "dosimetria": {
     "curto": "Dosimetria",
-    "ordem": 3
+    "ordem": 3,
+    "emoji": "⚖️",
+    "area": "Política e Justiça"
   },
   "fiscal-pec": {
     "curto": "Fiscal: PEC",
     "ordem": 4,
-    "grupo": "Pacote fiscal (dez/2024)"
+    "grupo": "Pacote fiscal (dez/2024)",
+    "emoji": "💰",
+    "area": "Economia"
   },
   "fiscal-plp": {
     "curto": "Fiscal: PLP 210",
     "ordem": 5,
-    "grupo": "Pacote fiscal (dez/2024)"
+    "grupo": "Pacote fiscal (dez/2024)",
+    "emoji": "💰",
+    "area": "Economia"
   },
   "fiscal-pl": {
     "curto": "Fiscal: PL 4614",
     "ordem": 6,
-    "grupo": "Pacote fiscal (dez/2024)"
+    "grupo": "Pacote fiscal (dez/2024)",
+    "emoji": "💰",
+    "area": "Economia"
   },
   "reforma-tributaria": {
     "curto": "Reforma tributária",
-    "ordem": 7
+    "ordem": 7,
+    "emoji": "🧾",
+    "area": "Economia"
   },
   "arcabouco": {
     "curto": "Arcabouço fiscal",
-    "ordem": 8
+    "ordem": 8,
+    "emoji": "📊",
+    "area": "Economia"
   },
   "marco-temporal": {
     "curto": "Marco temporal",
-    "ordem": 9
+    "ordem": 9,
+    "emoji": "🗺️",
+    "area": "Terras e meio ambiente"
+  },
+  "ir-5mil": {
+    "curto": "IR até R$ 5 mil",
+    "ordem": 10,
+    "emoji": "💵",
+    "area": "Economia",
+    "notas": {
+      "Senado": "O Senado aprovou o projeto em 05/11/2025, mas sem votação nominal registrada nos dados abertos: não há o voto de cada senador para mostrar."
+    }
+  },
+  "antifaccao": {
+    "curto": "Antifacção",
+    "ordem": 11,
+    "emoji": "🛡️",
+    "area": "Segurança"
+  },
+  "reg-tributaria": {
+    "curto": "Regulamentação tributária",
+    "ordem": 12,
+    "emoji": "🧾",
+    "area": "Economia"
+  },
+  "seguranca-publica": {
+    "curto": "Segurança pública",
+    "ordem": 13,
+    "emoji": "🛡️",
+    "area": "Segurança"
   }
 }

@@ -26,8 +26,12 @@ def placar_oficial_camara(vid, data_cfg):
     d = get(f"{CAMARA}/votacoes/{vid}")["dados"]
     if d.get("data") and d["data"] != data_cfg:
         avisos.append(f"{vid}: data em pautas.json ({data_cfg}) difere da data da sessão na API ({d['data']})")
-    m = re.search(r"Sim:\s*(\d+)\s*;\s*n[ãa]o:\s*(\d+)", d.get("descricao") or "", re.I)
-    return (int(m.group(1)), int(m.group(2))) if m else None
+    desc = d.get("descricao") or ""
+    sim = re.search(r"\bSim:\s*(\d+)", desc, re.I)
+    nao = re.search(r"\bN[ãa]o:\s*(\d+)", desc, re.I)
+    if not sim:
+        return None
+    return int(sim.group(1)), int(nao.group(1)) if nao else 0  # sem "Não:" = ninguém votou contra
 
 
 def placar_oficial_senado(sessao, dia):
