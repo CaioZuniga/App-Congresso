@@ -35,6 +35,12 @@
   ],
   "noticias": [
    {
+    "titulo": "Senado fará na terça sessão especial em homenagem à trajetória de Paulo Paim",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-fara-na-terca-sessao-especial-em-homenagem-a-trajetoria-de-paulo-paim",
+    "data": "2026-12-04",
+    "fonte": "Agência Senado"
+   },
+   {
     "titulo": "Senado aprova fim da 6x1 e garante dois dias de descanso semanal",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-aprova-fim-da-6x1-e-garante-dois-dias-de-descanso-semanal",
     "data": "2026-11-13",
@@ -67,12 +73,6 @@
    {
     "titulo": "Escala 5x2 amplia qualidade de vida dos trabalhadores, diz Veneziano",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/10/15/escala-5x2-amplia-qualidade-de-vida-dos-trabalhadores-diz-veneziano",
-    "data": "2026-10-15",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Paim celebra aprovação do fim da 6x1 e defende PEC da Segurança Pública",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/15/paim-celebra-aprovacao-do-fim-da-6x1-e-defende-pec-da-seguranca-publica",
     "data": "2026-10-15",
     "fonte": "Agência Senado"
    },
@@ -842,13 +842,6 @@
   ],
   "videos": [
    {
-    "titulo": "Congresso derruba veto de Lula ao marco temporal das terras indígenas",
-    "url": "https://www12.senado.leg.br/noticias/videos/2023/12/congresso-derruba-veto-de-lula-ao-marco-temporal-das-terras-indigenas",
-    "data": "2023-12",
-    "fonte": "TV Senado",
-    "tipo": "reportagem"
-   },
-   {
     "titulo": "Sessão da Câmara que votou a pauta (30/05/2023)",
     "url": "https://www.youtube.com/watch?v=WsGpzN4rTgw",
     "fonte": "TV Câmara",
@@ -858,64 +851,10 @@
   ],
   "noticias": [
    {
-    "titulo": "Aprovada em dois turnos, PEC do marco temporal vai à Câmara",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/09/aprovada-em-dois-turnos-pec-do-marco-temporal-vai-a-camara",
-    "data": "2025-12-09",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Demarcações indígenas: CRA cobra explicações do governo",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/11/19/demarcacoes-indigenas-cra-cobra-explicacoes-do-governo",
-    "data": "2025-11-19",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Senadores cobram votação de propostas sobre marco temporal de terras indígenas",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/02/21/senadores-cobram-votacao-de-propostas-sobre-marco-temporal-de-terras-indigenas",
-    "data": "2025-02-21",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Zequinha defende PEC do marco temporal e propõe voto de aplauso à Universal",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/11/zequinha-defende-pec-do-marco-temporal-e-propoe-voto-de-aplauso-a-universal",
-    "data": "2024-07-11",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Debate volta a questionar marco temporal e insegurança na demarcação",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/03/13/debate-volta-a-questionar-marco-temporal-e-inseguranca-na-demarcacao",
-    "data": "2024-03-13",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "CRA ouve Funai sobre demarcações de terras e marco temporal",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/03/08/cra-ouve-funai-sobre-demarcacoes-de-terras-e-marco-temporal",
-    "data": "2024-03-08",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Em 2023, marco temporal colocou à prova harmonia entre os Poderes",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/01/02/em-2023-marco-temporal-colocou-a-prova-harmonia-entre-os-poderes",
-    "data": "2024-01-02",
-    "fonte": "Agência Senado"
-   },
-   {
     "titulo": "Congresso derruba veto ao marco temporal das terras indígenas",
     "url": "https://www.camara.leg.br/noticias/1026508-CONGRESSO-DERRUBA-VETO-AO-MARCO-TEMPORAL-DAS-TERRAS-INDIGENAS",
     "fonte": "Agência Câmara",
     "data": "2023-12-14"
-   },
-   {
-    "titulo": "Congresso derruba veto ao marco temporal para terras indígenas",
-    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/14/congresso-derruba-veto-ao-marco-temporal-para-terras-indigenas",
-    "data": "2023-12-14",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Chico Rodrigues defende a derrubada de veto ao marco temporal",
-    "url": "https://www12.senado.leg.br/noticias/materias/2023/12/13/chico-rodrigues-defende-a-derrubada-de-veto-ao-marco-temporal",
-    "data": "2023-12-13",
-    "fonte": "Agência Senado"
    },
    {
     "titulo": "Nova lei sobre terras indígenas é sancionada com veto ao marco temporal",
@@ -1225,20 +1164,6 @@
   ],
   "videos": [
    {
-    "titulo": "Senado Aprova: PEC da Segurança Pública",
-    "url": "https://www12.senado.leg.br/noticias/videos/2026/11/senado-aprova-pec-da-seguranca-publica-1",
-    "data": "2026-11",
-    "fonte": "TV Senado",
-    "tipo": "reportagem"
-   },
-   {
-    "titulo": "Senado aprova PEC da Segurança Pública",
-    "url": "https://www12.senado.leg.br/noticias/videos/2026/11/senado-aprova-pec-da-seguranca-publica",
-    "data": "2026-11",
-    "fonte": "TV Senado",
-    "tipo": "reportagem"
-   },
-   {
     "titulo": "Sessão da Câmara que votou a pauta (04/03/2026)",
     "url": "https://www.youtube.com/watch?v=lM4TPaSB8bM",
     "fonte": "TV Câmara",
@@ -1248,70 +1173,22 @@
   ],
   "noticias": [
    {
+    "titulo": "Promulgada emenda constitucional que fortalece a segurança pública e o combate ao crime organizado",
+    "url": "https://www.camara.leg.br/noticias/1325576-PROMULGADA-EMENDA-CONSTITUCIONAL-QUE-FORTALECE-A-SEGURANCA-PUBLICA-E-O-COMBATE-AO-CRIME-ORGANIZADO",
+    "fonte": "Agência Câmara",
+    "data": "2026-12-03"
+   },
+   {
+    "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
+    "url": "https://www.camara.leg.br/noticias/1324739-PEC-DA-SEGURANCA-PUBLICA-SERA-PROMULGADA-NESTA-QUINTA-FEIRA",
+    "fonte": "Agência Câmara",
+    "data": "2026-12-03"
+   },
+   {
     "titulo": "Relator aponta amadurecimento do debate sobre redução da maioridade penal e marca votação para dezembro",
     "url": "https://www.camara.leg.br/noticias/1318624-RELATOR-APONTA-AMADURECIMENTO-DO-DEBATE-SOBRE-REDUCAO-DA-MAIORIDADE-PENAL-E-MARCA-VOTACAO-PARA-DEZEMBRO",
     "fonte": "Agência Câmara",
     "data": "2026-11-11"
-   },
-   {
-    "titulo": "Chico Rodrigues comemora aprovação da PEC da Segurança Pública",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/10/chico-rodrigues-comemora-aprovacao-da-pec-da-seguranca-publica",
-    "data": "2026-11-10",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Sargento Reginauro cobra ações efetivas contra o crime organizado",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/10/sargento-reginauro-cobra-acoes-efetivas-contra-o-crime-organizado",
-    "data": "2026-11-10",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Redução da maioridade penal: Senado aguardará votação de PEC da Câmara",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/04/reducao-da-maioridade-penal-senado-aguardara-votacao-de-pec-da-camara",
-    "data": "2026-11-04",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Confúcio defende integração das forças de segurança",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/04/confucio-defende-integracao-das-forcas-de-seguranca",
-    "data": "2026-11-04",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Senado aprova PEC da Segurança sem redução da maioridade penal",
-    "url": "https://www.camara.leg.br/noticias/1315539-SENADO-APROVA-PEC-DA-SEGURANCA-SEM-REDUCAO-DA-MAIORIDADE-PENAL",
-    "fonte": "Agência Câmara",
-    "data": "2026-11-03"
-   },
-   {
-    "titulo": "Senado aprova PEC da Segurança Pública sem redução da maioridade penal",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/03/senado-aprova-pec-da-seguranca-publica-sem-reducao-da-maioridade-penal",
-    "data": "2026-11-03",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Zenaide: municípios precisam de recursos permanentes para implementar PEC da Segurança",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/03/zenaide-municipios-precisam-de-recursos-permanentes-para-implementar-pec-da-seguranca",
-    "data": "2026-11-03",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Senado vai aguardar análise da Câmara para debater redução da maioridade penal",
-    "url": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-vai-aguardar-analise-da-camara-para-debater-reducao-da-maioridade-penal",
-    "data": "2026-11",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Senado aprova PEC da Segurança Pública; texto vai a promulgação",
-    "url": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-aprova-pec-da-seguranca-publica-texto-vai-a-promulgacao",
-    "data": "2026-11",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Motta diz que Congresso deve votar na semana que vem fim da taxa das blusinhas",
-    "url": "https://www.camara.leg.br/noticias/1300443-MOTTA-DIZ-QUE-CONGRESSO-DEVE-VOTAR-NA-SEMANA-QUE-VEM-FIM-DA-TAXA-DAS-BLUSINHAS",
-    "fonte": "Agência Câmara",
-    "data": "2026-08-26"
    }
   ],
   "ementa": {
@@ -1348,52 +1225,10 @@
   ],
   "noticias": [
    {
-    "titulo": "Relatório da Presidência: Senado aprovou 448 proposições legislativas em 2025",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/03/04/relatorio-da-presidencia-senado-aprovou-448-proposicoes-legislativas-em-2025",
-    "data": "2026-03-04",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Debate sobre veto a PL da Dosimetria marca retorno do Legislativo",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/02/02/debate-sobre-veto-a-pl-da-dosimetria-marca-retorno-do-legislativo",
-    "data": "2026-02-02",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Congresso pode votar vetos a projeto da dosimetria e lei do licenciamento",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/01/30/congresso-pode-votar-vetos-a-projeto-da-dosimetria-e-lei-do-licenciamento",
-    "data": "2026-01-30",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Meio ambiente: licenciamento ambiental e COP 30 marcam atividade no Senado",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/01/15/meio-ambiente-licenciamento-ambiental-e-cop-30-marcam-atividade-no-senado",
-    "data": "2026-01-15",
-    "fonte": "Agência Senado"
-   },
-   {
     "titulo": "Retrospectiva 2025: Câmara aprovou proposta que altera licenciamento ambiental",
     "url": "https://www.camara.leg.br/noticias/1234935-RETROSPECTIVA-2025:-CAMARA-APROVOU-PROPOSTA-QUE-ALTERA-LICENCIAMENTO-AMBIENTAL",
     "fonte": "Agência Câmara",
     "data": "2025-12-22"
-   },
-   {
-    "titulo": "Plenário do Senado aprova quase 800 matérias em 2025",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/22/plenario-do-senado-aprova-quase-800-materias-em-2025",
-    "data": "2025-12-22",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "CRE propõe estratégia integrada para ampliar presença global do Brasil",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/04/cre-propoe-estrategia-integrada-para-ampliar-presenca-global-do-brasil",
-    "data": "2025-12-04",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Senado aprova criação da licença ambiental especial; texto vai à sanção",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/03/senado-aprova-criacao-da-licenca-ambiental-especial-texto-vai-a-sancao",
-    "data": "2025-12-03",
-    "fonte": "Agência Senado"
    },
    {
     "titulo": "Comissão pode votar nesta terça a MP que regulamenta a licença ambiental especial",
@@ -1402,28 +1237,10 @@
     "data": "2025-12-02"
    },
    {
-    "titulo": "Plínio elogia decisão do Congresso que derrubou vetos à Lei Ambiental",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/12/02/plinio-elogia-decisao-do-congresso-que-derrubou-vetos-a-lei-ambiental",
-    "data": "2025-12-02",
-    "fonte": "Agência Senado"
-   },
-   {
     "titulo": "Congresso derruba vetos de Lula ao licenciamento ambiental",
     "url": "https://www.camara.leg.br/noticias/1227650-CONGRESSO-DERRUBA-VETOS-DE-LULA-AO-LICENCIAMENTO-AMBIENTAL",
     "fonte": "Agência Câmara",
     "data": "2025-11-27"
-   },
-   {
-    "titulo": "Congresso derruba 52 itens de veto à Lei Geral do Licenciamento Ambiental",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/11/27/congresso-derruba-52-itens-de-veto-a-lei-geral-do-licenciamento-ambiental",
-    "data": "2025-11-27",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Congresso vota LDO e veto parcial à Lei Geral do Licenciamento Ambiental",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/10/13/congresso-vota-ldo-e-veto-parcial-a-lei-geral-do-licenciamento-ambiental",
-    "data": "2025-10-13",
-    "fonte": "Agência Senado"
    }
   ],
   "ementa": {
@@ -1551,71 +1368,8 @@
     "fonte": "Senado Federal"
    }
   ],
-  "videos": [
-   {
-    "titulo": "Drogas: Pacheco reitera discordância de decisão do STF, mas repudia ataques a ministros",
-    "url": "https://www12.senado.leg.br/noticias/videos/2024/06/drogas-pacheco-reitera-discordancia-de-decisao-do-stf-mas-repudia-ataques-a-ministros",
-    "data": "2024-06",
-    "fonte": "TV Senado",
-    "tipo": "reportagem"
-   }
-  ],
-  "noticias": [
-   {
-    "titulo": "Kajuru defende intensificar atuação federal no combate ao crime organizado",
-    "url": "https://www12.senado.leg.br/noticias/materias/2025/04/01/kajuru-defende-intensificar-atuacao-federal-no-combate-ao-crime-organizado",
-    "data": "2025-04-01",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Assistência estudantil, 'taxa das blusinhas' e adaptação ao clima marcam o semestre",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/18/assistencia-estudantil-taxa-das-blusinhas-e-adaptacao-ao-clima-marcam-o-semestre",
-    "data": "2024-07-18",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Girão convoca para ato em SP pela anistia a 'presos políticos' e impeachment de Moraes",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/07/10/girao-convoca-para-ato-em-sp-pela-anistia-a-presos-politicos-e-impeachment-de-moraes",
-    "data": "2024-07-10",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Girão alerta Pacheco sobre reações nos EUA a 'aventura ditatorial' no Brasil",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/27/girao-alerta-pacheco-sobre-reacoes-nos-eua-a-aventura-ditatorial-no-brasil",
-    "data": "2024-06-27",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Cleitinho critica decisão do STF de descriminalizar porte de maconha",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/26/cleitinho-critica-decisao-do-stf-de-descriminalizar-porte-de-maconha",
-    "data": "2024-06-26",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Girão classifica de 'desaforo' decisão do STF sobre drogas: 'Pra quê Congresso?'",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/25/girao-classifica-de-desaforo-decisao-do-stf-sobre-drogas-pra-que-congresso",
-    "data": "2024-06-25",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Julgamento no STF desrespeita Congresso, que avança na PEC antidrogas, diz Girão",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/06/21/julgamento-no-stf-desrespeita-congresso-que-avanca-na-pec-antidrogas-diz-girao",
-    "data": "2024-06-21",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Pacheco: decisão sobre descriminalizar porte de maconha é competência do Congresso",
-    "url": "https://www12.senado.leg.br/noticias/audios/2024/06/pacheco-decisao-sobre-descriminalizar-porte-de-maconha-e-competencia-do-congresso",
-    "data": "2024-06",
-    "fonte": "Agência Senado"
-   },
-   {
-    "titulo": "Sergio Moro aplaude aprovação da PEC sobre drogas",
-    "url": "https://www12.senado.leg.br/noticias/materias/2024/04/24/sergio-moro-aplaude-aprovacao-de-pec-sobre-drogas",
-    "data": "2024-04-24",
-    "fonte": "Agência Senado"
-   }
-  ],
+  "videos": [],
+  "noticias": [],
   "ementa": {
    "Senado": "Altera o art. 5º da Constituição Federal, para prever como mandado de criminalização a posse e o porte de entorpecentes e drogas afins sem autorização ou em desacordo com determinação legal ou regulamentar."
   }

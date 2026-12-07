@@ -17,7 +17,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 160559,Câmara,Alceu Moreira,MDB,RS,ALCEU MOREIRA DA SILVA,1954-06-04,Osório-RS,Superior Incompleto,https://www.camara.leg.br/deputados/160559,sim
 204501,Câmara,Alencar Santana,PT,SP,ALENCAR SANTANA BRAGA,1976-03-14,Guarulhos-SP,Superior,https://www.camara.leg.br/deputados/204501,sim
 178972,Câmara,Alex Manente,CIDADANIA,SP,ALEX SPINELLI MANENTE,1979-08-22,São Bernardo do Campo-SP,Superior,https://www.camara.leg.br/deputados/178972,sim
-204571,Câmara,Alex Santana,REPUBLICANOS,BA,ALEX MARCO SANTANA SOUSA,1972-06-22,Salvador-BA,Ensino Médio,https://www.camara.leg.br/deputados/204571,sim
 220542,Câmara,Alexandre Guimarães,MDB,TO,JOSÉ ALEXANDRE DOMINGUES GUIMARÃES,1986-02-19,Araguaína-TO,Superior,https://www.camara.leg.br/deputados/220542,sim
 160545,Câmara,Alexandre Leite,UNIÃO,SP,ALEXANDRE LEITE DA SILVA,1989-04-18,São Paulo-SP,Superior,https://www.camara.leg.br/deputados/160545,sim
 220554,Câmara,Alexandre Lindenmeyer,PT,RS,ALEXANDRE DUARTE LINDENMEYER,1963-12-23,Rio Grande-RS,Superior,https://www.camara.leg.br/deputados/220554,sim
@@ -177,7 +176,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 160575,Câmara,Erika Kokay,PT,DF,ÉRIKA JUCÁ KOKAY,1957-08-15,Fortaleza-CE,Superior,https://www.camara.leg.br/deputados/160575,sim
 160640,Câmara,Eros Biondini,PL,MG,EROS FERREIRA BIONDINI,1971-05-20,Belo Horizonte-MG,Pós-Graduação,https://www.camara.leg.br/deputados/160640,sim
 204482,Câmara,Euclydes Pettersen,REPUBLICANOS,MG,EUCLYDES MARCOS PETTERSEN NETO,1984-08-15,Governador Valadares-MG,Superior,https://www.camara.leg.br/deputados/204482,sim
-74454,Câmara,Eunício Oliveira,MDB,CE,EUNÍCIO LOPES DE OLIVEIRA,1952-09-30,Lavras da Mangabeira-CE,Superior,https://www.camara.leg.br/deputados/74454,sim
 178871,Câmara,Evair Vieira de Melo,REPUBLICANOS,ES,EVAIR VIEIRA DE MELO,1972-04-02,Conceição do Castelo-ES,Pós-Graduação,https://www.camara.leg.br/deputados/178871,sim
 178905,Câmara,Fabio Garcia,UNIÃO,MT,FABIO PAULINO GARCIA,1977-06-29,Brasília-DF,Pós-Graduação,https://www.camara.leg.br/deputados/178905,sim
 220681,Câmara,Fábio Macedo,PODE,MA,FÁBIO HENRIQUE DIAS DE  MACEDO,1981-09-18,Dom Pedro-MA,Ensino Médio,https://www.camara.leg.br/deputados/220681,sim
@@ -324,6 +322,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 179000,Câmara,Marcelo Álvaro Antônio,PL,MG,MARCELO HENRIQUE TEIXEIRA DIAS,1974-02-16,Belo Horizonte-MG,Superior,https://www.camara.leg.br/deputados/179000,sim
 220599,Câmara,Marcelo Crivella,REPUBLICANOS,RJ,MARCELO BEZERRA  CRIVELLA,1957-10-09,Rio de Janeiro-RJ,Superior,https://www.camara.leg.br/deputados/220599,sim
 133810,Câmara,Marcelo Moraes,PL,RS,MARCELO PIRES MORAES,1979-08-07,Porto Alegre-RS,Superior Incompleto,https://www.camara.leg.br/deputados/133810,sim
+204558,Câmara,Marcelo Nilo,REPUBLICANOS,BA,JOSÉ MARCELO DO NASCIMENTO NILO,1955-04-26,Antas-BA,Superior,https://www.camara.leg.br/deputados/204558,sim
 160161,Câmara,Marcelo Queiroz,PSDB,RJ,MARCELO ANDRE CID HERACLITO DO PORTO QUEIROZ,1984-11-03,Rio de Janeiro-RJ,Mestrado,https://www.camara.leg.br/deputados/160161,sim
 178983,Câmara,Marcio Alvino,PL,SP,MARCIO LUIZ ALVINO DE SOUZA,1969-06-14,São Paulo-SP,Superior,https://www.camara.leg.br/deputados/178983,sim
 179001,Câmara,Márcio Biolchi,MDB,RS,MARCIO DELLA VALLE BIOLCHI,1979-05-23,Carazinho-RS,Superior,https://www.camara.leg.br/deputados/179001,sim
@@ -593,8 +592,8 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 5070,Senado,Wilder Morais,PL,GO,Wilder Pedro de Morais,1968-06-29,,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5070,sim
 5783,Senado,Zenaide Maia,PSD,RN,Zenaide Maia Calado Pereira dos Santos,1954-11-27,Brejo do Cruz-PB,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5783,sim
 3806,Senado,Zequinha Marinho,PODE,PA,José da Cruz Marinho,1959-09-18,Araguacema-TO,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/3806,sim
-204558,Câmara,Marcelo Nilo,REPUBLICANOS,BA,JOSÉ MARCELO DO NASCIMENTO NILO,1955-04-26,Antas-BA,Superior,https://www.camara.leg.br/deputados/204558,não
 236284,Câmara,Glaycon Franco,PSDB,MG,GLYCON MOREIRA FRANCO,1967-04-16,Conselheiro Lafaiete-MG,Superior,https://www.camara.leg.br/deputados/236284,não
+74454,Câmara,Eunício Oliveira,MDB,CE,EUNÍCIO LOPES DE OLIVEIRA,1952-09-30,Lavras da Mangabeira-CE,Superior,https://www.camara.leg.br/deputados/74454,não
 235620,Câmara,Ilacir Bicalho,REPUBLICANOS,MG,ILACIR BICALHO DE BARROS,1954-10-06,Juramento-MG,Superior,https://www.camara.leg.br/deputados/235620,não
 234673,Câmara,Vanderlan Alves,SOLIDARIEDADE,CE,VALDERLAN ALVES DE SOUZA,1987-06-01,Caucaia-CE,,https://www.camara.leg.br/deputados/234673,não
 235869,Câmara,João Carlos,REPUBLICANOS,AM,JOÃO CARLOS DOS SANTOS MELLO,1976-08-06,Rio de Janeiro-RJ,,https://www.camara.leg.br/deputados/235869,não
@@ -655,6 +654,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 229939,Câmara,Newton Bonin,UNIÃO,PR,NEWTON BONIN,1960-08-29,Curitiba-PR,Ensino Médio,https://www.camara.leg.br/deputados/229939,não
 225386,Câmara,Renan Ferreirinha,PSD,RJ,RENAN FERREIRINHA CARNEIRO,1993-10-23,Niterói-RJ,Mestrado,https://www.camara.leg.br/deputados/225386,não
 73806,Câmara,Roseana Sarney,MDB,MA,Roseana Sarney Murad,1953-06-01,São Luís-MA,Superior,https://www.camara.leg.br/deputados/73806,não
+204571,Câmara,Alex Santana,REPUBLICANOS,BA,ALEX MARCO SANTANA SOUSA,1972-06-22,Salvador-BA,Ensino Médio,https://www.camara.leg.br/deputados/204571,não
 227660,Câmara,Nitinho,PSD,SE,JOSENITO VITALE DE JESUS,1966-05-31,Aracaju-SE,Ensino Médio,https://www.camara.leg.br/deputados/227660,não
 164360,Câmara,Carmen Zanotto,CIDADANIA,SC,CARMEN EMÍLIA BONFÁ ZANOTTO,1962-10-06,Lages-SC,Superior,https://www.camara.leg.br/deputados/164360,não
 221339,Câmara,Dr. Benjamim,UNIÃO,MA,BENJAMIM DE OLIVEIRA,1973-02-07,Planalto-PR,Superior,https://www.camara.leg.br/deputados/221339,não
