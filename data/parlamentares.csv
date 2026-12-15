@@ -10,7 +10,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 136811,Câmara,Afonso Hamm,PP,RS,JOSÉ ALFONSO EBERT HAMM,1962-04-25,Hulha Negra-RS,Superior,https://www.camara.leg.br/deputados/136811,sim
 178835,Câmara,Afonso Motta,PDT,RS,AFONSO ANTUNES DA MOTTA,1950-01-08,Porto Alegre-RS,Superior,https://www.camara.leg.br/deputados/178835,sim
 160527,Câmara,Aguinaldo Ribeiro,PP,PB,AGUINALDO VELLOSO BORGES RIBEIRO,1969-02-13,Campina Grande-PB,Pós-Graduação,https://www.camara.leg.br/deputados/160527,sim
-204495,Câmara,Airton Faleiro,PT,PA,AIRTON LUIZ FALEIRO,1959-03-16,Tenente Portela-RS,Ensino Fundamental,https://www.camara.leg.br/deputados/204495,sim
+204495,Câmara,Airton Faleiro,PT,PA,AIRTON LUIZ FALEIRO,1959-03-16,Tenente Portela-RS,Ensino Técnico,https://www.camara.leg.br/deputados/204495,sim
 204549,Câmara,AJ Albuquerque,PP,CE,ANTONIO JOSE AGUIAR ALBUQUERQUE,1983-09-26,Fortaleza-CE,Superior,https://www.camara.leg.br/deputados/204549,sim
 73579,Câmara,Alberto Fraga,PL,DF,JOÃO ALBERTO FRAGA SILVA,1956-06-02,Estância-SE,Superior,https://www.camara.leg.br/deputados/73579,sim
 220538,Câmara,Albuquerque,REPUBLICANOS,RR,JOSÉ FRANCISCO LOPES DE ALBUQUERQUE,1974-01-25,Moraújo-CE,Superior,https://www.camara.leg.br/deputados/220538,sim
@@ -336,7 +336,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 178943,Câmara,Marcos Soares,PSDB,RJ,MARCOS BEZERRA RIBEIRO SOARES,1978-05-16,Rio de Janeiro-RJ,Superior,https://www.camara.leg.br/deputados/178943,sim
 220604,Câmara,Marcos Tavares,PDT,RJ,MARCOS PAULO BARBOSA TAVARES,1978-01-28,Duque de Caxias-RJ,Pós-Graduação,https://www.camara.leg.br/deputados/220604,sim
 220668,Câmara,Maria Arraes,PSB,PE,MARIA LEAL ARRAES DE ALENCAR,1994-02-24,Recife-PE,Pós-Graduação,https://www.camara.leg.br/deputados/220668,sim
-74398,Câmara,Maria do Rosário,PT,RS,MARIA DO ROSÁRIO NUNES,1966-11-22,Veranópolis-RS,Mestrado,https://www.camara.leg.br/deputados/74398,sim
+74398,Câmara,Maria do Rosário,PT,RS,MARIA DO ROSÁRIO NUNES,1966-11-22,Veranópolis-RS,Doutorado,https://www.camara.leg.br/deputados/74398,sim
 204540,Câmara,Maria Rosas,REPUBLICANOS,SP,MARIA DO PARTO MENDES ROSAS,1965-10-01,Angra dos Reis-RJ,Pós-Graduação,https://www.camara.leg.br/deputados/204540,sim
 220637,Câmara,Marina Silva,REDE,SP,MARIA OSMARINA MARINA DA SILVA VAZ DE LIMA,1958-02-08,Rio Branco-AC,Superior,https://www.camara.leg.br/deputados/220637,sim
 220655,Câmara,Mario Frias,PL,SP,MARIO LUIS FRIAS,1971-10-09,Rio de Janeiro-RJ,Ensino Médio,https://www.camara.leg.br/deputados/220655,sim
@@ -362,6 +362,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 154178,Câmara,Milton Vieira,REPUBLICANOS,SP,MILTON VIEIRA PINTO,1962-09-16,Iepê-SP,Superior Incompleto,https://www.camara.leg.br/deputados/154178,sim
 178895,Câmara,Misael Varella,PSD,MG,MISAEL ARTUR FERREIRA VARELLA,1959-11-27,Muriaé-MG,Pós-Graduação,https://www.camara.leg.br/deputados/178895,sim
 160561,Câmara,Missionário José Olimpio,PL,SP,JOSÉ OLIMPIO SILVEIRA MORAES,1956-12-11,Itu-SP,Superior,https://www.camara.leg.br/deputados/160561,sim
+238160,Câmara,Moaceny Félix,MDB,CE,JOSÉ MOACENY FÉLIX RODRIGUES FILHO,1974-12-28,-CE,,https://www.camara.leg.br/deputados/238160,sim
 178997,Câmara,Moses Rodrigues,UNIÃO,CE,MOSES HAENDEL MELO SPÍNDOLA RODRIGUES,1978-06-06,Sobral-CE,Doutorado,https://www.camara.leg.br/deputados/178997,sim
 220617,Câmara,Murillo Gouvea,PSDB,RJ,MURILLO GOUVEA RODRIGUES,1986-09-22,Itaperuna-RJ,Superior,https://www.camara.leg.br/deputados/220617,sim
 220584,Câmara,Murilo Galdino,REPUBLICANOS,PB,CÁSSIO MURILO GALDINO DE ARAÚJO,1980-07-02,Pocinhos-PB,Pós-Graduação,https://www.camara.leg.br/deputados/220584,sim
@@ -523,7 +524,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 5990,Senado,Carlos Viana,PSD,MG,Carlos Alberto Dias Viana,1963-03-22,,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5990,sim
 470,Senado,Chico Rodrigues,PSB,RR,Francisco de Assis Rodrigues,1951-04-23,Recife-PE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/470,sim
 5973,Senado,Cid Gomes,PSB,CE,Cid Ferreira Gomes,1963-04-27,Sobral-CE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5973,sim
-739,Senado,Ciro Nogueira,PP,PI,Ciro Nogueira Lima Filho,1968-11-21,Teresina-PI,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/739,sim
 6337,Senado,Cleitinho,REPUBLICANOS,MG,Cleiton Gontijo de Azevedo,1982-04-15,Divinópolis-MG,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6337,sim
 475,Senado,Confúcio Moura,MDB,RO,Confúcio Aires Moura,1948-05-16,Dianópolis-TO,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/475,sim
 6335,Senado,Damares Alves,REPUBLICANOS,DF,Damares Regina Alves,1964-03-11,Paranaguá-PR,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6335,sim
@@ -532,6 +532,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 5793,Senado,Dr. Hiran,PP,RR,Hiran Manuel Gonçalves da Silva,1957-06-19,Tefé-AM,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5793,sim
 5906,Senado,Dra. Eudócia,PSDB,AL,Eudocia Maria Holanda de Araujo Caldas,1964-08-28,Ibateguara-AL,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5906,sim
 4994,Senado,Eduardo Braga,MDB,AM,Carlos Eduardo de Souza Braga,1960-12-06,Belém-PA,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994,sim
+5976,Senado,Eduardo Girão,NOVO,CE,Luis Eduardo Grangeiro Girão,1972-09-25,Fortaleza-CE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976,sim
 3777,Senado,Eduardo Gomes,PL,TO,Carlos Eduardo Torres Gomes,1966-04-28,Estância-SE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/3777,sim
 4642,Senado,Efraim Filho,PL,PB,Efraim de Araújo Morais Filho,1979-03-18,João Pessoa-PB,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/4642,sim
 5718,Senado,Eliziane Gama,PSD,MA,Eliziane Pereira Gama Melo,1977-02-27,Monção-MA,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5718,sim
@@ -578,7 +579,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 4694,Senado,Rogerio Marinho,PL,RN,Rogério Simonetti Marinho,1963-11-26,Natal-RN,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/4694,sim
 5352,Senado,Rogério Carvalho,PT,SE,Rogério Carvalho Santos,1968-08-02,Aracaju-SE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5352,sim
 5322,Senado,Romário,S/Partido,RJ,Romario de Souza Faria,1966-01-29,Rio de Janeiro-RJ,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5322,sim
-5974,Senado,Sargento Reginauro,PSDB,CE,Reginauro Sousa Nascimento,1973-04-02,Fortaleza-CE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5974,sim
 6331,Senado,Sergio Moro,PL,PR,Sergio Fernando Moro,1972-08-01,Maringá-PR,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6331,sim
 5988,Senado,Soraya Thronicke,PSB,MS,Soraya Vieira Thronicke,1973-06-01,Dourados-MS,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5988,sim
 5959,Senado,Styvenson Valentim,PODE,RN,Eann Styvenson Valentim Mendes,1977-02-07,Rio Branco-AC,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5959,sim
@@ -601,6 +601,8 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 235088,Câmara,Ribeiro Neto,SOLIDARIEDADE,MA,AIRES DO ESPIRITO SANTO RIBEIRO NETO,1991-04-20,São Luís-MA,Superior,https://www.camara.leg.br/deputados/235088,não
 234788,Câmara,Heloísa Helena,REDE,RJ,HELOÍSA HELENA LIMA DE MORAES CARVALHO,1962-06-06,Pão de Açúcar-AL,Superior,https://www.camara.leg.br/deputados/234788,não
 235776,Câmara,Sérgio Turra,PP,RS,SERGIO BERGONSI TURRA,1971-11-25,Marau-RS,Superior,https://www.camara.leg.br/deputados/235776,não
+739,Senado,Ciro Nogueira,PP,PI,Ciro Nogueira Lima Filho,1968-11-21,Teresina-PI,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/739,não
+5974,Senado,Sargento Reginauro,PSDB,CE,Reginauro Sousa Nascimento,1973-04-02,Fortaleza-CE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5974,não
 225730,Câmara,Enfermeira Ana Paula,PODE,CE,ANA PAULA BRANDÃO DA SILVA FARIAS,1983-11-17,Fortaleza-CE,Superior,https://www.camara.leg.br/deputados/225730,não
 222429,Câmara,Luis Carlos Gomes,REPUBLICANOS,RJ,LUIS CARLOS GOMES DA SILVA,1966-05-05,Rio de Janeiro-RJ,Superior,https://www.camara.leg.br/deputados/222429,não
 205865,Câmara,Reinhold Stephanes,PSD,PR,REINHOLD STEPHANES JUNIOR,1965-07-26,Curitiba-PR,Superior,https://www.camara.leg.br/deputados/205865,não
@@ -638,7 +640,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 77003,Câmara,Sergio Santos Rodrigues,PODE,MG,SERGIO AUGUSTO SANTOS RODRIGUES,1982-09-16,Carangola-MG,Doutorado Incompleto,https://www.camara.leg.br/deputados/77003,não
 6350,Senado,Augusta Brito,PT,CE,Augusta Brito de Paula,1976-05-27,Fortaleza-CE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6350,não
 6372,Senado,Bruno Bonetti,PL,RJ,Bruno Bierrenbach Bonetti,1972-08-26,,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6372,não
-5976,Senado,Eduardo Girão,NOVO,CE,Luis Eduardo Grangeiro Girão,1972-09-25,Fortaleza-CE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976,não
 6345,Senado,Fernando Farias,MDB,AL,Fernando Lopes de Farias,1952-02-06,Maceió-AL,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6345,não
 6305,Senado,José Lacerda,PSD,MT,José Esteves de Lacerda Filho,1952-06-17,,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6305,não
 5979,Senado,Leila Barros,PDT,DF,Leila Gomes de Barros Rêgo,1971-09-30,Brasília-DF,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5979,não
