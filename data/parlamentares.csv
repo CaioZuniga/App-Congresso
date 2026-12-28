@@ -210,6 +210,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 220702,Câmara,Geraldo Mendes,UNIÃO,PR,GERALDO GABRIEL MENDES,1985-12-05,Galvão-SC,Ensino Médio Incompleto,https://www.camara.leg.br/deputados/220702,sim
 74374,Câmara,Geraldo Resende,UNIÃO,MS,GERALDO RESENDE PEREIRA,1955-04-20,Córrego Danta-MG,Superior,https://www.camara.leg.br/deputados/74374,sim
 204394,Câmara,Gervásio Maia,PCdoB,PB,GERVÁSIO AGRIPINO MAIA,1975-04-14,São Paulo-SP,Superior,https://www.camara.leg.br/deputados/204394,sim
+74383,Câmara,Giacobo,PSD,PR,FERNANDO LÚCIO GIACOBO,1970-12-17,Pato Branco-PR,Superior,https://www.camara.leg.br/deputados/74383,sim
 204491,Câmara,Gilberto Abramo,REPUBLICANOS,MG,GILBERTO APARECIDO ABRAMO,1966-08-06,Porto Ferreira-SP,Pós-Graduação,https://www.camara.leg.br/deputados/204491,sim
 74270,Câmara,Gilberto Nascimento,PODE,SP,GILBERTO NASCIMENTO SILVA,1956-07-09,São Paulo-SP,Superior,https://www.camara.leg.br/deputados/74270,sim
 74581,Câmara,Gilmar Machado,PT,MG,GILMAR ALVES MACHADO,1961-11-06,Cascalho Rico-MG,Superior,https://www.camara.leg.br/deputados/74581,sim
@@ -241,7 +242,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 74295,Câmara,Inácio Arruda,PCdoB,CE,INÁCIO FRANCISCO DE ASSIS NUNES ARRUDA,1957-05-05,Fortaleza-CE,Superior Incompleto,https://www.camara.leg.br/deputados/74295,sim
 98615,Câmara,Ismael,PL,SC,ISMAEL DOS SANTOS,1965-07-16,Blumenau-SC,Superior,https://www.camara.leg.br/deputados/98615,sim
 204436,Câmara,Isnaldo Bulhões Jr.,MDB,AL,ISNALDO BULHOES BARROS JUNIOR,1976-10-30,Maceió-AL,Superior,https://www.camara.leg.br/deputados/204436,sim
-225846,Câmara,Itamar Paim,PL,PR,ITAMAR PAIM PRUCH,1977-04-05,Paranaguá-PR,,https://www.camara.leg.br/deputados/225846,sim
 220696,Câmara,Ivoneide Caetano,PT,BA,IVONEIDE SOUZA CAETANO,1972-09-10,Biritinga-BA,Superior,https://www.camara.leg.br/deputados/220696,sim
 220670,Câmara,Iza Arruda,MDB,PE,IZA PAULA DE DEUS E MELLO ALBUQUERQUE ARRUDA,1987-09-06,Vitória de Santo Antão-PE,Mestrado Incompleto,https://www.camara.leg.br/deputados/220670,sim
 220527,Câmara,Jack Rocha,PT,ES,JACKELINE OLIVEIRA ROCHA,1983-08-26,Colatina-ES,Superior Incompleto,https://www.camara.leg.br/deputados/220527,sim
@@ -266,7 +266,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 74079,Câmara,José Priante,MDB,PA,JOSÉ BENITO PRIANTE JÚNIOR,1963-12-02,Belém-PA,Superior,https://www.camara.leg.br/deputados/74079,sim
 74554,Câmara,José Rocha,UNIÃO,BA,JOSÉ ALVES ROCHA,1948-08-18,Coribe-BA,Pós-Graduação,https://www.camara.leg.br/deputados/74554,sim
 209189,Câmara,Joseildo Ramos,PT,BA,JOSEILDO RIBEIRO RAMOS,1957-08-23,Alagoinhas-BA,Superior,https://www.camara.leg.br/deputados/209189,sim
-220578,Câmara,Josenildo,PDT,AP,JOSENILDO SANTOS ABRANTES,1973-03-29,Macapá-AP,Pós-Graduação,https://www.camara.leg.br/deputados/220578,sim
+220578,Câmara,Josenildo,REPUBLICANOS,AP,JOSENILDO SANTOS ABRANTES,1973-03-29,Macapá-AP,Pós-Graduação,https://www.camara.leg.br/deputados/220578,sim
 204563,Câmara,Josimar Maranhãozinho,PL,MA,JOSIMAR CUNHA RODRIGUES,1976-11-13,Várzea Alegre-CE,Superior,https://www.camara.leg.br/deputados/204563,sim
 215043,Câmara,Josivaldo JP,UNIÃO,MA,JOSIVALDO DOS SANTOS MELO,1983-11-29,Jacundá-PA,Ensino Médio,https://www.camara.leg.br/deputados/215043,sim
 204474,Câmara,Juarez Costa,REPUBLICANOS,MT,JUAREZ ALVES DA COSTA,1960-01-20,Londrina-PR,Ensino Médio Incompleto,https://www.camara.leg.br/deputados/204474,sim
@@ -384,7 +384,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 160642,Câmara,Pastor Eurico,PSDB,PE,FRANCISCO EURICO DA SILVA,1962-09-12,Presidente Prudente-SP,Superior Incompleto,https://www.camara.leg.br/deputados/160642,sim
 204570,Câmara,Pastor Gil,PL,MA,GILDENEMIR DE LIMA SOUSA,1971-11-08,São Luís-MA,Superior,https://www.camara.leg.br/deputados/204570,sim
 220615,Câmara,Pastor Henrique Vieira,PSOL,RJ,HENRIQUE DOS SANTOS VIEIRA LIMA,1987-04-15,Niterói-RJ,Superior,https://www.camara.leg.br/deputados/220615,sim
-204553,Câmara,Pastor Sargento Isidório,AVANTE,BA,MANOEL ISIDORIO DE SANTANA JUNIOR,1962-07-28,Salvador-BA,Superior Incompleto,https://www.camara.leg.br/deputados/204553,sim
+204553,Câmara,Pastor Sargento Isidório,PODE,BA,MANOEL ISIDORIO DE SANTANA JUNIOR,1962-07-28,Salvador-BA,Superior Incompleto,https://www.camara.leg.br/deputados/204553,sim
 74160,Câmara,Patrus Ananias,PT,MG,PATRUS ANANIAS DE SOUZA,1952-01-26,Bocaiúva-MG,Mestrado,https://www.camara.leg.br/deputados/74160,sim
 171617,Câmara,Paulão,PT,AL,PAULO FERNANDO DOS SANTOS,1957-09-15,Recife-PE,Pós-Graduação,https://www.camara.leg.br/deputados/171617,sim
 141518,Câmara,Paulinho da Força,SOLIDARIEDADE,SP,PAULO PEREIRA DA SILVA,1956-02-25,Porecatu-PR,Ensino Médio,https://www.camara.leg.br/deputados/141518,sim
@@ -542,7 +542,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 5917,Senado,Fernando Dueire,PSD,PE,Fernando Antonio Caminha Dueire,1959-04-14,Recife-PE,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5917,sim
 345,Senado,Flávio Arns,PSB,PR,Flávio José Arns,1950-11-09,Curitiba-PR,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/345,sim
 5894,Senado,Flávio Bolsonaro,PL,RJ,Flávio Nantes Bolsonaro,1981-04-30,Resende-RJ,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5894,sim
-5900,Senado,Gil Paraibano,PP,,Gil Marques de Medeiros,1947-08-10,Malta-PB,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5900,sim
 6008,Senado,Giordano,PODE,SP,Alexandre Luiz Giordano,1973-06-26,São Paulo-SP,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6008,sim
 6341,Senado,Hamilton Mourão,REPUBLICANOS,RS,Antonio Hamilton Martins Mourão,1953-08-15,Porto Alegre-RS,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/6341,sim
 5008,Senado,Humberto Costa,PT,PE,Humberto Sérgio Costa Lima,1957-07-07,Campinas-SP,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5008,sim
@@ -594,6 +593,7 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 5070,Senado,Wilder Morais,PL,GO,Wilder Pedro de Morais,1968-06-29,,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5070,sim
 5783,Senado,Zenaide Maia,PSD,RN,Zenaide Maia Calado Pereira dos Santos,1954-11-27,Brejo do Cruz-PB,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/5783,sim
 3806,Senado,Zequinha Marinho,PODE,PA,José da Cruz Marinho,1959-09-18,Araguacema-TO,,https://www25.senado.leg.br/web/senadores/senador/-/perfil/3806,sim
+225846,Câmara,Itamar Paim,PL,PR,ITAMAR PAIM PRUCH,1977-04-05,Paranaguá-PR,,https://www.camara.leg.br/deputados/225846,não
 236284,Câmara,Glaycon Franco,PSDB,MG,GLYCON MOREIRA FRANCO,1967-04-16,Conselheiro Lafaiete-MG,Superior,https://www.camara.leg.br/deputados/236284,não
 74454,Câmara,Eunício Oliveira,MDB,CE,EUNÍCIO LOPES DE OLIVEIRA,1952-09-30,Lavras da Mangabeira-CE,Superior,https://www.camara.leg.br/deputados/74454,não
 235620,Câmara,Ilacir Bicalho,REPUBLICANOS,MG,ILACIR BICALHO DE BARROS,1954-10-06,Juramento-MG,Superior,https://www.camara.leg.br/deputados/235620,não
@@ -613,7 +613,6 @@ id,casa,nome,partido,uf,nome_civil,nascimento,naturalidade,escolaridade,link,em_
 74095,Câmara,Pauderney Avelino,UNIÃO,AM,PAUDERNEY TOMAZ AVELINO,1954-09-24,Eirunepé-AM,Superior,https://www.camara.leg.br/deputados/74095,não
 220659,Câmara,Dayany Bittencourt,UNIÃO,CE,DAYANY BITTENCOURT SANTIL,1981-09-13,Fortaleza-CE,Ensino Médio,https://www.camara.leg.br/deputados/220659,não
 233218,Câmara,Nelinho Freitas,MDB,CE,RONDINELLE PEREIRA DE FREITAS,1983-03-07,Russas-CE,,https://www.camara.leg.br/deputados/233218,não
-74383,Câmara,Giacobo,PL,PR,FERNANDO LÚCIO GIACOBO,1970-12-17,Pato Branco-PR,Superior,https://www.camara.leg.br/deputados/74383,não
 143942,Câmara,Caio Vianna,PSD,RJ,CAIO SANTOS VIANNA,1988-12-08,Campos dos Goytacazes-RJ,Superior,https://www.camara.leg.br/deputados/143942,não
 227433,Câmara,Douglas Viegas,UNIÃO,SP,DOUGLAS DE PAULO VIEGAS,1979-06-19,São Paulo-SP,,https://www.camara.leg.br/deputados/227433,não
 138286,Câmara,Luciano Alves,PSD,PR,LUCIANO ALVES DOS SANTOS,1973-01-08,Nova Cantu-PR,Superior,https://www.camara.leg.br/deputados/138286,não
